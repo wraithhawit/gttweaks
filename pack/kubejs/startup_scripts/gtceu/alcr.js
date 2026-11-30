@@ -1,62 +1,41 @@
-// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9.
-// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
+const Registries = Java.loadClass('net.minecraft.core.registries.Registries')
+const abilityOf = ability =>
+    Predicates['abilities(com.gregtechceu.gtceu.api.machine.multiblock.PartAbility)'](ability)
 
-GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
-    allthemods.create('mega_chemical_reactor')
+GTCEuStartupEvents.registry(Registries.RECIPE_TYPE, event => {
+    event.create('gtceu:mega_chemical_reactor', 'gtceu:machine')
         .category('gregstar')
-        .setEUIO('in')
+        .setEUIO(IO.IN)
         .setMaxIOSize(3, 3, 5, 4)
         .setProgressBar(GTGuiTextures.PROGRESS_ARROW_MULTIPLE)
-        .setSound(GTSoundEntries.CHEMICAL);
-
-    GTRecipeTypes.LARGE_CHEMICAL_RECIPES.onRecipeBuild((builder, provider) => {
-        GTRecipeTypes.get('mega_chemical_reactor').copyFrom(builder)
-            .duration(Math.max((builder.duration / 2), 1))
-            .save(provider);
-    });
-
-    GTRecipeTypes.CHEMICAL_RECIPES.onRecipeBuild((builder, provider) => {
-        GTRecipeTypes.get('mega_chemical_reactor').copyFrom(builder)
-            .duration(Math.max((builder.duration / 2), 1))
-            .save(provider);
-
-        GTRecipeTypes.LARGE_CHEMICAL_RECIPES.copyFrom(builder).save(provider);
-    });
+        .setSound(GTSoundEntries.CHEMICAL)
 })
 
-GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
-    allthemods.create('advanced_large_chemical_reactor', 'multiblock')
+GTCEuStartupEvents.registry(GTRegistries.Keys.MACHINE, event => {
+    event.create('advanced_large_chemical_reactor', 'multiblock')
         .rotationState(RotationState.NON_Y_AXIS)
         .appearanceBlock(GTBlocks.CASING_PTFE_INERT)
-        .recipeTypes('mega_chemical_reactor')
+        .recipeTypes('gtceu:mega_chemical_reactor')
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_PERFECT_SUBTICK])
-        .pattern(definition => FactoryBlockPattern.start(RelativeDirection.FRONT, RelativeDirection.UP, RelativeDirection.LEFT)
+        .pattern(definition => MultiblockPatternBuilder.start(
+                RelativeDirection.FRONT, RelativeDirection.UP, RelativeDirection.RIGHT)
             .slice('c   c', 'ccccc', 'c   c', 'ccccc', 'c   c')
             .slice('ccccc', 'cpppc', 'cwwwc', 'cpppc', 'ccccc')
             .slice('c   c', 'cwwwc', 'cpppc', 'cwwwc', 'c   c')
             .slice('ccccc', 'cpppc', 'cwwwc', 'cpppc', 'ccccc')
             .slice('c   c', 'kcccc', 'c   c', 'ccccc', 'c   c')
-            .where('k', Predicates.controller(Predicates.blocks(definition.get())))
-            // .where('w', Predicates.blocks(GTBlocks.COIL_RTMALLOY.get())
+            .where('k', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .where('w', Predicates.heatingCoils()
-                .or(Predicates.blocks(GTBlocks.CASING_POLYTETRAFLUOROETHYLENE_PIPE.get()))
-            )
+                .and(Predicates.blocks(GTBlocks.CASING_POLYTETRAFLUOROETHYLENE_PIPE.get())))
             .where('p', Predicates.blocks(GTBlocks.CASING_POLYTETRAFLUOROETHYLENE_PIPE.get())
-                .or(Predicates.heatingCoils())
-                // .or(Predicates.blocks(GTBlocks.COIL_RTMALLOY.get()))
-            )
-            .where(' ', Predicates.any())
+                .and(Predicates.heatingCoils()))
             .where('c', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get())
-                .or(Predicates['autoAbilities(com.gregtechceu.gtceu.api.recipe.GTRecipeType[])'](Array.from(definition.getRecipeTypes())))
-                .or(Predicates['abilities(com.gregtechceu.gtceu.api.machine.multiblock.PartAbility)'](PartAbility.MAINTENANCE).setExactLimit(1))
-                .or(Predicates['abilities(com.gregtechceu.gtceu.api.machine.multiblock.PartAbility)'](PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
-            )
-        .build())
+                .and(Predicates.autoAbilities(definition.getRecipeTypes()))
+                .and(abilityOf(PartAbility.MAINTENANCE).setExactLimit(1))
+                .and(abilityOf(PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1)))
+            .build())
         .workableCasingModel(
-            "gtceu:block/casings/solid/machine_casing_inert_ptfe",
-            "gtceu:block/multiblock/large_chemical_reactor"
+            'gtceu:block/casings/solid/machine_casing_inert_ptfe',
+            'gtceu:block/multiblock/large_chemical_reactor'
         )
 })
-
-// This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 9.
-// As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.

@@ -1,0 +1,265 @@
+{
+	quest.063F5023D56CA6B1.quest_desc: ["Once you've got polyethylene set up, you can switch to making machine hulls in the Assembler to save on some materials"]
+	quest.063F5023D56CA6B1.quest_subtitle: "Greggers, ASSEMBLE!"
+	quest.06BBD7B736C564C1.quest_desc: ["This Silicon Plate will allow us to make the Transistor! A new electrical component, yay!"]
+	quest.0A2675CF16B6443B.quest_desc: [
+		"Extruders force ingots into various shapes with the use of the extruder mold"
+		""
+		"It is often cheaper to use the extruder to make crafting components like rotors for example"
+	]
+	quest.0D1A6B32FEB51FAD.quest_desc: [
+		"Turn blocks into plates with this one trick!"
+		""
+		"Also very useful for making silicon wafers and wafer chips, which we'll get into shortly"
+	]
+	quest.0D1A6B32FEB51FAD.quest_subtitle: "The cutting edge"
+	quest.0E603F1FE596DB2A.quest_desc: [
+		"Transistors are truly a modern marvel and have allowed the electronic age to boom"
+		""
+		"They allow for much more complex electronics by amplifying signals and acting as a switch, introducing the capability for logic programming!"
+		""
+		"In our case, they allow us to make the Integrated Circuit!"
+	]
+	quest.100ADA8508F6502A.quest_desc: ["A Glass Lens (Red) can also make this, but making glass lenses is an HV recipe"]
+	quest.11F7D3DDF5683EB3.quest_desc: [
+		"Uses a laser and specific lenses to engrave different patterns on the wafers"
+		""
+		"You might want to make one of these per lens we make, so you don't have to change out the lenses manually when automating"
+	]
+	quest.1812BF72305CFFCF.quest_desc: ["Put Aluminium dust, Iron dust, and Chromium dust together in a &eMixer&r and watch it blend!"]
+	quest.1ACD6672F72664D6.quest_desc: ["Use the cutter with a block of emerald to get emerald plates"]
+	quest.1BD5B25B80EC0F97.quest_desc: ["Also makes those magnetic iron rods for just some energy - save your redstone!"]
+	quest.1BD5B25B80EC0F97.quest_subtitle: "Magnetizing!"
+	quest.1C1802ABF3EE3120.quest_desc: [
+		"You can find raw aluminium in the End, and raw aluminum just about everywhere!"
+		""
+		"Alternatively, you can acquire aluminum by processing a variety of items like bauxite in an electrolyzer for example"
+		""
+		"We can also generate aluminum passively in the clay line process"
+	]
+	quest.1C1802ABF3EE3120.quest_subtitle: "Aluminium is that you?"
+	quest.1F92F7314DF3C3E2.quest_desc: [
+		"Insert gem plate and get gem lens"
+		""
+		"Still makes rods too!"
+	]
+	quest.20A0A574F51EEF74.quest_desc: [
+		"Follow the same steps as the Emerald/Ruby lens to make the &9Sapphire Lens"
+		""
+		"{\"clickEvent\": {\"action\": \"change_page\", \"value\": \"4DD7F3508B757EF0\"}, \"text\": \"How to make the gem plate\", \"color\": \"green\", \"hoverEvent\": { \"action\":\"show_text\", \"contents\": { \"text\":\"Click here for a reminder\" } }}"
+		""
+		"{\"clickEvent\": {\"action\": \"change_page\", \"value\": \"26004F997C758011\"}, \"text\": \"How to make the gem lens\", \"color\": \"yellow\", \"hoverEvent\": { \"action\":\"show_text\", \"contents\": { \"text\":\"Click here for a reminder\" } }}"
+	]
+	quest.22AC248B6BB88486.quest_desc: [
+		"Distills compounds into other substances - note the programmed circuit setting for the available recipes"
+		""
+		"There is a Distillation Tower, but we will get into that later on"
+	]
+	quest.2341D611975C58AF.quest_desc: [
+		"Our first cover! Covers alter the behavior of machines in a multitude of ways, but this isn't the place to get into all of that"
+		""
+		"The &arobot arm&r cover will allow you to export (by default) or import items into a machine. In this case, using that buffer chest/barrel from before, you can import specifically diorite dust"
+		""
+		"Why is this LV when we're in MV? Well, because it is cheaper to make and covers don't explode despite the voltage difference"
+	]
+	quest.2341D611975C58AF.quest_subtitle: "Auto import? Yes please"
+	quest.246882DD125868EC.quest_desc: [
+		"I know, this is an LV machine in the MV age, but trust me, it is worth the MV circuits it takes to craft this"
+		""
+		"Circuits become cheaper to craft with the Circuit Assembler, and you will need a lot of circuits"
+	]
+	quest.246882DD125868EC.quest_subtitle: "Cheaper circuits!"
+	quest.24E3CB198F73524A.quest_desc: [
+		"A little oxygen and some electricity and you can anneal copper"
+		""
+		"This will also allow you to break down old machines into ingot forms rather than dust like in the macerator"
+	]
+	quest.24E3CB198F73524A.quest_subtitle: "Arcing electricity!"
+	quest.26004F997C758011.quest_desc: ["One ruby plate in the Lathe will make a Ruby Lens"]
+	quest.262AE37765B139BE.quest_desc: [
+		"Remember: Overclocking runs a recipe twice as fast but at four times power consumption"
+		""
+		"As you start replacing machines, you can put the old ones in a macerator to reclaim some of the ingredients used in crafting it"
+	]
+	quest.262AE37765B139BE.quest_subtitle: "Welcome to &bMV"
+	quest.26D1F1ECF66194E6.quest_desc: [
+		"&e32x Silicon Dust&r and a &aSmall Pile of Gallium Arsenide Dust&r on &bProgram 2&r will make you one of these "
+		""
+		"It might be worth making a new EBF, one for just Program 1 recipes"
+	]
+	quest.2AB457E29360E3B8.quest_desc: [
+		"Put those dusts we just made into your electric blast furnace and get some hot silicon!"
+		""
+		"Holding a hot ingot will damage you, but you have to for this quest because I'm a little evil"
+		""
+		"You will need to cool it, in this case with a chemical bath"
+	]
+	quest.2AB457E29360E3B8.quest_subtitle: "Hot potato"
+	quest.2AEDB489A017AAF9.quest_desc: ["This uses even more steam! It might be time to build another boiler"]
+	quest.2AEDB489A017AAF9.quest_subtitle: "Full steam ahead!"
+	quest.2B9BA85662BF637C.quest_desc: ["Engraved wafers need to be cut into the appropriate size, so back to the Cutter we go!"]
+	quest.2C28217E1131A63A.quest_desc: [
+		"Congratulations! "
+		""
+		"With the Advanced Integrated Circuit you have successfully made it to High Voltage!"
+		""
+		"You can toss out those old recipes for Basic Electronic Circuits and Good Electronic Circuits and replace them with their Integrated versions"
+	]
+	quest.2C28217E1131A63A.quest_subtitle: "A new era"
+	quest.2C28217E1131A63A.title: "Advanced Integrated Circuit"
+	quest.307F92868E0F4EB3.quest_desc: ["Biomass is useful for many things like ethanol and methanol production"]
+	quest.3578F6AB3A810572.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks."
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by the &6AllTheMods Team&r, without explicit permission."
+		""
+		""
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
+	quest.358706CA93DC2A9C.quest_desc: ["Cook the dust up in the &aEBF&r and cool it down in the &eChemical Bath"]
+	quest.3DCCEDC5A817EBEB.quest_desc: [
+		"You can use a GT Assembler or a regular crafting grid to make this. Since pattern space is precious, especially for the GT Assembler, perhaps a Crafter or Molecular Assembler can handle putting it together"
+		""
+		"Swap out the LV Energy Hatches on your &eElectric Blast Furnace&r for these and your EBF can now process &6HV&r recipes! "
+		""
+		"Make sure you upgrade your power source too! "
+	]
+	quest.3DCCEDC5A817EBEB.quest_subtitle: "EBF Upgrades"
+	quest.41FCD7F5B7E6E261.quest_desc: ["Finally, it is time to electrolyze the clay dust and get that sweet, sweet aluminium dust"]
+	quest.41FCD7F5B7E6E261.quest_subtitle: "A good source of silicon too"
+	quest.428C034C78923B6C.quest_desc: ["When powering multiple machines, keep in mind cable loss!"]
+	quest.428C034C78923B6C.title: "MV Energy Converters"
+	quest.42FD79CEB3426861.quest_desc: [
+		"There are many ways to make lubricant"
+		""
+		"One way I would suggest is to extract fish oil from fish and then distill that into lubricant"
+		""
+		"Lubricant is very useful with a cutter because recipes using it are much faster compared to water for example"
+	]
+	quest.492386DF6CA892BD.quest_subtitle: "Not that kind of brewery"
+	quest.497028C92F886AE0.quest_desc: ["You'll need these for MV Electric Motors, a component for many MV machines"]
+	quest.4AE05E80142C12A6.quest_desc: [
+		"Still crafting resistors in a crafting grid? "
+		""
+		"Take that annealed copper, turn it into fine wire, then add a little glue and carbon to make 4 resistors at once in your Assembler"
+		""
+		"Talk about a recipe upgrade!"
+	]
+	quest.4AE05E80142C12A6.title: "Resistors Revisited"
+	quest.4DD7F3508B757EF0.quest_desc: ["Insert a block of ruby into your cutter to get nine ruby plates"]
+	quest.4E1D5EC061A4AE55.quest_desc: ["A copper ingot and 63mB of oxygen in your arc furnace will make an annealed copper ingot"]
+	quest.4E5FE40373675AED.quest_desc: ["Back into the &ecutter&r!"]
+	quest.51DB667E991E51F0.quest_desc: [
+		"A new setup for ore processing! "
+		""
+		"[ \"\", { \"text\": \"The \" }, { \"text\": \"Sifter \", \"color\":\"yellow\" }, { \"text\": \"replaces the Thermal Centrifuge and 2nd Macerator in the \" }, { \"text\":\"Ore Processing Setup\", \"color\":\"gold\", \"clickEvent\": { \"action\":\"change_page\", \"value\":\"25DBFE887B041E94\" }, \"underlined\":\"true\", \"hoverEvent\": { \"action\":\"show_text\", \"contents\": { \"text\":\"Click here for a reminder\" } } } ]"
+		""
+		"You don't have to build a new setup just for this if you are clever with filters and your item flow, but a new setup is probably less work"
+	]
+	quest.53AF056139DAACDB.quest_desc: [
+		"Macerate those plant balls and make some bio chaff"
+		""
+		"When automating this, make sure you set the output to only 1 bio chaff and not 4. The chance outputs will confuse the autocrafting setup otherwise"
+	]
+	quest.545959C8C28C6F2B.quest_desc: ["Process one of those emerald plates in a Lathe to get your Emerald Lens!"]
+	quest.54A164C737660C4E.quest_desc: [
+		"This is typically used in Ore Processing lines to get alternative byproducts by washing crushed ore in mercury or sodium persulfate"
+		""
+		"In this case though, it can also be used to cool hot silicon ingots"
+	]
+	quest.579A41570D610B07.quest_desc: [
+		"This machine is going to see a lot of use, upgrading it is worth it to keep it processing recipes quickly"
+		""
+		"Consider making multiple of these to help process recipes in parallel"
+	]
+	quest.579A41570D610B07.quest_subtitle: "Where's your lab coat?"
+	quest.57F1B60DEA622275.quest_desc: ["That wafer needs to be cut into chips now, so back to the Cutter with these"]
+	quest.589F47DE51213920.quest_desc: [
+		"Use a &aMortar&r on some coal to get coal dust"
+		""
+		"Put your coal dust through the &eCentrifuge&r to get carbon dust"
+		""
+		"Use that Centrifuge again, with glass dust this time, to get silicon dioxide dust"
+	]
+	quest.589F47DE51213920.title: "Silicon ingredients"
+	quest.5B92DA55541B168B.quest_desc: ["That's right, another &eLaser Engraver&r recipe... these quests are becoming non-linear"]
+	quest.5E90EF7FF530C477.quest_desc: [
+		"Ethanol + Sulfuric Acid in a &eChemical Reactor&r makes Ethylene"
+		""
+		"There are other methods of course, but those involve petrochemistry which we aren't getting into quite yet"
+	]
+	quest.6275C90E5890C1E4.quest_desc: ["Put water on the left and lava on the right of your &erock crusher&r, in the world, then insert a single diorite block in the rock crusher, and watch it create more diorite for you"]
+	quest.6275C90E5890C1E4.quest_subtitle: "Passive aluminium"
+	quest.6275C90E5890C1E4.title: "The clayline"
+	quest.629DC8DED0F6B578.quest_desc: ["Distilling biomass results in ethanol, which is alcohol, but don't tell anyone I told you"]
+	quest.629DC8DED0F6B578.quest_subtitle: "Not for drinking"
+	quest.6300791605A757B0.quest_desc: [
+		"Eight plants in a Compressor will create a plant ball"
+		""
+		"You can also get these as a chance output from the centrifuge when making glue"
+	]
+	quest.6300791605A757B0.quest_subtitle: "Compressed plant matter"
+	quest.63621F0189B6EB1B.quest_desc: ["Making &bvanadium steel dust&r is an MV recipe in the Mixer, so it is time for an upgrade! "]
+	quest.644B16B9618B41BE.quest_desc: [
+		"Process &aRaw Emerald&r or silk-touched &aNether Emerald Ore&r through a Macerator, then Ore Washer the crushed ore, then start &esifting&r the purified ore for &bExquisite&r or &bFlawless&r gems"
+		""
+		"It does have to be GregTech's emerald ore, you can't use regular silk-touched emerald ore for this"
+		""
+		"&e&lHint:&r To find GregTech™ emeralds, look for &dberyllium&r in the Mining Dimension in the netherrack layer!"
+	]
+	quest.662E0A84D755064F.quest_desc: ["Once cooled we can begin to shape the ingot into more useful materials"]
+	quest.688AFF76CF5E599A.quest_desc: [
+		"The cutter will make quick work of the boule and turn it into 16 wafers"
+		""
+		"You can also use these wafers to make cheaper diodes - time to upgrade that recipe!"
+	]
+	quest.6A82827978D3483B.quest_desc: [
+		"Ethylene with even more oxygen will make you Polyethylene"
+		""
+		"Do note you need to use &eProgram 1&r for this recipe"
+		""
+		"You could use air instead of oxygen, but you'll get less Polyethylene out"
+		""
+		"This stuff is very versatile, we'll be using a lot of it, so be sure to make a bunch or better yet make it passively"
+	]
+	quest.6A82827978D3483B.quest_subtitle: "Even more oxygen"
+	quest.6E9126ECA080E725.quest_desc: [
+		"Grind that diorite into diorite dust! You'll also get a small chance at stone dust, which you will need to account for"
+		""
+		"It is recommended that you auto output into a buffer chest/barrel and just trash the stone dust"
+	]
+	quest.707EBA5717938515.quest_desc: ["A necessary component for the &bMV Cutter"]
+	quest.72DACA35906D7E5B.quest_desc: [
+		"Centrifuge the diorite dust to get clay dust and mirabilite dust"
+		""
+		"The mirabilite can be saved for later processing, if you like"
+		""
+		"The next step just uses clay dust, so you'll have to do something with that mirabilite dust"
+	]
+	quest.72E5439299E957A8.quest_desc: [
+		"Use that &eExtractor&r to get your copper in a liquid state"
+		""
+		"&eWire Cut&r the Kanthal ingots"
+		""
+		"&eBend&r that Aluminium"
+		""
+		"Then put it all together in your &eAssembler&r!"
+		""
+		"Replace the Cupronickel Coils on your &aEBF&r with this stuff"
+	]
+	quest.7963008B930D84BB.quest_desc: [
+		"This machine is very useful for acquiring &dchromium dust&r, which we'll need to make &bstainless steel dust&r and &bvanadium steel dust"
+		""
+		"You could chain process Redstone Dust for Ruby Dust to then &eElectrolyze&r for &dChromium Dust"
+	]
+	quest.7EFA4F2C0A895502.quest_desc: ["A Glass Lens (Green) can also make this, but making the colored glass lens is an HV recipe"]
+	task.0ED34925D7A494BF.title: "Sifter"
+	task.196DF8FE38484BD9.title: "Quests By AllTheMods"
+	task.3165B02F2BFFEDDA.title: "Chemical Reactor"
+	task.427138127BEBAEAF.title: "Carbon dust"
+	task.47A9907066F31663.title: "A Brewery"
+	task.71567A9437A86C2F.title: "Any MV Energy Converter"
+	task.77EF6FE6C54C104A.title: "Arc Furnace"
+	task.7B46FA23AF26BF76.title: "Aluminum Ingot"
+	task.7FC8CE068042076A.title: "Quests By AllTheMods"
+}

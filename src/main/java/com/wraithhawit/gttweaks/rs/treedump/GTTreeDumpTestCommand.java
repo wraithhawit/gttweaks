@@ -65,10 +65,10 @@ public final class GTTreeDumpTestCommand {
             source.sendFailure(Component.literal("no pattern grid at " + gridPos.toShortString()));
             return 0;
         }
-        GTRecipe lvWire = find(level, GTRecipeTypes.WIREMILL_RECIPES, 1, 1);
-        GTRecipe highWire = find(level, GTRecipeTypes.WIREMILL_RECIPES, 2, 8);
-        GTRecipe lvBlast = find(level, GTRecipeTypes.BLAST_RECIPES, 0, 2);
-        GTRecipe highBlast = find(level, GTRecipeTypes.BLAST_RECIPES, 4, 8);
+        GTRecipe lvWire = find(level, GTRecipeTypes.WIREMILL_RECIPES.get(), 1, 1);
+        GTRecipe highWire = find(level, GTRecipeTypes.WIREMILL_RECIPES.get(), 2, 8);
+        GTRecipe lvBlast = find(level, GTRecipeTypes.BLAST_RECIPES.get(), 0, 2);
+        GTRecipe highBlast = find(level, GTRecipeTypes.BLAST_RECIPES.get(), 4, 8);
         List<ResourceLocation> wiremills = new ArrayList<>();
         for (String tier : TIERS) {
             wiremills.add(ResourceLocation.fromNamespaceAndPath("gtceu", tier + "_wiremill"));
@@ -118,7 +118,7 @@ public final class GTTreeDumpTestCommand {
             source.sendFailure(Component.literal("need a pattern grid and an RS Pattern Buffer"));
             return 0;
         }
-        GTRecipe blast = find(level, GTRecipeTypes.BLAST_RECIPES, 0, 2);
+        GTRecipe blast = find(level, GTRecipeTypes.BLAST_RECIPES.get(), 0, 2);
         var network = grid.getNetworkForItem();
         if (blast == null || network == null) {
             source.sendFailure(Component.literal("no MV blast recipe or no network"));

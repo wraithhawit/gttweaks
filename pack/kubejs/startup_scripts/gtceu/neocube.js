@@ -4,7 +4,7 @@
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('neocube', 'multiblock')
         .rotationState(RotationState.ALL)
-        .recipeTypes(GTRecipeTypes.get('assembly_line'))
+        .recipeTypes('assembly_line_recipes')
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
         .recipeModifier(GTRecipeModifiers.OC_PERFECT_SUBTICK)
         .pattern(definition => FactoryBlockPattern.start(RelativeDirection.FRONT, RelativeDirection.UP, RelativeDirection.LEFT)
@@ -16,7 +16,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .slice('FCFFFFCF', 'LALLLLAL', 'GLFFFFLG', 'GIF  FIG', 'GIF  FIG', 'GIF  FIG', 'GIF  FIG', 'GIF  FIG', 'GLFFFFLG', 'LALLLLAL', 'GCGGGGCG', ' S    S ')
             .slice('FCCCCCCF', 'LAAAAAAL', 'LALIILAL', 'LAI  IAL', 'LAI  IAL', 'LAI  IAL', 'LAI  IAL', 'LAI  IAL', 'LALIILAL', 'LAAAAAAL', 'GCCCCCCG', ' SSSSSS ')
             .slice('FFFFFFFF', 'LLLLLLLL', 'GLGGGGLG', 'GLG  GLG', 'GLG  GLG', 'GLG  GLG', 'GLG  GLG', 'GLG  GLG', 'GLGGGGLG', 'LLLLLLLL', 'GGGGGGDK', '        ')
-            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where('K', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .where('S', Predicates.blocks(GTBlocks.CASING_STEEL_SOLID.get())
                 .or(Predicates['abilities(com.gregtechceu.gtceu.api.machine.multiblock.PartAbility)'](PartAbility.INPUT_ENERGY).setMinGlobalLimited(1).setMaxGlobalLimited(2))
             )

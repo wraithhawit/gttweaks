@@ -36,7 +36,7 @@ public class CircuitSlotCountFixMixin {
     private static boolean gttweaks$loggedOnce = false;
 
     @ModifyArg(
-            method = "lambda$createCircuitSlotSyncValue$11",
+            method = "lambda$createCircuitSlotSyncValue$14",
             at = @At(
                     value = "INVOKE",
                     target = "Lcom/gregtechceu/gtceu/common/item/behavior/IntCircuitBehaviour;"

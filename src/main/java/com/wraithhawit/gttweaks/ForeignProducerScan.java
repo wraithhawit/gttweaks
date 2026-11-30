@@ -327,14 +327,14 @@ final class ForeignProducerScan {
      */
     private void costGT(String id, GTRecipe gt, Map<Material, GTCost> gtCost) {
         final Set<Material> consumed = new HashSet<>();
-        for (Content content : gt.getInputContents(GTRecipeCapabilities.ITEM)) {
+        for (Content content : gt.getInputContents(GTRecipeCapabilities.ITEM.get())) {
             if (content.content() instanceof SizedIngredient sized) {
                 for (ItemStack stack : sized.getItems()) {
                     addIfResolved(consumed, resolveItem(stack.getItem()));
                 }
             }
         }
-        for (Content content : gt.getInputContents(GTRecipeCapabilities.FLUID)) {
+        for (Content content : gt.getInputContents(GTRecipeCapabilities.FLUID.get())) {
             if (content.content() instanceof SizedFluidIngredient fluid) {
                 for (FluidStack stack : fluid.getFluids()) {
                     addIfResolved(consumed, resolveFluid(stack.getFluid()));
@@ -344,14 +344,14 @@ final class ForeignProducerScan {
         final long voltage = voltage(gt);
         final String type = String.valueOf(BuiltInRegistries.RECIPE_TYPE.getKey(gt.getType()));
         final Set<Material> made = new HashSet<>();
-        for (Content content : gt.getOutputContents(GTRecipeCapabilities.ITEM)) {
+        for (Content content : gt.getOutputContents(GTRecipeCapabilities.ITEM.get())) {
             if (content.content() instanceof SizedIngredient sized) {
                 for (ItemStack stack : sized.getItems()) {
                     addIfResolved(made, resolveItem(stack.getItem()));
                 }
             }
         }
-        for (Content content : gt.getOutputContents(GTRecipeCapabilities.FLUID)) {
+        for (Content content : gt.getOutputContents(GTRecipeCapabilities.FLUID.get())) {
             if (content.content() instanceof SizedFluidIngredient fluid) {
                 for (FluidStack stack : fluid.getFluids()) {
                     addIfResolved(made, resolveFluid(stack.getFluid()));
@@ -407,7 +407,7 @@ final class ForeignProducerScan {
     }
 
     private static long voltage(GTRecipe gt) {
-        for (Content content : gt.getTickInputContents(GTRecipeCapabilities.EU)) {
+        for (Content content : gt.getTickInputContents(GTRecipeCapabilities.EU.get())) {
             if (content.content() instanceof EnergyStack energy && !energy.isEmpty()) {
                 return energy.voltage();
             }
@@ -478,7 +478,7 @@ final class ForeignProducerScan {
 
     private Resolved resolveItem(Item item) {
         final MaterialEntry entry = ChemicalHelper.getMaterialEntry(item);
-        if (entry != null && !entry.isEmpty() && usable(entry.material())) {
+        if (entry != null && usable(entry.material())) {
             return new Resolved(entry.material(), "gt", item, null);
         }
         for (TagKey<Item> tag : item.builtInRegistryHolder().tags().toList()) {
@@ -517,7 +517,7 @@ final class ForeignProducerScan {
     }
 
     private static boolean usable(Material material) {
-        return material != null && !material.isNull();
+        return material != null;
     }
 
     /** How many GregTech recipes take the produced item or fluid as an input, cached per thing. */
@@ -527,7 +527,7 @@ final class ForeignProducerScan {
                 final ItemStack stack = new ItemStack(item);
                 int count = 0;
                 for (GTRecipe gt : gtRecipes) {
-                    for (Content content : gt.getInputContents(GTRecipeCapabilities.ITEM)) {
+                    for (Content content : gt.getInputContents(GTRecipeCapabilities.ITEM.get())) {
                         if (content.content() instanceof SizedIngredient sized && sized.ingredient().test(stack)) {
                             count++;
                             break;
@@ -542,7 +542,7 @@ final class ForeignProducerScan {
                 final FluidStack stack = new FluidStack(fluid, 1000);
                 int count = 0;
                 for (GTRecipe gt : gtRecipes) {
-                    for (Content content : gt.getInputContents(GTRecipeCapabilities.FLUID)) {
+                    for (Content content : gt.getInputContents(GTRecipeCapabilities.FLUID.get())) {
                         if (content.content() instanceof SizedFluidIngredient sized
                                 && sized.ingredient().test(stack)) {
                             count++;

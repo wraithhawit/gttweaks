@@ -247,7 +247,7 @@ public class TestMachineCommand {
                     .map(holder -> (GTRecipe) holder.value())
                     .toList();
         } catch (Throwable t) {
-            LOGGER.error("[gttweaks] could not list recipes for {}: {}", type.registryName, t.toString());
+            LOGGER.error("[gttweaks] could not list recipes for {}: {}", type.id, t.toString());
             return List.of();
         }
     }
@@ -302,13 +302,13 @@ public class TestMachineCommand {
         final IO io = result.io();
         final boolean out = io == IO.OUT;
         final String phrase;
-        if (capability == GTRecipeCapabilities.ITEM) {
+        if (capability == GTRecipeCapabilities.ITEM.get()) {
             phrase = out ? "no room for the item output" : "not enough item input";
-        } else if (capability == GTRecipeCapabilities.FLUID) {
+        } else if (capability == GTRecipeCapabilities.FLUID.get()) {
             phrase = out ? "no room for the fluid output" : "not enough fluid input";
-        } else if (capability == GTRecipeCapabilities.EU) {
+        } else if (capability == GTRecipeCapabilities.EU.get()) {
             phrase = out ? "no room for the power output - needs a dynamo hatch" : "not enough power input";
-        } else if (capability == GTRecipeCapabilities.CWU) {
+        } else if (capability == GTRecipeCapabilities.CWU.get()) {
             phrase = out ? "no room for the computation output" : "not enough computation";
         } else if (capability == null) {
             phrase = "the machine has no handler for what this recipe needs";
@@ -534,16 +534,16 @@ public class TestMachineCommand {
 
         static Buses of(IRecipeLogicMachine logic) {
             final Buses buses = new Buses();
-            collect(logic, IO.IN, GTRecipeCapabilities.ITEM, NotifiableItemStackHandler.class, buses.items);
-            collect(logic, IO.BOTH, GTRecipeCapabilities.ITEM, NotifiableItemStackHandler.class, buses.items);
-            collect(logic, IO.IN, GTRecipeCapabilities.FLUID, NotifiableFluidTank.class, buses.fluids);
-            collect(logic, IO.BOTH, GTRecipeCapabilities.FLUID, NotifiableFluidTank.class, buses.fluids);
-            collect(logic, IO.OUT, GTRecipeCapabilities.ITEM, NotifiableItemStackHandler.class, buses.outputItems);
-            collect(logic, IO.OUT, GTRecipeCapabilities.FLUID, NotifiableFluidTank.class, buses.outputFluids);
-            collect(logic, IO.IN, GTRecipeCapabilities.ITEM, ProgrammableCircuitSlotTrait.class, buses.circuits);
-            collect(logic, IO.BOTH, GTRecipeCapabilities.ITEM, ProgrammableCircuitSlotTrait.class, buses.circuits);
-            collect(logic, IO.IN, GTRecipeCapabilities.EU, NotifiableEnergyContainer.class, buses.energy);
-            collect(logic, IO.BOTH, GTRecipeCapabilities.EU, NotifiableEnergyContainer.class, buses.energy);
+            collect(logic, IO.IN, GTRecipeCapabilities.ITEM.get(), NotifiableItemStackHandler.class, buses.items);
+            collect(logic, IO.BOTH, GTRecipeCapabilities.ITEM.get(), NotifiableItemStackHandler.class, buses.items);
+            collect(logic, IO.IN, GTRecipeCapabilities.FLUID.get(), NotifiableFluidTank.class, buses.fluids);
+            collect(logic, IO.BOTH, GTRecipeCapabilities.FLUID.get(), NotifiableFluidTank.class, buses.fluids);
+            collect(logic, IO.OUT, GTRecipeCapabilities.ITEM.get(), NotifiableItemStackHandler.class, buses.outputItems);
+            collect(logic, IO.OUT, GTRecipeCapabilities.FLUID.get(), NotifiableFluidTank.class, buses.outputFluids);
+            collect(logic, IO.IN, GTRecipeCapabilities.ITEM.get(), ProgrammableCircuitSlotTrait.class, buses.circuits);
+            collect(logic, IO.BOTH, GTRecipeCapabilities.ITEM.get(), ProgrammableCircuitSlotTrait.class, buses.circuits);
+            collect(logic, IO.IN, GTRecipeCapabilities.EU.get(), NotifiableEnergyContainer.class, buses.energy);
+            collect(logic, IO.BOTH, GTRecipeCapabilities.EU.get(), NotifiableEnergyContainer.class, buses.energy);
             buses.detectNetworkBacked();
             return buses;
         }
@@ -626,7 +626,7 @@ public class TestMachineCommand {
             // Per recipe: a rejected write on one recipe must not read as a rejected write on
             // every recipe after it.
             writeRejected = false;
-            for (Content content : recipe.getInputContents(GTRecipeCapabilities.ITEM)) {
+            for (Content content : recipe.getInputContents(GTRecipeCapabilities.ITEM.get())) {
                 if (!(content.content() instanceof SizedIngredient sized)) {
                     continue;
                 }
@@ -667,7 +667,7 @@ public class TestMachineCommand {
                     remaining -= portion.getCount();
                 }
             }
-            for (Content content : recipe.getInputContents(GTRecipeCapabilities.FLUID)) {
+            for (Content content : recipe.getInputContents(GTRecipeCapabilities.FLUID.get())) {
                 if (!(content.content() instanceof SizedFluidIngredient sized)) {
                     continue;
                 }

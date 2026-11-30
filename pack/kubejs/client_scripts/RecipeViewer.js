@@ -14,28 +14,26 @@ const runicYEET = [
 
 RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
     allthemods.remove('quarryplus:adv_quarry')
-    // gttweaks: this instance has GregTech, so Greg Stars are made in the Star Forge and the
-    // compression recipes are restored in server_scripts/mods/AllTheTweaks/Recipes.js. Keep these
-    // visible in EMI to match. Client scripts do not reload with /reload.
     // allthemods.remove('allthetweaks:greg_star')
     // allthemods.remove('allthetweaks:greg_star_block')
-    //
+
     // for (let i = 1; i < 10; i++) {
     //     allthemods.remove(`allthecompressed:greg_star_block_${i}x`)
     // }
 
+    allthemods.remove('mysticalagriculture:yellorium_essence');
+    allthemods.remove('mysticalagriculture:yellorium_seeds');
+
     //allthemods.remove('relics:researching_table')
-    // gttweaks: the infinite disks are craftable (server_scripts/mods/Extra Disks/Recipes.js), so keep
-    // them visible in EMI. Client scripts do not reload with /reload.
-    // allthemods.remove("extradisks:infinite_chemical_storage_block")
-    // allthemods.remove("extradisks:infinite_chemical_storage_disk")
-    // allthemods.remove("extradisks:infinite_chemical_storage_part")
-    // allthemods.remove("extradisks:infinite_fluid_storage_block")
-    // allthemods.remove("extradisks:infinite_fluid_storage_disk")
-    // allthemods.remove("extradisks:infinite_fluid_storage_part")
-    // allthemods.remove("extradisks:infinite_item_storage_block")
-    // allthemods.remove("extradisks:infinite_item_storage_disk")
-    // allthemods.remove("extradisks:infinite_item_storage_part")
+    allthemods.remove("extradisks:infinite_chemical_storage_block")
+    allthemods.remove("extradisks:infinite_chemical_storage_disk")
+    allthemods.remove("extradisks:infinite_chemical_storage_part")
+    allthemods.remove("extradisks:infinite_fluid_storage_block")
+    allthemods.remove("extradisks:infinite_fluid_storage_disk")
+    allthemods.remove("extradisks:infinite_fluid_storage_part")
+    allthemods.remove("extradisks:infinite_item_storage_block")
+    allthemods.remove("extradisks:infinite_item_storage_disk")
+    allthemods.remove("extradisks:infinite_item_storage_part")
 
     let $DyeColor = Java.loadClass("net.minecraft.world.item.DyeColor")
     for (let color of $DyeColor.values()) {
@@ -55,15 +53,15 @@ RecipeViewerEvents.removeEntriesCompletely('item', allthemods => {
     allthemods.remove(/mekmm:.*rolling_mill.*/)
 
     allthemods.remove("supplementaries:faucet")
+    allthemods.remove("supplementaries:flint_block")
 
     allthemods.remove('ars_elemental:glyph_nullify_defense')
 })
 
-// RecipeViewerEvents.removeEntriesCompletely('mekanism:chemical', allthemods => {
-//
-//     allthemods.remove('mekmm:uu_matter')
-//     allthemods.remove('mekmm:unstable_dimensional_gas')
-// })
+ //RecipeViewerEvents.removeEntriesCompletely('mekanism:chemical', allthemods => {
+     //allthemods.remove('mekmm:uu_matter')
+     //allthemods.remove('mekmm:unstable_dimensional_gas')
+ //})
 
 RecipeViewerEvents.removeRecipes(event => {
     event.remove(["xycraft_machines:extractor/enderio/grains_of_infinity"])
@@ -99,9 +97,9 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
         "bigreactors:reinforced_reactorcreativewatergenerator",
         "bigreactors:basic_turbinecreativesteamgenerator",
         "bigreactors:reinforced_turbinecreativesteamgenerator",
-        "functionalstorage:creative_vending_upgrade",
+        //"functionalstorage:creative_vending_upgrade",
         "enderio:creative_power",
-        "ae2:creative_storage_cell",
+        //"ae2:creative_storage_cell",
         "mysticalagriculture:creative_soulium_dagger",
         "modularrouters:creative_module",
         "modern_industrialization:replicator",
@@ -150,15 +148,6 @@ RecipeViewerEvents.removeEntries('item', allthemods => {
     if (Platform.isLoaded("hyperbox")) {
         allthemods.remove("hyperbox:hyperbox")
     }
-
-    // gttweaks: GregTech's blocks of these materials are no longer made; every recipe now gives the
-    // AllTheTweaks, All the Compressed or AE2 block (server_scripts/gttweaks/duplicate_recipes.js).
-    allthemods.remove([
-        "gtceu:nether_star_block",
-        "gtceu:ender_pearl_block",
-        "gtceu:flint_block",
-        "gtceu:certus_quartz_block"
-    ])
 
     allthemods.remove(stack => {
         if (stack.id == "evilcraft:dark_tank") {

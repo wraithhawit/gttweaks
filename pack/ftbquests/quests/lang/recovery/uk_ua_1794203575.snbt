@@ -1,0 +1,15 @@
+{
+	"chapters/pneumaticcraft.snbt": {
+		quest.7040CA41C0A3C2F2.quest_desc: {
+			new: [
+				"&3PCB Blueprints&r ON SALE NOW for 8 Emeralds. (Only for a limited time)."
+				"{@pagebreak}"
+			]
+			old: [
+				"&3PCB Blueprints&r ON SALE NOW for 8 Emeralds. (Only for a limited time)."
+				"{@pagebreak}"
+				"(new page placeholder text)"
+			]
+		}
+	}
+}

@@ -1,0 +1,190 @@
+{
+	quest.0262E0D49A12F817.quest_subtitle: "Upgrades!"
+	quest.03B5D467E76C5B8A.quest_desc: [
+		"I hope you've been keeping up with your ore gathering and processing!"
+		""
+		"You can get &dRutile Dust&r from several methods:"
+		"&eElectrolyzing&r 15 Bauxite dust"
+		"[ \"\", { \"text\": \"EBF \", \"color\": \"green\", \"hoverEvent\": { \"action\": \"show_text\", \"contents\": { \"text\": \"Electric Blast Furnace\" } } }, { \"text\": \"10 Ilmenite and 4 Carbon together\" }]"
+		"&6Ore Process&r Ilmenite or Bauxite for a chanced output"
+		"&eChemical Bath&r Aluminium in &3Sodium Persulfate&r for a higher chanced output"
+		""
+		"&cRemember:&r Chanced outputs increase with the tier of the machine"
+	]
+	quest.03B5D467E76C5B8A.quest_subtitle: "More like futile dust"
+	quest.0911814AFFFCF885.quest_desc: ["4 Nickel dust and 1 Chromium dust in a &eMixer&r is all you'll need for some Nichrome!"]
+	quest.0D573979B25FAC48.quest_desc: [
+		"Keep in mind, each Energy Hatch can accept 2 Amps of power"
+		""
+		"Many machines accept two (or more) Energy Hatches, which means you can feed 4 Amps in and unlock processing at a higher voltage tier!"
+	]
+	quest.0D9D1462C676C050.quest_subtitle: "Time"
+	quest.0F6FB959B352121D.quest_desc: [
+		"Have you been having any voltage issues? Well, this wire will help!"
+		""
+		"This wire is &3superconducting&r, so it does not lose any voltage no matter how far the wire travels"
+	]
+	quest.0FFF764AA07D6DFC.quest_desc: ["A little &9water&r on &aProgram 1&r with this will get you plenty of &7Steam"]
+	quest.11AAA1DCB452DFFC.quest_subtitle: "For"
+	quest.130DDACA0E38A8E8.quest_desc: ["Burning 16 logs on &bProgram 3&r will produce Heavy Oil"]
+	quest.1E8D496B1CC4F69B.quest_desc: [
+		"&eChemical react&r some sodium dust and potassium dust together to get... sodium potassium"
+		""
+		"&bPotassium dust&r you can get by making tiny piles of the stuff from the salt water with ghast tears in a &eChemical Reactor&r recipe"
+	]
+	quest.228D1C880563CCBB.quest_desc: [
+		"Ah, this brings me back, it's almost like we're back in the Steam Age"
+		""
+		"This gets us more steam than those boilers did though"
+	]
+	quest.2DDA8AC73C2D50B4.quest_desc: [
+		"Styrene + Butadiene + Oxygen or Air in a &eChemical Reactor&r gets you the raw dust of the highest tier of rubber available"
+		""
+		"It is recommended you use Oxygen rather than Air here, as you get the most that way"
+	]
+	quest.2E47C92E3E8D826A.quest_desc: [
+		"&c&lStop! Do not pass Go! Do not collect $200!"
+		""
+		"Did you complete all the other quests in this chapter already? "
+		""
+		"Oh, you did? "
+		""
+		"Good work, off you go then!"
+	]
+	quest.2E47C92E3E8D826A.quest_subtitle: "Onwards to IV!"
+	quest.33DAA602B385A55D.quest_desc: ["A very hot ingot indeed! This one requires the &bNichrome Coil Blocks&r on your &aEBF&r to process!"]
+	quest.3406646DF9585AB8.quest_desc: ["Silicon dust, water, methane, and chlorine combine in your &eChemical Reactor&r on &aProgram 2&r to make this "]
+	quest.3406646DF9585AB8.quest_subtitle: "Try saying this 3 times fast"
+	quest.3619CD5AAD5E3691.quest_desc: ["&aDistill&r your &eLightly Steam Cracked Naphtha&r to acquire &6Butadiene"]
+	quest.3762F8137BFD5A74.quest_desc: ["The &aCracker&r doesn't get you oil, but it does allow for processing the byproducts more efficiently! "]
+	quest.3B4F326D72E794D3.quest_desc: [
+		"This is where the &aCracker&r comes in handy, as it doesn't lose any of your hard earned Naphtha when cracking"
+		""
+		"An alternative is to use a &eChemical Reactor&r, but that loses half the Naphtha!"
+		""
+		"You probably want to make another &aDistillation Tower&r to distill this"
+	]
+	quest.3BEDF19CD79D53D5.quest_desc: [
+		"The &aDistillation Tower&r serves as the foundation for &dOil Processing&r which can turn oil into many more useful forms"
+		""
+		"When building the Tower, you will need it to be &c1 + Fluid Outputs tall&r to process recipes correctly"
+		""
+		"&eFor example&r, if the recipe you want to run outputs 5 fluids, then your tower must be at least 6 tall with 5 output hatches "
+		""
+		"The max size is a 3x3x13 structure"
+		""
+		"&bRemember:&r For how to build multiblocks, look at the uses of the multiblock controller in JEI for the &3Multiblock Info&r page"
+		""
+		"How you get the oil is left up to you! A couple options are outlined in the quests below"
+	]
+	quest.3BEDF19CD79D53D5.quest_subtitle: "Ah finally, real fluid processing"
+	quest.3D9B7855B5616DCE.quest_subtitle: "Circuit"
+	quest.450B3C0520D6B2BB.quest_desc: [
+		"Slap one of these down and start drilling! This will unearth the ancient oils from beneath the crust of bedrock"
+		""
+		"The majority of what you'll find with this is &eRaw Oil&r, but you can also find Natural Gas and other oil variants! You can use the &6HV Prospector&r in &bFluid Mode&r to determine what lies beneath"
+		""
+		"Do keep in mind, the oils in the chunk will deplete over time, so you will need to move the Fluid Drilling Rig occasionally"
+	]
+	quest.46F1A93B071CD980.quest_desc: ["Benzene + Ethylene in a &eChemical Reactor&r will result in &bStyrene"]
+	quest.511FB322F176D88C.quest_desc: [
+		"Finally, the highest tier of rubber, &dStyrene Butadiene Rubber"
+		""
+		"You can coat wires using very little of this, and it will come in handy later on when making higher tier conveyor modules"
+	]
+	quest.5241693278027FFD.quest_desc: [
+		"We'll pretend that it's fine"
+		""
+		"At &5EV&r we're dealing with more than 1000 Volts! We're practically electrical linemen, just please don't try this at home"
+	]
+	quest.5241693278027FFD.quest_subtitle: "This is fine, &5EV&rerything is fine"
+	quest.5500BDFA7A5D04EB.quest_desc: [
+		"Another &aEBF&r upgrade? Yep! "
+		""
+		"This will allow us to smelt higher tier ingots, like HV Superconducting metal!"
+	]
+	quest.5D58E5CB4F4BDAD5.quest_desc: ["Add another lens to the collection! Laser Engravers abound if you've been making one per lens"]
+	quest.5D58E5CB4F4BDAD5.title: "Low Power Integrated Chip"
+	quest.60736D37F7705B39.quest_desc: [
+		"That is one hot ingot! Cool it off in your &aVacuum Freezer"
+		""
+		"Requires those Kanthal Coil Blocks on your &aEBF"
+	]
+	quest.6338544F8530118F.quest_desc: [
+		"The mid-tier rubber! You probably won't use it for this, as you have access to the highest tier of rubber"
+		""
+		"Some recipes in the future do require specifically &9Silicone Rubber&r, which is why we made it"
+	]
+	quest.6445DEC19DD55A34.quest_subtitle: "Recipe"
+	quest.6464CF4B189D3DC7.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks."
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by the &6AllTheMods Team&r, without explicit permission."
+		""
+		""
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
+	quest.6805CC8AD6010F33.quest_desc: [
+		"This unlocks a single recipe for us, the &1IV&r Circuit!"
+		""
+		"Don't rush ahead and just craft this and the circuit thinking that you can skip this age though"
+	]
+	quest.6805E4C7F6FBAC77.quest_desc: ["Distilling &bRaw Oil&r results in the most &eSulfuric Naphtha&r, but you can get it from the other oil types too"]
+	quest.6A54E73E212BB1AF.quest_desc: [
+		"&6Sulfuric Gas&r from &aOil Distillation&r can be made into &7Refinery Gas"
+		""
+		"Refinery Gas can then be &aCracked&r into a different form depending on what you want to distill out of it"
+		""
+		"&3Light Hydro Cracked Gas&r is a great source of &dMethane&r and Hydrogen!"
+		""
+		"A alternative but slower route might be to &eCentrifuge&r mushrooms or &eDistill&r Fermented Biomass even"
+	]
+	quest.6D082AE4CF9A56DC.quest_desc: [
+		"Once you start blasting ingots at temperatures above &c1800K&r they become too hot to be cooled in a simple bath"
+		""
+		"Enter, the &eVacuum Freezer&r, for all your cooling needs! "
+		""
+		"This machine is great at cooling hot ingots and can even turn many gasses into liquids"
+	]
+	quest.71D4B261AF487062.quest_desc: [
+		"Upgrading your &eAssembler&r means you can make Surface Mounted Devices, or &bSMDs&r for short. These things mean cheaper circuit components!"
+		""
+		"Additionally, this unlocks higher tier energy hatches, time to upgrade your multiblocks!"
+	]
+	quest.7220835BD1F8EBA7.quest_desc: [
+		"&dBarium dust&r you can get by &eElectrolyzing&r &bBarite dust"
+		""
+		"&dMercury&r can come from &eCentrifuging&r Redstone dust or Cinnabar dust"
+		""
+		"In a bind for &dCalcium dust&r? You could always &eElectrolyze&r bone meal!"
+	]
+	quest.78A295D4D1A21BCA.quest_desc: [
+		"A little &dMagnesium dust&r with your Titanium Tetrachloride inside the &aElectric Blast Furnace&r will give you a very &lHOT&r ingot"
+		""
+		"Magnesium you can get from &6Ore Processing&r many things, but my personal favorite is &eElectrolyzing&r Obsidian dust"
+		""
+		"You can reclaim that magnesium and chlorine back by &eElectrolyzing&r the Magnesium Chloride you get"
+		""
+		"You'll need to cool the ingot off in the &aVacuum Freezer&r before you can use it for anything"
+		""
+		"&l&eNote:&r&r A little reminder to double check the temperature requirement for ingot recipes; this one requires something better than Cupronickel Coils, like &bKanthal Coils"
+	]
+	quest.7A0A7DC1C2655EA6.quest_desc: ["&eChemical React&r the &6Sulfuric Naphtha&r with &9Hydrogen&r to rid it of the sulfur"]
+	quest.7ACC4E777A75E043.quest_desc: [
+		"&eElectrolyze&r &btantalite dust&r to acquire &dtantalum dust"
+		""
+		"Also comes as a byproduct of tantalite ore processing!"
+	]
+	quest.7B27B87A520E38B0.quest_desc: ["You'll need an &6HV Chemical Reactor&r with some Chlorine, Carbon dust, and your Rutile dust to make this"]
+	quest.7C134F7838C23059.quest_desc: ["The &dPlatLine™&r is something we'll get into later on, for now be thankful that platinum is plentiful"]
+	quest.7D6AC042FFD0B6D6.quest_desc: ["&aDistill&r your &eLightly Steam Cracked Naphtha&r to acquire &0Benzene"]
+	task.0BC2552079B4ED2A.title: "Quests By AllTheMods"
+	task.12A161B884B5653F.title: "Fluid Drilling Rig"
+	task.309F610CA713BB20.title: "Tantalum Dust"
+	task.3AC5F6DC531CCE3D.title: "Any Fluid Heater"
+	task.443C9F78D6B49249.title: "HV or EV Assembler"
+	task.5685DB13CE250DBA.title: "HV or EV Cutter"
+	task.5976F3A604271467.title: "Quests By AllTheMods"
+	task.5C915E839949FED6.title: "Platinum Ingot"
+	task.7AB26B5B4167E5EC.title: "Titanium Ingot"
+}

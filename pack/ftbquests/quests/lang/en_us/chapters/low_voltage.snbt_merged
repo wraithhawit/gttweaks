@@ -1,0 +1,201 @@
+{
+	quest.01339A8C26CC6E0C.quest_desc: [
+		"Do you already have a setup for RF/FE power generation?"
+		""
+		"In that instance, you could make Energy Converters to turn that RF into EU and cable this to your machines"
+		""
+		"By default it is set to convert EU to RF, so you will need to thwack it with a soft mallet to change it to RF to EU conversion"
+		""
+		"The red side is the EU side and the green sides are for RF/FE. Keep in mind you can rotate the converter by crouch right clicking with a wrench"
+		""
+		"Note: Use wirecutters to enable and disable wire connections to blocks and each other"
+	]
+	quest.01339A8C26CC6E0C.title: "Energy Converters"
+	quest.0251FD45582C3164.quest_subtitle: "Don't sniff this"
+	quest.0718FA338E8BA792.quest_desc: [
+		"A cheaper way to coat wires in rubber!"
+		""
+		"This machine is necessary to coat higher tier wires in rubber to make cables"
+		""
+		"You might want to use this to create your machine hulls once we get some polyethylene in MV"
+	]
+	quest.0D99638C96AB2EEA.quest_desc: ["Why passively generate any resource? Because it is a good idea to generate common resources passively rather than order them on demand, that way you'll have what you need when you need it rather than having to wait a very long time for everything to run\\n\\nSetup the Rock Crusher with water on the left and lava on the right in the world, then insert some cobblestone to make cobblestone\\n\\nOutput the cobblestone into a Forge Hammer to create gravel\\n\\nOutput the gravel into another Forge Hammer to create sand\\n\\nOutput the sand into an Arc Furnace with some Oxygen to make Glass\\n\\nOutput the glass into a Macerator to turn it into Glass Dust\\n\\nOutput the glass dust into a Centrifuge to get Silicon Dioxide\\n\\nOutput the Silicon Dioxide into an Electrolyzer and get Silicon Dust and Oxygen!\\n\\nAll you need to get started is a little Oxygen, given to you in the form of Green Sapphire Dust!"]
+	quest.0D99638C96AB2EEA.quest_subtitle: "You'll need it"
+	quest.0D99638C96AB2EEA.title: "Passive Oxygen Line"
+	quest.0F9829B0A5EEE67B.quest_desc: [
+		"Finally, the diode is within reach"
+		""
+		"You'll need to turn this into small piles of gallium arsenide dust, or set up a recipe to do that for you"
+	]
+	quest.11D16434F78D2C2C.quest_desc: [
+		"You can use an Extractor to get glass in a liquid state for making the diode"
+		""
+		"We'll get to polyethylene later on, so keep in mind that you can upgrade this recipe!"
+	]
+	quest.11D16434F78D2C2C.quest_subtitle: "MV is close at hand!"
+	quest.14C017569BECA2CE.quest_desc: [
+		"Cobaltite Dust can come from ore processing Cobaltite"
+		""
+		"You can find Cobaltite Ore by mining in the Mining Dimension in the Stone layer."
+	]
+	quest.17A935989A9505E1.quest_desc: [
+		"Chemical react water with sulfur trioxide to get sulfuric acid"
+		""
+		"You can get infinite water in your digital storage system by connecting to a Kitchen Sink - just make sure it is set to extract only! Otherwise it will void fluids on insert"
+	]
+	quest.17A935989A9505E1.quest_subtitle: "Just add water!"
+	quest.1906C5D1C80035E4.quest_desc: [
+		"With this machine you can turn one ingot into one plate easy-peasy"
+		""
+		"Further processing of plates will turn them into foils"
+	]
+	quest.1906C5D1C80035E4.quest_subtitle: "Cheaper plates"
+	quest.1A000021C07943C4.quest_desc: ["Take that steam you were making and turn it into EU!"]
+	quest.1A000021C07943C4.quest_subtitle: "No Power No Problem"
+	quest.23B55A8C7D6482FF.quest_desc: [
+		"Grab your tools and open up the maintenance hatch, there are problems to fix!"
+		""
+		"With the appropriate tools you can click on the maintenance hatch to rectify any and all issues"
+		""
+		"Which tools you ask? When you open the GUI of the Maintenance Hatch you should see a little wrench icon floating off on the right, mouse over it and it will tell you"
+		""
+		"Once that is done, your new EBF is all ready to use!"
+		""
+		"Be aware, problems can arise again, but it is not often and is easy to fix"
+	]
+	quest.23B55A8C7D6482FF.quest_subtitle: "That's right, it is broken"
+	quest.25DBFE887B041E94.quest_desc: [
+		"Macerator -> Ore Washer -> Thermal Centrifuge -> Macerator"
+		""
+		"This is one setup for ore processing, you can check JEI for other possible setups!"
+		""
+		"Once you have this setup built at HV you will get many byproducts"
+		""
+		"Byproducts are often used for recipes further on, so be sure to revisit this at HV and keep them!"
+		""
+		"There are many ways to automate this setup, so it is left as an exercise for the reader"
+		""
+		"[ \"\", { \"text\": \"Note: \", \"color\":\"#FFFF55\", \"bold\":\"true\" }, { \"text\": \"The Ore Washer requires \" }, { \"text\": \"water\", \"color\":\"#5555FF\" }, { \"text\": \" and a \" }, { \"text\":\"Programmed Circuit\", \"color\":\"#FFAA00\", \"clickEvent\": { \"action\":\"change_page\", \"value\":\"4875FB6628C1FCDC\" }, \"underlined\":\"true\", \"hoverEvent\": { \"action\":\"show_text\", \"contents\": { \"text\":\"Click here for a reminder\" } } }, { \"text\":\" setting to run\" } ]"
+	]
+	quest.25DBFE887B041E94.quest_subtitle: "The basics"
+	quest.25DBFE887B041E94.title: "Ore Processing"
+	quest.2A26032DC9C8CFD6.quest_desc: [
+		"With a wiremill you can turn an ingot into two 1x wires"
+		""
+		"This also unlocks cheaper fine wire recipes"
+	]
+	quest.2A26032DC9C8CFD6.quest_subtitle: "Cheaper wires"
+	quest.2BE4B6F1CCAA36AC.quest_desc: ["The mixer takes multiple materials and mixes them into a new material, very useful for higher quality steels and metal mixtures"]
+	quest.2E2B6921723681C7.quest_desc: [
+		"If you get lucky, you may find Realgar which can be turned into Arsenic directly in a centrifuge"
+		""
+		"Cobaltite can be electrolyzed directly to get Arsenic, but that's at MV. Also you'll get more arsenic for your cobaltite by making Arsenic Trioxide Dust and electrolyzing that"
+	]
+	quest.313AA0A45CD2BBB9.quest_desc: ["To make wrought iron you need to smelt Iron Nuggets into Wrought Iron Nuggets"]
+	quest.402B0C7242A00309.quest_desc: [
+		"You have to start making Sodium Persulfate to put in a Chemical Bath, replacing the Ore Washer in a separate Ore Processing Setup for a chance at Gallium Dust when processing Bauxite."
+		""
+		"At HV+ you can Ore Process Bauxite or Sphalerite as another method of obtaining gallium."
+	]
+	quest.4059373B88845C6F.quest_desc: ["The &eChemical Bath&r is used in &aOre Processing&r lines to get certain &dbyproducts&r by washing crushed ores in mercury or sodium persulfate"]
+	quest.439C8AEBE9E1C666.quest_desc: [
+		"I hope you still have that Alloy Smelter handy!"
+		""
+		"Copper and Nickel together in an Alloy Smelter make Cupronickel, which you'll need to create the Coils for the Electric Blast Furnace"
+	]
+	quest.4835BE1596B65206.quest_desc: ["Salt and Sulfuric Acid on Program 1 will make Sodium Bisulfate"]
+	quest.4875FB6628C1FCDC.quest_desc: [
+		"Many machines use a programmed circuit setting to determine what recipes can be processed"
+		""
+		"You'll find the option to change the programmed circuit setting in the machine's GUI, just select the program that corresponds to the recipe you are running and it will start running"
+		""
+		"You don't need to craft a programmed circuit"
+		""
+		"Often it is easier to dedicate a machine to a specific program setting and make a new one rather than change program settings manually for different crafting recipes"
+	]
+	quest.4D6885EFA4EE272F.quest_desc: [
+		"You've been remembering to batch craft things, right?"
+		""
+		"I'll give you a pass this time and assume you have"
+	]
+	quest.4D6885EFA4EE272F.quest_subtitle: "Onwards to MV!"
+	quest.4E55A1169742B901.quest_desc: ["Eventually you'll want more steam than the single block boilers can provide. When that happens, make way for the Large Bronze Boiler!"]
+	quest.4E55A1169742B901.quest_subtitle: "Steam producing Multiblock"
+	quest.504DEE88DFDBD380.quest_desc: [
+		"Similar to the steam age, this will turn solid metals into their fluid form"
+		""
+		"Additionally, this will get you the Raw Rubber Pulp"
+	]
+	quest.504DEE88DFDBD380.quest_subtitle: "Liquidizing your assets"
+	quest.512BD9BCA43AEE83.quest_desc: [
+		"The electrolyzer will separate compounds into constituent compounds based on their electric charge"
+		""
+		"In our case, it will separate the &dArsenic Trioxide&r into &eArsenic&r and &bOxygen"
+	]
+	quest.512BD9BCA43AEE83.quest_subtitle: "Shock me like an electric eel"
+	quest.513832144F0EA96D.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks."
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by the &6AllTheMods Team&r, without explicit permission."
+		""
+		""
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
+	quest.5143E0F48520D41B.quest_desc: [
+		"Chemical react sulfur dioxide with more oxygen to make sulfur trioxide"
+		""
+		"Oxygen is very important, you may want to go back and dedicate an entire setup to passively produce it if you haven't already"
+	]
+	quest.5C1BB559DD83E88F.quest_desc: ["Upgrading your machines will grant you access to new recipes and increase their processing speed\\n\\nThis is called overclocking and can be configured in the GUI of the machine if you do not want to overclock (to conserve power for example)\\n\\nOverclocking a recipe results in it processing twice as fast but using four times as much power - overall this means twice as much energy is used"]
+	quest.5C1BB559DD83E88F.quest_subtitle: "Welcome to LV"
+	quest.601DA80C08C3F9AC.quest_desc: ["For all your rod production needs!"]
+	quest.601DA80C08C3F9AC.quest_subtitle: "Good ol' rod"
+	quest.620C406CC24F179C.quest_desc: [
+		"This bad boy unlocks a cheaper rubber crafting recipe!"
+		""
+		"For 1 sulfur dust and 9 raw rubber pulp you'll make the equivalent of 9 rubber ingots in fluid form"
+	]
+	quest.620C406CC24F179C.quest_subtitle: "More rubber more better"
+	quest.64314EEB9916CAB1.quest_desc: [
+		"Oxygen and sulfur dust in your &eChemical Reactor&r on &aprogram 2&r will make some sulfur dioxide"
+		""
+		"If you're having trouble keeping up with the sulfur requirements, you could start centrifuging 2 blaze powder to make sulfur dust"
+	]
+	quest.6E2F24117ACF3694.quest_desc: [
+		"Gather the listed materials and then check JEI's Multiblock Info page to see how to build it"
+		""
+		"Each LV Energy Hatch accepts 2 Amps of LV. Together that makes 4 Amps of LV, which in this case will allow the EBF to process MV recipes as if it were powered by 1 Amp of MV!"
+		""
+		"The Multiblock Info page shows one possible configuration of the multiblock, but often it is not the desired configuration. Be sure to check which blocks are valid at the various positions"
+		""
+		"You'll know it is formed when the input and output blocks change color to match the controller and casings"
+	]
+	quest.6E2F24117ACF3694.quest_subtitle: "The first multiblock"
+	quest.74EE98F95F483C37.quest_desc: [
+		"Put that Cobaltite Dust with 3 buckets of oxygen in your Electric Blast Furnace to acquire Arsenic Trioxide dust"
+		""
+		"This also produces Cobalt Oxide and some Sulfur Dioxide which can be further processed to get some of that oxygen back"
+	]
+	quest.78C51E9B7B8315F6.quest_desc: ["This machine also uses Casting Molds to form the fluids into different shapes"]
+	quest.78C51E9B7B8315F6.quest_subtitle: "Need that fluid to be solid?"
+	quest.7A8242E6D0BC6294.quest_desc: ["The centrifuge lets you separate compounds into their respective materials by spinning very fast"]
+	quest.7A8242E6D0BC6294.quest_subtitle: "You spin me right round"
+	quest.7B8ADB4104E7C440.quest_desc: ["[ \"You need to \", { \"text\": \"Electrolyze\", \"color\": \"yellow\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"512BD9BCA43AEE83\" } }, \" the Sodium Bisulfate\" ]"]
+	quest.7D5F805A6F2551F0.quest_desc: [
+		"Passiving oxygen early on is highly recommended, as it is used a lot"
+		""
+		"There are many ways to get oxygen, when looking in JEI make sure the recipe states Usage: LV or Usage: ULV"
+		""
+		"Goethite dust can be centrifuged for oxygen, or perhaps electrolyzing sapphire dust is more your speed"
+		""
+		"Alternatively, you could build a Basic Gas Collector and use that to collect air, which you would then centrifuge into oxygen. Water can also be electrolyzed into oxygen, but be aware, these methods are quite slow"
+	]
+	task.00648047034C9531.title: "Rock Crusher"
+	task.016BA8271625AE36.title: "Macerator"
+	task.0362C10508FC4615.title: "Maintenance"
+	task.30CA18B3FD3DBC7A.title: "Quests By AllTheMods"
+	task.52AFA2CE57617039.title: "Any LV Energy Converter"
+	task.5B990E6FE40995D6.title: "Quests By AllTheMods"
+	task.6D9C084B63F0AE29.title: "Forge Hammers"
+	task.71AF3878DBC0AB29.title: "Programmed Circuits"
+}

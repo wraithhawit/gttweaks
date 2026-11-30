@@ -186,7 +186,7 @@ public class RecipeRunVerifier {
                 if (type == null || types.containsKey(type)) {
                     continue;
                 }
-                final String id = String.valueOf(type.registryName);
+                final String id = String.valueOf(type.id);
                 if (filter.isEmpty() || filter.stream().anyMatch(id.toLowerCase(Locale.ROOT)::contains)) {
                     types.put(type, definition.getId() + " uses " + id);
                 }
@@ -202,7 +202,7 @@ public class RecipeRunVerifier {
                     .map(holder -> (GTRecipe) holder.value())
                     .toList();
         } catch (Throwable t) {
-            LOGGER.error("[gttweaks] RECIPE TYPE UNREADABLE {}: {}", type.registryName, t.toString());
+            LOGGER.error("[gttweaks] RECIPE TYPE UNREADABLE {}: {}", type.id, t.toString());
             return;
         }
         if (recipes.isEmpty()) {
@@ -224,7 +224,7 @@ public class RecipeRunVerifier {
                 totals.failed++;
                 failed++;
                 if (reported++ < MAX_REPORTS_PER_TYPE) {
-                    LOGGER.error("[gttweaks] RECIPE THREW {} [{}]: {}", recipe.getId(), type.registryName, t.toString());
+                    LOGGER.error("[gttweaks] RECIPE THREW {} [{}]: {}", recipe.getId(), type.id, t.toString());
                 }
                 continue;
             }
@@ -246,20 +246,20 @@ public class RecipeRunVerifier {
                     totals.failed++;
                     if (reported++ < MAX_REPORTS_PER_TYPE) {
                         LOGGER.error("[gttweaks] RECIPE FAILED {} [{}]: {}",
-                                recipe.getId(), type.registryName, result.reason);
+                                recipe.getId(), type.id, result.reason);
                     }
                 }
             }
             for (String warning : result.warnings) {
-                LOGGER.warn("[gttweaks] RECIPE WARNING {} [{}]: {}", recipe.getId(), type.registryName, warning);
+                LOGGER.warn("[gttweaks] RECIPE WARNING {} [{}]: {}", recipe.getId(), type.id, warning);
             }
         }
 
         if (reported > MAX_REPORTS_PER_TYPE) {
-            LOGGER.error("[gttweaks] ...and {} more failure(s) in {}", reported - MAX_REPORTS_PER_TYPE, type.registryName);
+            LOGGER.error("[gttweaks] ...and {} more failure(s) in {}", reported - MAX_REPORTS_PER_TYPE, type.id);
         }
         LOGGER.info("[gttweaks] ran {} -> {} matched, {} failed, {} skipped, {} self-match only ({})",
-                type.registryName, matched, failed, skipped, custom, label);
+                type.id, matched, failed, skipped, custom, label);
     }
 
     private static Result check(GTRecipe recipe, GTRecipeType type, Totals totals) {
@@ -267,14 +267,14 @@ public class RecipeRunVerifier {
         capacityWarnings(recipe, type, warnings);
 
         for (RecipeCapability<?> capability : recipe.inputs.keySet()) {
-            if (capability != GTRecipeCapabilities.ITEM
-                    && capability != GTRecipeCapabilities.FLUID
-                    && capability != GTRecipeCapabilities.EU) {
+            if (capability != GTRecipeCapabilities.ITEM.get()
+                    && capability != GTRecipeCapabilities.FLUID.get()
+                    && capability != GTRecipeCapabilities.EU.get()) {
                 return Result.skipped(warnings);
             }
         }
         for (RecipeCapability<?> capability : recipe.tickInputs.keySet()) {
-            if (capability != GTRecipeCapabilities.EU) {
+            if (capability != GTRecipeCapabilities.EU.get()) {
                 // Computation and block-state inputs need a real machine standing in a real world.
                 return Result.skipped(warnings);
             }
@@ -334,8 +334,8 @@ public class RecipeRunVerifier {
      * {@code setMaxIOSize}. GregTech will not show or run it, but nothing at load time says so.
      */
     private static void capacityWarnings(GTRecipe recipe, GTRecipeType type, List<String> warnings) {
-        capacityWarning(recipe, type, GTRecipeCapabilities.ITEM, "item", warnings);
-        capacityWarning(recipe, type, GTRecipeCapabilities.FLUID, "fluid", warnings);
+        capacityWarning(recipe, type, GTRecipeCapabilities.ITEM.get(), "item", warnings);
+        capacityWarning(recipe, type, GTRecipeCapabilities.FLUID.get(), "fluid", warnings);
     }
 
     private static void capacityWarning(GTRecipe recipe, GTRecipeType type,
@@ -370,7 +370,7 @@ public class RecipeRunVerifier {
     private static Stock stock(GTRecipe recipe) {
         final Stock stock = new Stock();
 
-        for (Content content : recipe.getInputContents(GTRecipeCapabilities.ITEM)) {
+        for (Content content : recipe.getInputContents(GTRecipeCapabilities.ITEM.get())) {
             if (!(content.content() instanceof SizedIngredient sized)) {
                 continue;
             }
@@ -414,7 +414,7 @@ public class RecipeRunVerifier {
             stock.hasSomethingToWithhold = true;
         }
 
-        for (Content content : recipe.getInputContents(GTRecipeCapabilities.FLUID)) {
+        for (Content content : recipe.getInputContents(GTRecipeCapabilities.FLUID.get())) {
             if (!(content.content() instanceof SizedFluidIngredient sized)) {
                 continue;
             }
@@ -430,7 +430,7 @@ public class RecipeRunVerifier {
             stock.hasSomethingToWithhold = true;
         }
 
-        for (Content content : recipe.getOutputContents(GTRecipeCapabilities.ITEM)) {
+        for (Content content : recipe.getOutputContents(GTRecipeCapabilities.ITEM.get())) {
             if (content.content() instanceof SizedIngredient sized) {
                 // Deliberately generous: how much output room a machine really has depends on the
                 // machine, so this side is sized to fit rather than to judge. An OUT failure that
@@ -453,7 +453,7 @@ public class RecipeRunVerifier {
                 }
             }
         }
-        for (Content content : recipe.getOutputContents(GTRecipeCapabilities.FLUID)) {
+        for (Content content : recipe.getOutputContents(GTRecipeCapabilities.FLUID.get())) {
             if (content.content() instanceof SizedFluidIngredient sized) {
                 stock.outputFluidTanks++;
                 stock.fluidCapacity = Math.max(stock.fluidCapacity, Math.max(sized.amount(), 1));
@@ -501,8 +501,8 @@ public class RecipeRunVerifier {
         final List<IRecipeHandler<?>> outputs = new ArrayList<>();
         outputs.add(new DetachedHandlers.Items(Math.max(stock.outputItemSlots, 1), IO.OUT));
         outputs.add(new DetachedHandlers.Fluids(Math.max(stock.outputFluidTanks, 1), stock.fluidCapacity, IO.OUT));
-        if (!recipe.getOutputContents(GTRecipeCapabilities.EU).isEmpty()
-                || !recipe.getTickOutputContents(GTRecipeCapabilities.EU).isEmpty()) {
+        if (!recipe.getOutputContents(GTRecipeCapabilities.EU.get()).isEmpty()
+                || !recipe.getTickOutputContents(GTRecipeCapabilities.EU.get()).isEmpty()) {
             outputs.add(new DetachedHandlers.Energy(ENERGY, 0, 0, ENERGY, ENERGY));
         }
         holder.addHandlerList(RecipeHandlerList.of(IO.OUT, outputs));

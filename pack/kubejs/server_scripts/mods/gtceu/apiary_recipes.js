@@ -321,8 +321,6 @@ ServerEvents.recipes(allthemods => {
                 return
             }
             if (item.tag) {
-                // Pollen was skipped in ATM9 too.
-                if (item.tag == 'c:pollens' || item.tag == 'forge:pollen') return
                 if (itemTagSize(item.tag) == 0) { note(skippedMissingItem, '#' + item.tag); return }
                 let tag = item.tag
                 outputs.push({ chance: chance, make: n => sized(Ingredient.of('#' + tag), n) })

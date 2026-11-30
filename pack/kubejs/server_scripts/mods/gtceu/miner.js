@@ -19,11 +19,9 @@
 const $ResourceKey_m = Java.loadClass("net.minecraft.resources.ResourceKey")
 const $Registries_m = Java.loadClass("net.minecraft.core.registries.Registries")
 const $ResourceLocation_m = Java.loadClass("net.minecraft.resources.ResourceLocation")
-
-// GTCEu 8 takes a ResourceKey<Level> where ATM9 passed the bare string "overworld".
-function gtDimension(id) {
-    return $ResourceKey_m.create($Registries_m.DIMENSION, $ResourceLocation_m.parse(id))
-}
+const Registries = Java.loadClass("net.minecraft.core.registries.Registries")
+const ResourceKey = Java.loadClass("net.minecraft.resources.ResourceKey")
+const ResourceLocation = Java.loadClass("net.minecraft.resources.ResourceLocation")
 
 ServerEvents.recipes((event) => {
     const gtr = event.recipes.gtceu
@@ -76,7 +74,7 @@ ServerEvents.recipes((event) => {
         .itemOutputs("kubejs:overworld_data")
         .EUt(32)
         .duration(4000)
-        .dimension(gtDimension("minecraft:overworld"))
+        .dimension(ResourceLocation.parse("minecraft:overworld"))
 
     gtr.world_data_scanner("kubejs:nether_data")
         .itemInputs("2x gtceu:data_stick", "64x gtceu:netherrack_dust")
@@ -84,16 +82,17 @@ ServerEvents.recipes((event) => {
         .itemOutputs("2x kubejs:nether_data")
         .EUt(128)
         .duration(4000)
-        .dimension(gtDimension("minecraft:the_nether"))
+        .dimension(ResourceLocation.parse("minecraft:the_nether"))
 
     gtr.world_data_scanner("kubejs:end_data")
         .itemInputs("4x gtceu:data_stick", "64x gtceu:endstone_dust")
-        .inputFluids(Fluid.of("gtceu:pcb_coolant", 400), Fluid.of("gtceu:ender_air", 64000))
+        .inputFluids(Fluid.of("gtceu:pcb_coolant", 400))
+        .inputFluids(Fluid.of("gtceu:ender_air", 64000))
         .itemOutputs("4x kubejs:end_data")
         .EUt(512)
         .duration(4000)
-        .dimension(gtDimension("minecraft:the_end"))
-    
+        .dimension(ResourceLocation.parse("minecraft:the_end"))
+
     const overworld_raw_ores =
         [[["3x gtceu:raw_bentonite",
             "2x gtceu:raw_magnetite",

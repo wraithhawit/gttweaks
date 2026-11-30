@@ -8,10 +8,6 @@ recipes:
   # Default: true
   disableManualCompression: false
 
-  # Change the recipe of Rods in the Lathe to 1 Rod and 2 Small Piles of Dust, instead of 2 Rods.
-  # Default: true
-  harderRods: false
-
   # Whether to make crafting recipes for Bricks, Firebricks, Nether Bricks, and Coke Bricks harder.
   # Default: false
   harderBrickRecipes: false
@@ -125,7 +121,6 @@ worldgen:
 
   # Whether to increase number of rolls for dungeon chests. Increases dungeon loot drastically.
   # Default: true
-  # WARNING: Currently unimplemented.
   increaseDungeonLoot: true
 
   # Allow GregTech to add additional GregTech Items as loot in various structures.
@@ -196,7 +191,7 @@ machines:
 
   # Enables Safe Active Transformers, removing their ability to explode if unformed while transmitting/receiving power.
   # Default: false
-  harmlessActiveTransformers: false
+  harmlessActiveTransformers: true
 
   # Whether to play machine sounds while machines are active.
   # Default: true
@@ -379,11 +374,11 @@ machines:
 
 client:
   # Whether or not to display all temperatures in Celsius instead of Kelvin
-  temperaturesInCelsius: false
+  temperaturesInCelsius: true
 
   # Whether or not to enable Emissive Textures for GregTech Machines.
   # Default: true
-  machinesEmissiveTextures: true
+  machinesEmissiveTextures: false
 
   # Whether most machines will have block entity renderers, mainly used for rendering certain covers. (Restart required)
   # Disable if experiencing performance issues.
@@ -461,7 +456,7 @@ client:
   # Config options for bloom and other post-processing effects
   bloom:
     # Bloom Algorithm
-    # Requires reloading all chunks 
+    # Requires reloading all chunks
     # UNITY - Unity-like Bloom (rescale)
     # UNREAL - Unreal-like Bloom (gaussian blur)
     # DISABLED - No bloom
@@ -474,7 +469,7 @@ client:
 
     # Whether or not to add bloom to emissive textures
     # Default: true
-    emissiveTexturesHaveBloom: true
+    emissiveTexturesHaveBloom: false
 
     # The brightness after bloom should not exceed this value. It can be used to limit the brightness of highlights (e.g., daytime)
     # This value should be greater than minBrightness.
@@ -500,18 +495,18 @@ client:
     # Default: 1.5
     strength: 1.5
 
-    # Blur Step (bloom range)
-    # Default: 1
-    step: 1.0
+    # Blur Sample Step (bloom range)
+    # Default: 1.0
+    blurSampleStep: 1.0
 
   tankItemFluidPreview:
     # Set true to render the including fluid icons to GT Drums
     # Default: false
-    drum: false
+    drum: true
 
     # Set true to render the including fluid icons to Super and Quantum Tanks
     # Default: false
-    quantumTank: false
+    quantumTank: true
 
   ui:
     # If progress bar should step in texture pixels or screen pixels. (Screen pixels are way smaller and therefore smoother)
@@ -578,7 +573,7 @@ tools:
 
     # Should Zombies spawn with charged, active NanoSabers on hard difficulty?
     # Default: true
-    zombieSpawnWithSabers: true
+    zombieSpawnWithSabers: false
 
     # The EU/t consumption of the NanoSaber.
     # Default: 64
@@ -612,6 +607,10 @@ tools:
 
 # Config options for Game Mechanics
 gameplay:
+  # Allow Fortune to multiply GregTech ore drops after base yields and hammer conversion.
+  # Does not affect Silk Touch drops. Default: false
+  enableOreFortune: true
+
   # Enable hazardous materials
   # Default: true
   hazardsEnabled: false
@@ -681,7 +680,7 @@ compat:
       journeyMapIntegration: true
 
       # Xaerox's map integration enabled
-      xaerosMapIntegration: true
+      xaerosMapIntegration: false
 
     # The radius, in blocks, that picking up a surface rock will search for veins in.
     # 0 to disable.
@@ -724,7 +723,7 @@ compat:
     # Allowed values:
     # - VERTICAL
     # - HORIZONTAL
-    direction: HORIZONTAL
+    direction: VERTICAL
 
     # How horizontally far away from the anchor to place the buttons
     # Default: 20
@@ -752,7 +751,7 @@ compat:
 
   # Whether dimension markers should show the dimension tier value.
   # Default: false
-  showDimensionTier: false
+  showDimensionTier: true
 
   # Whether Create compatibility will be available.
   # Default: true

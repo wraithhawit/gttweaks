@@ -32,7 +32,7 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
     allthemods.create('ore_processing_plant', 'multiblock')
         .rotationState(RotationState.ALL)
-        .recipeTypes([GTRecipeTypes.get('ore_processing_plant'), GTRecipeTypes.get('ore_bathing_plant'), GTRecipeTypes.get('ore_sifting_plant')])
+        .recipeTypes('ore_processing_plant', 'ore_bathing_plant', 'ore_sifting_plant')
         .appearanceBlock(GCYMBlocks.CASING_SECURE_MACERATION)
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.OC_NON_PERFECT_SUBTICK])
         .pattern(definition => FactoryBlockPattern.start(RelativeDirection.FRONT, RelativeDirection.UP, RelativeDirection.LEFT)
@@ -41,7 +41,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .slice('GAAAG', 'ABBBA', 'ABBBA', 'A   A', 'E   E', 'E D E', 'E   E', ' E E ', ' E E ', 'EFFFE', 'EFFFE', 'E   E', 'C C C', 'CD DC', 'C   C', 'A   A', 'ABBBA', 'ABBBA', 'H   H')
             .slice('GAAAG', 'ABBBA', 'ABBBA', 'A   A', 'E   E', 'ED DE', 'E   E', 'E E E', 'E E E', 'EFFFE', 'EFFFE', 'E   E', 'C C C', 'CD DC', 'C   C', 'A   A', 'ABBBA', 'ABBBA', 'H   H')
             .slice('GGGGG', 'AAAAA', 'AAAAA', 'AAAAA', ' EEE ', 'EEEEE', ' EEE ', ' E E ', ' E E ', ' EEE ', 'EEEEE', ' EEE ', 'CCCCC', 'CCCCC', 'CCCCC', 'AAAAA', 'AAAAA', 'AAKAA', 'HHHHH')
-            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where('K', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .where('A', Predicates.blocks(GCYMBlocks.CASING_SECURE_MACERATION.get()))
             .where('B', Predicates.blocks(GCYMBlocks.CRUSHING_WHEELS.get()))
             .where('C', Predicates.blocks(GCYMBlocks.CASING_WATERTIGHT.get()))

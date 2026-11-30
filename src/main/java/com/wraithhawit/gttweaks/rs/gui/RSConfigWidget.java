@@ -127,6 +127,14 @@ public class RSConfigWidget extends Widget<RSConfigWidget>
         return ((slotCount + COLUMNS - 1) / COLUMNS) * PAIR_HEIGHT;
     }
 
+    private static void callAction(PanelSyncManager manager, String key,
+                                   java.util.function.Consumer<net.minecraft.network.RegistryFriendlyByteBuf> writer) {
+        net.minecraft.network.RegistryFriendlyByteBuf buffer =
+                brachy.modularui.utils.sides.SidedAccessHelper.makeRegistryByteBuf(io.netty.buffer.Unpooled.buffer());
+        writer.accept(buffer);
+        manager.callSyncedAction(key, buffer);
+    }
+
     public RSConfigWidget syncManager(PanelSyncManager syncManager) {
         this.syncManager = syncManager;
         this.configSyncHandler = new RSConfigSyncHandler(slotList, slotCount);
@@ -242,7 +250,7 @@ public class RSConfigWidget extends Widget<RSConfigWidget>
 
         if (onConfigRow) {
             if (mouseButton == 1) {
-                syncManager.callSyncedAction(ACTION_CONFIG_CLEAR, buffer -> buffer.writeVarInt(index));
+                callAction(syncManager, ACTION_CONFIG_CLEAR, buffer -> buffer.writeVarInt(index));
                 return Result.SUCCESS;
             }
             ItemStack carried = Minecraft.getInstance().player.containerMenu.getCarried();
@@ -255,7 +263,7 @@ public class RSConfigWidget extends Widget<RSConfigWidget>
                 }
                 return Result.IGNORE;
             }
-            syncManager.callSyncedAction(ACTION_CONFIG_SET, buffer -> buffer.writeVarInt(index));
+            callAction(syncManager, ACTION_CONFIG_SET, buffer -> buffer.writeVarInt(index));
             return Result.SUCCESS;
         }
 
@@ -264,7 +272,7 @@ public class RSConfigWidget extends Widget<RSConfigWidget>
         if (slotList.isStocking() || isFluid) {
             return Result.IGNORE;
         }
-        syncManager.callSyncedAction(ACTION_STOCK_PICKUP, buffer -> buffer.writeVarInt(index));
+        callAction(syncManager, ACTION_STOCK_PICKUP, buffer -> buffer.writeVarInt(index));
         return Result.SUCCESS;
     }
 
@@ -297,7 +305,7 @@ public class RSConfigWidget extends Widget<RSConfigWidget>
             return false;
         }
         long target = next;
-        syncManager.callSyncedAction(ACTION_CONFIG_AMOUNT, buffer -> {
+        callAction(syncManager, ACTION_CONFIG_AMOUNT, buffer -> {
             buffer.writeVarInt(index);
             buffer.writeVarLong(target);
         });
@@ -377,7 +385,7 @@ public class RSConfigWidget extends Widget<RSConfigWidget>
             return;
         }
         int index = editingSlotIndex;
-        syncManager.callSyncedAction(ACTION_CONFIG_AMOUNT, buffer -> {
+        callAction(syncManager, ACTION_CONFIG_AMOUNT, buffer -> {
             buffer.writeVarInt(index);
             buffer.writeVarLong(amount);
         });
@@ -415,13 +423,13 @@ public class RSConfigWidget extends Widget<RSConfigWidget>
         if (isFluid) {
             // A fluid hatch takes the fluid a dragged bucket or tank holds, not the item itself.
             FluidUtil.getFluidContained(ingredient).ifPresent(fluid ->
-                    syncManager.callSyncedAction(ACTION_CONFIG_SET_GHOST, buffer -> {
+                    callAction(syncManager, ACTION_CONFIG_SET_GHOST, buffer -> {
                         buffer.writeVarInt(index);
                         FluidStack.OPTIONAL_STREAM_CODEC.encode(buffer, fluid);
                     }));
             return;
         }
-        syncManager.callSyncedAction(ACTION_CONFIG_SET_GHOST, buffer -> {
+        callAction(syncManager, ACTION_CONFIG_SET_GHOST, buffer -> {
             buffer.writeVarInt(index);
             ItemStack.OPTIONAL_STREAM_CODEC.encode(buffer, ingredient);
         });

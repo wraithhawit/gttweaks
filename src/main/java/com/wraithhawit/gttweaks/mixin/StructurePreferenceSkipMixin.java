@@ -1,13 +1,17 @@
 package com.wraithhawit.gttweaks.mixin;
 
 import com.gregtechceu.gtceu.api.multiblock.MultiPredicate;
+import com.gregtechceu.gtceu.api.multiblock.predicates.BasePredicate;
 import com.gregtechceu.gtceu.api.multiblock.pattern.BlockPattern;
 import com.gregtechceu.gtceu.api.multiblock.pattern.IBlockPattern;
 import com.gregtechceu.gtceu.api.multiblock.util.BlockInfo;
 import com.gregtechceu.gtceu.api.multiblock.util.BlockPatternHelper;
+import com.gregtechceu.gtceu.api.mui.MultiblockSchemaInfo;
 
 import com.mojang.logging.LogUtils;
-import it.unimi.dsi.fastutil.longs.Long2ObjectMap;
+import it.unimi.dsi.fastutil.Pair;
+import it.unimi.dsi.fastutil.chars.Char2ObjectMap;
+import it.unimi.dsi.fastutil.objects.Object2ObjectMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Vec3i;
@@ -19,6 +23,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 
 /**
@@ -52,35 +58,44 @@ public abstract class StructurePreferenceSkipMixin {
     }
 
     @Shadow
-    private boolean isValidCandidate(Map<BlockPos, BlockInfo> resultStructure, MultiPredicate predicate,
-                                     BlockPos pos, BlockInfo newInfo, Direction sliceDir) {
+    private Pair<BasePredicate, List<MultiPredicate>> getBasePredicateRoute(List<MultiPredicate> predicateChain,
+                                                                            BlockInfo info) {
+        throw new AssertionError();
+    }
+
+    @Shadow
+    private void incrementPredicate(List<MultiPredicate> predicateChain, BasePredicate base, int offset) {
         throw new AssertionError();
     }
 
     @Inject(method = "populateWithUserBlockPreferences", at = @At("HEAD"), cancellable = true)
-    private void gttweaks$skipUnfitPreferences(Map<BlockPos, BlockInfo> resultStructure, IBlockPattern pattern,
-                                               Long2ObjectMap<BlockInfo> userBlockPreferences,
+    private void gttweaks$skipUnfitPreferences(MultiblockSchemaInfo info, Map<BlockPos, BlockInfo> resultStructure,
+                                               IBlockPattern pattern, Char2ObjectMap<MultiPredicate> sortedPredicates,
+                                               Object2ObjectMap<BlockPos, BlockInfo> userBlockPreferences,
                                                Direction frontFacing, Direction upFacing, boolean isFlipped,
                                                CallbackInfo ci) {
         BlockPattern blockPattern = (BlockPattern) pattern;
         Vec3i dimensions = getDimensions(flattenedBlockPattern);
         Direction sliceDir = blockPattern.getDirections()[0].getRelativeFacing(frontFacing, upFacing, isFlipped);
+        Direction.Axis sliceAxis = sliceDir.getAxis();
         int skipped = 0;
-        for (Long2ObjectMap.Entry<BlockInfo> preference : userBlockPreferences.long2ObjectEntrySet()) {
-            BlockPos pos = BlockPos.of(preference.getLongKey());
+        for (Object2ObjectMap.Entry<BlockPos, BlockInfo> preference : userBlockPreferences.object2ObjectEntrySet()) {
+            BlockPos pos = preference.getKey();
             BlockInfo blockInfo = preference.getValue();
             if (pos.getX() < 0 || pos.getY() < 0 || pos.getZ() < 0 || pos.getX() >= dimensions.getX()
                     || pos.getY() >= dimensions.getY() || pos.getZ() >= dimensions.getZ()) {
                 skipped++;
                 continue;
             }
-            MultiPredicate predicate = blockPattern.getPredicates()
-                    .get(flattenedBlockPattern[pos.getX()][pos.getY()][pos.getZ()]);
-            if (!isValidCandidate(resultStructure, predicate, pos, blockInfo, sliceDir)) {
+            MultiPredicate predicate = sortedPredicates.get(flattenedBlockPattern[pos.getX()][pos.getY()][pos.getZ()]);
+            Pair<BasePredicate, List<MultiPredicate>> route = predicate == null ? null
+                    : getBasePredicateRoute(new ArrayList<>(List.of(predicate)), blockInfo);
+            if (route == null) {
                 skipped++;
                 continue;
             }
             resultStructure.put(pos, blockInfo);
+            incrementPredicate(route.right(), route.left(), pos.get(sliceAxis));
         }
         if (skipped > 0) {
             LOGGER.debug("[gttweaks] Multiblock preview: skipped {} saved block choice(s) that do not fit "

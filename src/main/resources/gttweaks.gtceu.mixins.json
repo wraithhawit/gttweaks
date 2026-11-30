@@ -21,6 +21,7 @@
   ],
   "client": [
     "ExpandablePreviewFillMixin",
+    "ExpandablePreviewCapMixin",
     "RecipeTypeLayoutAccessor",
     "ResearchInfoRowMixin",
     "RecipeViewerTextCapabilitiesMixin",

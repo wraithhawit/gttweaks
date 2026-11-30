@@ -33,7 +33,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .slice('A              A', ' BBBBBBBBBBBBBF ', ' BD          DB ', ' B            F ', ' B            B ', ' F            F ', ' B            B ', ' B            F ', ' B            B ', ' F            F ', ' B            B ', ' B            B ', ' B            B ', ' BD          DB ', ' BBBBBBBBBBBBBB ', 'A              A')
             .slice('A              A', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBB     BACBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBEKEBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', ' BBBBBBBBBBBBBB ', 'A              A')
             .slice('AAAAAAAAAAAAAAAA', 'A              A', 'A CCCCCCCCCCCC A', 'A C          C A', 'A C HHHHH    C A', 'A C          C A', 'A C          C A', 'A C          C A', 'A C          C A', 'A C          C A', 'A C          C A', 'A C          C A', 'A C          C A', 'A CCCCCCCCCCCC A', 'A              A', 'AAAAAAAAAAAAAAAA')
-            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where('K', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .where('A', Predicates.blocks(GCYMBlocks.CASING_NONCONDUCTING.get()))
             .where('B', Predicates.blocks(GTBlocks.CASING_PTFE_INERT.get()))
             .where('C', Predicates.blocks(GCYMBlocks.CASING_VIBRATION_SAFE.get()))

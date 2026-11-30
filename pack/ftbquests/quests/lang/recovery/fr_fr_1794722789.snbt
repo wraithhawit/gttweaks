@@ -1,0 +1,88 @@
+{
+	"chapters/ice__fire.snbt": {
+		quest.5D6A4E574823446F.quest_desc: {
+			new: [
+				"Les &8trolls&r apparaissent dans les biomes ci-dessous, sur un sol solide, dans l'obscurité, hors du mode Paisible et à au moins 1 000 blocs du point d'apparition du monde. Les grottes peuvent leur offrir l'obscurité et l'espace dont ils ont besoin. \\n\\nTous les &8trolls&r ont 500 &4cœurs &fet 10 &7points d'armure&r. \\n\\nIls vous frappent avec leurs &8armes&r pour faire un peu de dégâts, mais s'ils ne peuvent pas vous atteindre, ils frappent le sol avec leur &8arme&r pour faire plus de dégâts et vous repousser ! \\n\\nHeureusement, les &8trolls&r ont une faiblesse ! Comme les trolls des légendes, ils détestent le &esoleil&r et se transforment en &7pierre&r quand ils y sont exposés ! Si seulement il ne faisait pas toujours &9nuit&r dans &b&lThe Other&r. \\n\\nTous les &8trolls&r font environ 4 blocs de haut, ont des défenses et des yeux lumineux. Ils peuvent tous tenir des &8haches &fet des &8marteaux de troll&r. \\n\\nLes &8trolls des forêts&r ont la peau grise, pas de cheveux mais des yeux jaunes. En plus des &8haches &fet des &8marteaux&r, ils tiennent des &8colonnes de pierre moussue&r et des &8troncs d'arbre&r. Ils apparaissent dans l'&cancienne forêt carmin&r. \\nLes &8trolls des glaces&r ont la peau bleu clair/grise, avec des cheveux blancs. Ils tiennent aussi des &8troncs d'arbre givrés&f et des &8colonnes givrées&r comme armes. Ils apparaissent dans les &banciennes forêts biscornues&r. \\n\\nLes &8trolls des montagnes&r ressemblent à une version plus claire des &8trolls des forêts&r, mais tiennent des &8colonnes de pierre&r normales et pas de &8troncs d'arbre&r. Ils apparaissent dans le biome &3The Other&r."
+				"{image:atm:textures/questpics/iceandfire/iaf_troll.png width:100 height:200 align:center}"
+			]
+			old: [
+				"Tous les &8trolls&r ont 500 &4cœurs &fet 10 &7points d'armure&r. \\n\\nIls vous frappent avec leurs &8armes&r pour faire un peu de dégâts, mais s'ils ne peuvent pas vous atteindre, ils frappent le sol avec leur &8arme&r pour faire plus de dégâts et vous repousser ! \\n\\nHeureusement, les &8trolls&r ont une faiblesse ! Comme les trolls des légendes, ils détestent le &esoleil&r et se transforment en &7pierre&r quand ils y sont exposés ! Si seulement il ne faisait pas toujours &9nuit&r dans &b&lThe Other&r. \\n\\nTous les &8trolls&r font environ 4 blocs de haut, ont des défenses et des yeux lumineux. Ils peuvent tous tenir des &8haches &fet des &8marteaux de troll&r. \\n\\nLes &8trolls des forêts&r ont la peau grise, pas de cheveux mais des yeux jaunes. En plus des &8haches &fet des &8marteaux&r, ils tiennent des &8colonnes de pierre moussue&r et des &8troncs d'arbre&r. Ils apparaissent dans l'&cancienne forêt carmin&r. \\nLes &8trolls des glaces&r ont la peau bleu clair/grise, avec des cheveux blancs. Ils tiennent aussi des &8troncs d'arbre givrés&f et des &8colonnes givrées&r comme armes. Ils apparaissent dans les &banciennes forêts biscornues&r. \\n\\nLes &8trolls des montagnes&r ressemblent à une version plus claire des &8trolls des forêts&r, mais tiennent des &8colonnes de pierre&r normales et pas de &8troncs d'arbre&r. Ils apparaissent dans le biome &3The Other&r."
+				"{image:atm:textures/questpics/iceandfire/iaf_troll.png width:100 height:200 align:center}"
+			]
+		}
+	}
+	"chapters/eternal_starlight.snbt": {
+		quest.5466CB622A637DCD.quest_desc: {
+			new: ["Le fruit abyssal pousse sur le varech abyssal, qui apparaît naturellement dans &5l'Abysse&r. \\n\\nIl pousse du fond vers le haut comme le &2varech&r, mais fonctionne aussi comme les &ebaies lumineuses&r : des fruits y poussent et on peut les cueillir."]
+			old: ["Le fruit abyssal peut techniquement apparaître dans n'importe quelle étendue d'&9eau&r, mais c'est le seul à vivre dans les &3rivières scintillantes&r. \\n\\nIl pousse du fond vers le haut comme le &2varech&r, mais fonctionne aussi comme les &ebaies lumineuses&r : des fruits y poussent et on peut les cueillir."]
+		}
+		quest.4A54288FD22C903D.quest_desc: {
+			new: ["La &2velvetumousse verte&r apparaît dans la &emer peu profonde luxuriante&r, tandis que la &4velvetumousse rouge&r apparaît dans &5l'Abysse&r. \\n\\nVous pouvez miner les &2vertes&r pour obtenir des &2boules de velvetumousse&r, qu'on peut manger ou transformer en &aboule de slime&r ! \\n\\nLes &4rouges&r font pousser de jolies plantes !"]
+			old: ["La &2velvetumousse&r apparaît dans &5l'Abysse&r. \\n\\nVous pouvez miner les &2vertes&r pour obtenir des &2boules de velvetumousse&r, qu'on peut manger ou transformer en &aboule de slime&r ! \\n\\nLes &4rouges&r font pousser de jolies plantes !"]
+		}
+	}
+	"chapters/chapter_2_the_star.snbt": {
+		quest.55BF254B1831359B.title: {
+			new: "&5Foreuses galgadoriennes"
+			old: "&5Foreuses galadoriennes"
+		}
+		quest.3BE5CD0C7CC4BCC6.quest_desc: {
+			new: [
+				"La lave des âmes fait partie d'&6&lAllthemodium&r. On la trouve très rarement sous terre dans &b&lL'Autre&r, ou souvent dans les villages de piglins !\\n\\nIl faudra prendre un seau de &9Lave des âmes&r et le verser sur un œuf d'abeille fantomatique pour obtenir un &9Œuf d'abeille de lave des âmes&r.\\n"
+				"{image:atm:textures/questpics/soul_lava_process.png width:100 height:100 align:center}"
+			]
+			old: [
+				"La lave des âmes fait partie d'&6&lAllthemodium&r. On la trouve très rarement sous terre dans &b&lL'Autre&r, ou souvent dans les villages de piglichs !\\n\\nIl faudra prendre un seau de &9Lave des âmes&r et le verser sur un œuf d'abeille fantomatique pour obtenir un &9Œuf d'abeille de lave des âmes&r.\\n"
+				"{image:atm:textures/questpics/soul_lava_process.png width:100 height:100 align:center}"
+			]
+		}
+		quest.55BF254B1831359B.quest_desc: {
+			new: ["Les &5Foreuses galgadoriennes&r sont les meilleures foreuses qu'on puisse fixer à nos wagonnets. \\n\\nVu leur qualité, elles sont aussi plus difficiles à fabriquer... \\nDisons qu'il vous faudra beaucoup de &3Métal stabilisé&r ! Suivez les recettes !"]
+			old: ["Les &5Foreuses galadoriennes&r sont les meilleures foreuses qu'on puisse fixer à nos wagonnets. \\n\\nVu leur qualité, elles sont aussi plus difficiles à fabriquer... \\nDisons qu'il vous faudra beaucoup de &3Métal stabilisé&r ! Suivez les recettes !"]
+		}
+	}
+	"chapters/pneumaticcraft.snbt": {
+		quest.7040CA41C0A3C2F2.quest_desc: {
+			new: [
+				"&3Plans de circuit imprimé&r EN PROMO pour 8 émeraudes. (Pour une durée limitée seulement.)"
+				"{@pagebreak}"
+			]
+			old: [
+				"&3Plans de circuit imprimé&r EN PROMO pour 8 émeraudes. (Pour une durée limitée seulement.)"
+				"{@pagebreak}"
+				"(texte provisoire pour une nouvelle page)"
+			]
+		}
+	}
+	"chapters/mekanism_reactors.snbt": {
+		quest.3561A33758A1E8C3.quest_desc: {
+			new: [
+				"D'abord, on construit. Ensuite, on démarre. Enfin, on utilise. \\n\\nToutes les faces du &c&lréacteur à fusion&r ont une forme de losange de 5 blocs de long. Le cadre est en &cboîtier de réacteur à fusion&r et l'intérieur peut être en verre de réacteur&r. \\n\\nLes &cports du réacteur à fusion&r peuvent remplacer n'importe quel bloc de verre de réacteur de la structure (sauf là où d'autres blocs sont nécessaires) \\n\\nLa &cmatrice de focalisation laser&r se place aussi à la place d'un verre de réacteur. De préférence pas trop près des autres blocs ! \\n\\nLe &ccontrôleur du réacteur à fusion&r, le bloc le plus important, se place au centre du carré de la couche du haut. \\n\\nPas d'inquiétude, l'intérieur sera vide... Je ne conseille pas de vérifier quand il tourne, ça vous tuerait."
+				"{@pagebreak}"
+				"BOUM ! Il est construit ! Maintenant, comment faire marcher ce petit bijou ? \\n\\nD'abord, prenez votre &ehohlraum&r, qui doit être rempli ! Et placez-le dans l'interface du &c&lréacteur à fusion&r. \\n\\nOn ouvre son interface avec un clic droit sur le &ccontrôleur&r d'un réacteur entièrement construit. \\n\\nAvec le &ehohlraum&r rempli, il faut aussi mettre du combustible ! \\n\\nPuis on tire avec l'&4amplificateur laser&r au moins 1 GFE dans la &cmatrice de focalisation laser&r. \\n\\nIl est maintenant prêt à l'emploi !"
+				"{@pagebreak}"
+				"L'essentiel de l'utilisation passe par le &ccontrôleur&r. D'abord, le menu principal : il sert juste pour l'emplacement du &ehohlraum&r et vous indique si tout est bien construit ! \\n\\nEnsuite, le menu chaleur : il montre la &6température&r du &c&lréacteur à fusion&r. Elle détermine la quantité d'&aénergie&r ou de vapeur produite ! Et elle dépend de l'&4amplificateur laser&r qui tire dedans, et du refroidissement. \\n\\nOn peut changer les unités de &6température&r ou même d'&aénergie&r avec les boutons du bas ! \\n\\nMenu suivant, le combustible ! Il montre combien de &cdeutérium&r, de &atritium&r et de &5combustible D-T&r il y a dans le &c&lréacteur à fusion&r. On peut aussi changer le débit d'injection, c'est-à-dire la quantité de combustible utilisée par tick. \\n\\nLe menu statistiques montre plein de chiffres compliqués ! Ils n'intéressent que les passionnés, alors on ne s'y attardera pas !"
+				"{@pagebreak}"
+				"{image:atm:textures/questpics/mek/mek_fusion1.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion2.png width:110 height:90 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion3.png width:110 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion4.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion5.png width:100 height:100 align:center}"
+			]
+			old: [
+				"D'abord, on construit. Ensuite, on démarre. Enfin, on utilise. \\n\\nToutes les faces du &c&lréacteur à fusion&r ont une forme de losange de 5 blocs de long. Le cadre est en &cboîtier de réacteur à fusion&r et l'intérieur peut être en verre de réacteur&r. \\n\\nLes &cports du réacteur à fusion&r peuvent remplacer n'importe quel bloc de verre de réacteur de la structure (sauf là où d'autres blocs sont nécessaires) \\n\\nLa &cmatrice de focalisation laser&r se place aussi à la place d'un verre de réacteur. De préférence pas trop près des autres blocs ! \\n\\nLe &ccontrôleur du réacteur à fusion&r, le bloc le plus important, se place au centre du carré de la couche du haut. \\n\\nPas d'inquiétude, l'intérieur sera vide... Je ne conseille pas de vérifier quand il tourne, ça vous tuerait."
+				"{@pagebreak}"
+				"BOUM ! Il est construit ! Maintenant, comment faire marcher ce petit bijou ? \\n\\nD'abord, prenez votre &ehohlraum&r, qui doit être rempli ! Et placez-le dans l'interface du &c&lréacteur à fusion&r. \\n\\nOn ouvre son interface avec un clic droit sur le &ccontrôleur&r d'un réacteur entièrement construit. \\n\\nAvec le &ehohlraum&r rempli, il faut aussi mettre du combustible ! \\n\\nPuis on tire avec l'&4amplificateur laser&r au moins 1 GFE dans la &cmatrice de focalisation laser&r. \\n\\nIl est maintenant prêt à l'emploi !"
+				"{@pagebreak}"
+				"L'essentiel de l'utilisation passe par le &ccontrôleur&r. D'abord, le menu principal : il sert juste pour l'emplacement du &ehohlraum&r et vous indique si tout est bien construit ! \\n\\nEnsuite, le menu chaleur : il montre la &6température&r du &c&lréacteur à fusion&r. Elle détermine la quantité d'&aénergie&r ou de vapeur produite ! Et elle dépend de l'&4amplificateur laser&r qui tire dedans, et du refroidissement. \\n\\nOn peut changer les unités de &6température&r ou même d'&aénergie&r avec les boutons du bas ! \\n\\nMenu suivant, le combustible ! Il montre combien de &cdeutérium&r, de &atritium&r et de &5combustible D-T&r il y a dans le &c&lréacteur à fusion&r. On peut aussi changer le débit d'injection, c'est-à-dire la quantité de combustible utilisée par tick. \\n\\nLe menu statistiques montre plein de chiffres compliqués ! Ils n'intéressent que les passionnés, alors on ne s'y attardera pas !"
+				"{@pagebreak}"
+				"(texte provisoire pour une nouvelle page)"
+				"{image:atm:textures/questpics/mek/mek_fusion1.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion2.png width:110 height:90 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion3.png width:110 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion4.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion5.png width:100 height:100 align:center}"
+			]
+		}
+	}
+}

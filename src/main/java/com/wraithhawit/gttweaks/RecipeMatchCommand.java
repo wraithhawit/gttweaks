@@ -241,10 +241,10 @@ public class RecipeMatchCommand {
         lines.add("type " + BuiltInRegistries.RECIPE_TYPE.getKey(holder.value().getType()));
         if (holder.value() instanceof GTRecipe gt) {
             lines.add("cost" + (cost(gt).isEmpty() ? " none" : cost(gt)));
-            describe(lines, "item in", gt.getInputContents(GTRecipeCapabilities.ITEM));
-            describe(lines, "fluid in", gt.getInputContents(GTRecipeCapabilities.FLUID));
-            describe(lines, "item out", gt.getOutputContents(GTRecipeCapabilities.ITEM));
-            describe(lines, "fluid out", gt.getOutputContents(GTRecipeCapabilities.FLUID));
+            describe(lines, "item in", gt.getInputContents(GTRecipeCapabilities.ITEM.get()));
+            describe(lines, "fluid in", gt.getInputContents(GTRecipeCapabilities.FLUID.get()));
+            describe(lines, "item out", gt.getOutputContents(GTRecipeCapabilities.ITEM.get()));
+            describe(lines, "fluid out", gt.getOutputContents(GTRecipeCapabilities.FLUID.get()));
         } else {
             for (Ingredient ingredient : holder.value().getIngredients()) {
                 if (!ingredient.isEmpty()) {
@@ -320,8 +320,8 @@ public class RecipeMatchCommand {
             final String type = String.valueOf(BuiltInRegistries.RECIPE_TYPE.getKey(recipe.getType()));
             if (recipe instanceof GTRecipe gt) {
                 final List<Content> contents = output
-                        ? gt.getOutputContents(GTRecipeCapabilities.ITEM)
-                        : gt.getInputContents(GTRecipeCapabilities.ITEM);
+                        ? gt.getOutputContents(GTRecipeCapabilities.ITEM.get())
+                        : gt.getInputContents(GTRecipeCapabilities.ITEM.get());
                 for (Content content : contents) {
                     if (!(content.content() instanceof SizedIngredient sized)) {
                         continue;
@@ -361,9 +361,9 @@ public class RecipeMatchCommand {
      */
     private static String cost(GTRecipe recipe) {
         final StringBuilder parts = new StringBuilder();
-        appendEnergy(parts, recipe.getTickInputContents(GTRecipeCapabilities.EU), " EU/t ");
+        appendEnergy(parts, recipe.getTickInputContents(GTRecipeCapabilities.EU.get()), " EU/t ");
         if (parts.length() == 0) {
-            appendEnergy(parts, recipe.getInputContents(GTRecipeCapabilities.EU), " EU ");
+            appendEnergy(parts, recipe.getInputContents(GTRecipeCapabilities.EU.get()), " EU ");
         }
         if (recipe.duration > 0) {
             if (parts.length() > 0) {

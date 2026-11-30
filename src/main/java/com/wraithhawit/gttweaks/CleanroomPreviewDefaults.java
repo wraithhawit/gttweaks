@@ -4,6 +4,7 @@ import com.gregtechceu.gtceu.api.machine.multiblock.PartAbility;
 import com.gregtechceu.gtceu.api.multiblock.MultiPredicate;
 import com.gregtechceu.gtceu.api.multiblock.Predicates;
 import com.gregtechceu.gtceu.api.multiblock.pattern.IBlockPattern;
+import com.gregtechceu.gtceu.api.mui.MultiblockSchemaInfo;
 import com.gregtechceu.gtceu.api.multiblock.util.AbstractStructureHelper;
 import com.gregtechceu.gtceu.api.multiblock.util.BlockInfo;
 import com.mojang.logging.LogUtils;
@@ -20,12 +21,12 @@ import java.util.Map;
 public final class CleanroomPreviewDefaults {
     private CleanroomPreviewDefaults() {}
 
-    public static void apply(AbstractStructureHelper helper, Map<BlockPos, BlockInfo> blocks,
+    public static void apply(MultiblockSchemaInfo info, AbstractStructureHelper helper, Map<BlockPos, BlockInfo> blocks,
                              IBlockPattern pattern, Direction front, Direction up, boolean flipped) {
         // Limit this to the ordinary upright cleanroom and an entirely uncustomized preview.
-        if (up != Direction.UP || !helper.getBlockPreferences().isEmpty()
-                || !helper.getMinMaxPreferences().isEmpty()
-                || blocks.values().stream().noneMatch(info -> isBlock(info, "gtceu:cleanroom"))) {
+        if (up != Direction.UP || !info.getBlockPreferences().isEmpty()
+                || !info.getMinMaxPreferences().isEmpty()
+                || blocks.values().stream().noneMatch(b -> isBlock(b, "gtceu:cleanroom"))) {
             return;
         }
 

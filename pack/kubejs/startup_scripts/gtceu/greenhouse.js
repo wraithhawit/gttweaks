@@ -24,7 +24,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .slice('CCC', 'CMC', 'GSG', 'GLG', 'COC')
             .slice('CCC', 'FPF', 'G#G', 'GIG', 'CGC')
             .slice('CCC', 'CKC', 'CGC', 'CGC', 'CCC')
-            .where('K', Predicates.controller(Predicates.blocks(definition.get())))
+            .where('K', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .where('M', Predicates.blockTag(Tags.block("minecraft:dirt")))
             .where('G', Predicates.blocks(GTBlocks.CASING_TEMPERED_GLASS.get()))
             .where('S', Predicates.blockTag(Tags.block("minecraft:saplings")))

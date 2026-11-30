@@ -17,6 +17,35 @@
 
 ServerEvents.recipes(allthemods => {
 
+    const $SizedIngredient_nan = Java.loadClass('net.neoforged.neoforge.common.crafting.SizedIngredient')
+    const nuggets = n => new $SizedIngredient_nan(Ingredient.of('gtceu:neutronium_nugget'), n)
+
+    try {
+        allthemods.recipes.gtceu.arc_furnace('nan/its_a_joke')
+            .itemInputs(new $SizedIngredient_nan(
+                Ingredient.withData('productivebees:configurable_honeycomb',
+                    { 'productivebees:bee_type': 'productivebees:neutronium' }), 1))
+            .inputFluids(Fluid.of('gtceu:oxygen_plasma', 100))
+            .chancedOutput(nuggets(2), 200)
+            .chancedOutput(nuggets(1), 50)
+            .chancedOutput(nuggets(1), 50)
+            .chancedOutput(nuggets(1), 50)
+            .duration(25600)
+            .EUt(GTValues.VA[GTValues.ULV])
+
+        allthemods.recipes.gtceu.arc_furnace('nan/its_a_joke_2')
+            .itemInputs(new $SizedIngredient_nan(
+                Ingredient.withData('productivebees:configurable_comb',
+                    { 'productivebees:bee_type': 'productivebees:neutronium' }), 1))
+            .inputFluids(Fluid.of('gtceu:oxygen_plasma', 400))
+            .itemOutputs(nuggets(20))
+            .duration(25600)
+            .EUt(GTValues.VA[GTValues.UHV])
+    } catch (e) {
+        console.error('[gtceu.js] neutronium arc furnace recipes failed: ' + e)
+    }
+    // ... el resto igual
+
     allthemods.remove({ id: 'gtceu:extruder/nan_certificate' })
 
     allthemods.recipes.gtceu.extruder('nan_certificate_modified')
@@ -45,11 +74,6 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('minecraft:nether_star')
         .duration(6)
         .EUt(GTValues.VA[GTValues.EV])
-
-    // gttweaks: removed ATM's arc furnace recipe 'nan/its_a_joke' (neutronium honeycomb + oxygen
-    // plasma -> neutronium nuggets). The neutronium bee stays so the GregStar bee assembly line
-    // recipe can use its spawn eggs, but its comb no longer yields neutronium - see also the
-    // centrifuge override kubejs/data/productivebees/recipe/centrifuge/gtceu/honeycomb_neutronium.json.
 
     // added rotor holder tiers
     allthemods.shaped('gtceu:uhv_uhv_rotor_holder', ['ABA', 'BCB', 'ABA'], {
@@ -184,6 +208,7 @@ ServerEvents.recipes(allthemods => {
         .EUt(GTValues.VA[GTValues.LV])
 
     // Ad Astra Plates
+    try {
     allthemods.recipes.gtceu.bender('desh_plate')
         .itemInputs('ad_astra:desh_ingot')
         .circuit(1)
@@ -204,6 +229,9 @@ ServerEvents.recipes(allthemods => {
         .itemOutputs('ad_astra:calorite_plate')
         .duration(100)
         .EUt(24)
+    } catch (e) {
+        console.error('[gtceu.js] Ad Astra plate recipes failed (is Ad Astra loaded?): ' + e)
+    }
 
     // Rock Breaker recipes for End Stone and Netherrack
     allthemods.recipes.gtceu.rock_breaker('netherrack')

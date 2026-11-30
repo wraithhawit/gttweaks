@@ -9,9 +9,11 @@ GTCEuStartupEvents.registry('gtceu:recipe_type', allthemods => {
 });
 
 GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
+    const coilMachine = Java.loadClass("com.gregtechceu.gtceu.api.machine.multiblock.CoilWorkableElectricMultiblockMachine")
+
     allthemods.create("superheated_pyrolyzing_oven", "multiblock")
         .rotationState(RotationState.NON_Y_AXIS)
-        .blockEntityFactory((holder) => new CoilWorkableElectricMultiblockMachine(holder))
+        .instanceFactory((info) => new coilMachine(info))
         .recipeTypes('superheated_pyrolyzing_oven')
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.BATCH_MODE, (machine, recipe) => GTRecipeModifiers.pyrolyseOvenOverclock(machine, recipe)])
         .appearanceBlock(GTBlocks.CASING_STEEL_SOLID)
@@ -35,7 +37,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .where("G", Predicates.heatingCoils())
             .where("H", Predicates.blocks("gtceu:high_temperature_smelting_casing"))
             .where("M", Predicates['abilities(com.gregtechceu.gtceu.api.machine.multiblock.PartAbility)'](PartAbility.MUFFLER).setExactLimit(1))
-            .where('I', Predicates.controller(Predicates.blocks(definition.get())))
+            .where('I', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .build())
         .workableCasingModel("gtceu:block/casings/solid/machine_casing_solid_steel",
             "gtceu:block/multiblock/pyrolyse_oven");

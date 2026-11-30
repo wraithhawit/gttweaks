@@ -1,12 +1,13 @@
-GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
+GTCEuStartupEvents.registry(GTRegistries.Keys.MACHINE, allthemods => {
+    const coilMachine = Java.loadClass("com.gregtechceu.gtceu.api.machine.multiblock.CoilWorkableElectricMultiblockMachine")
+
     allthemods.create("advanced_cracking_unit", "multiblock")
         .rotationState(RotationState.NON_Y_AXIS)
-        .blockEntityFactory((holder) => new CoilWorkableElectricMultiblockMachine(holder))
-        .recipeTypes(GTRecipeTypes.get('cracker'))
+        .instanceFactory((info) => new coilMachine(info))
+        .recipeTypes('gtceu:cracker')
         .recipeModifiers([GTRecipeModifiers.PARALLEL_HATCH, GTRecipeModifiers.BATCH_MODE, (machine, recipe) => GTRecipeModifiers.crackerOverclock(machine, recipe)])
         .appearanceBlock(GTBlocks.CASING_STAINLESS_CLEAN)
         .pattern(definition => FactoryBlockPattern.start(RelativeDirection.FRONT, RelativeDirection.UP, RelativeDirection.LEFT)
-            // Original pattern - no changes needed here now
             .slice("BBBBBBB", "BCCCCCB", "BBBBBBB", "BBBBBBB", "BBBBBBB")
             .slice("BBBBBBB", "CADAAAC", "EAAAAAE", "EADADAE", "EEBBBEE")
             .slice("BBBBBBB", "CDFDFDC", "EADADAE", "EDFDFDE", "EEBGBEE")
@@ -23,7 +24,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
                 .or(Predicates['abilities(com.gregtechceu.gtceu.api.machine.multiblock.PartAbility)'](PartAbility.MAINTENANCE).setExactLimit(1))
                 .or(Predicates['abilities(com.gregtechceu.gtceu.api.machine.multiblock.PartAbility)'](PartAbility.PARALLEL_HATCH).setMaxGlobalLimited(1))
                 .or(Predicates['autoAbilities(com.gregtechceu.gtceu.api.recipe.GTRecipeType[])'](Array.from(definition.getRecipeTypes()))))
-            .where('I', Predicates.controller(Predicates.blocks(definition.get())))
+            .where('I', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .build())
         .workableCasingModel("gtceu:block/casings/solid/machine_casing_clean_stainless_steel",
             "gtceu:block/multiblock/cracking_unit");

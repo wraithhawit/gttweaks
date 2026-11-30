@@ -23,8 +23,4 @@ public class GTTweaksGTAddon implements IGTAddon {
     public GTRegistrate getRegistrate() {
         return GTTweaksRegistrate.REGISTRATE;
     }
-
-    @Override
-    public void gtInitComplete() {
-    }
 }

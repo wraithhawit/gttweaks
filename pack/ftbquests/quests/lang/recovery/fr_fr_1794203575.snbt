@@ -1,0 +1,342 @@
+{
+	"chapters/tips_and_tricks.snbt": {
+		quest.6E17595887A051C2.title: {
+			new: "Plus de métiers"
+			old: "Mo' Professions"
+		}
+		task.0D5203048B6E068C.title: {
+			new: "Tapis de marchand piégé"
+			old: "Trapped Trader Carpets"
+		}
+		quest.51538F4DCE24E3E7.title: {
+			new: "&l&5Multi&f-&2piston"
+			old: "&l&5Multi&f-&2Piston"
+		}
+		quest.030DCC13171C3E16.quest_desc: {
+			new: [
+				"Contrairement aux autres quêtes de ce chapitre, celle-ci ne parle pas d'objets précis. Vous avez trop de raccourcis clavier et pas assez de touches sur votre clavier pour tous ? Vous en avez marre de changer sans arrêt des touches peu utilisées ? Vous avez du mal à vous rappeler à quoi sert chaque touche ? Laissez-moi vous présenter les Keybind Bundles (groupes de raccourcis) !\\n\\n&lCréer des groupes&r\\n\\nPour créer un nouveau groupe, allez dans Options, puis Commandes, ouvre l'écran des raccourcis et, dans la catégorie KeyBind Bundles (normalement la première), clique sur le bouton &lAjouter un groupe&r, puis donnez un nom à votre groupe.\\nEnsuite, clique sur le bouton Modifier du groupe. Dans le nouvel écran, survolez le menu circulaire au centre et clique sur Ajouter une entrée. L'écran des raccourcis s'ouvre à nouveau, mais chaque raccourci a maintenant un bouton de sélection. Choisissez ici les raccourcis à ajouter au groupe. Ensuite, vous pouvez modifier chaque entrée du menu circulaire et lui donner un nom et une icône d'objet. Quittez le menu de modification avec Échap et assignez une touche au groupe."
+				"{@pagebreak}"
+				"&lUtiliser les groupes&r\\n\\nEn jeu, maintenez la touche assignée pour ouvrir le menu circulaire. Survolez une entrée et faites un clic gauche pour déclencher ce raccourci. C'est aussi simple que ça !\\nVous pouvez aussi mettre un raccourci en favori par un clic droit. Une fois en favori, appuyer sur la touche du groupe déclenche directement ce raccourci sans ouvrir le menu circulaire. Quand une touche est en favori, le menu circulaire peut être rouvert en maintenant le &lmodificateur du menu circulaire&r, qui est &lAlt gauche&r par défaut. Le raccourci en favori est surligné en rouge dans le menu circulaire."
+			]
+			old: [
+				"Unlike other quests in this chapter, this one does not focus on any particular items. Do you have too many keybinds, but don't have enough physical keys on your keyboard for all of them. Are you tired of constantly changing rarely used keys to other bindings? Is it too hard to remember what each key does? Allow me to introduce Keybind Bundles!\\n\\n&lCreating Bundles&r\\n\\nTo create a new bundle, go to Options, then to Controls, then open the Keybinds screen and under the KeyBind Bundles category (which should be the first) click the &lAdd key bundle&r button, and then enter a name for your bundle.\\nAfter that, click the Edit button on the bundle. In the new screen hover over the radial menu in the middle and click on Add entry. This will open the keybinds screen again but now each keybind has a select button. Here you can select the bindings you want to add to the bundle. After selecting the bindings you may edit each entry in the radial menu and give it a custom name and item icon. Exit the edit menu by pressing escape and bind the bundle to a key."
+				"{@pagebreak}"
+				"&lUsing Bundles&r\\n\\nWhile in-game you can press and hold the key you assigned to bring up the radial menu. Hover and left click over an entry to trigger that keybind. It's that simple!\\nYou can also bookmark a key mapping by right clicking it. Once bookmarked, pressing the key assigned to the bundle will immediately trigger that mapping without opening the radial menu. When a key is bookmarked, the radial menu can be opened again by holding the &lRadial menu modifier&r, which is &lLeft alt&r by default. The current bookmarked key will be highlighted red in the radial menu."
+			]
+		}
+		quest.5EE945A1185E8336.quest_desc: {
+			new: ["&l&7Functional Storage&r ajoute des &7tiroirs&r qui peuvent contenir plusieurs piles d'un objet. On peut les améliorer pour contenir encore plus de piles !\\n\\nParfait pour les objets que vous avez en grande quantité, comme la roche ou les graines !"]
+			old: ["&l&7Functional Storage&r adds &7Drawers&r that can hold several stacks of an item. These can be upgraded to hold even more stacks!\\n\\nThis is great for items you get a lot of, like Cobblestone or Seeds!"]
+		}
+	}
+	chapter_group.snbt: {
+		chapter_group.295BE417292024EC.title: {
+			new: "Modern Industrialization"
+			old: "Industrialisation Moderne"
+		}
+		chapter_group.49AECADBA9E79A3B.title: {
+			new: "Énergie"
+			old: "Puissance"
+		}
+		chapter_group.6700DB960E16A321.title: {
+			new: "Modern Industrialization"
+			old: "Industrialisation Moderne"
+		}
+		chapter_group.68BDE5700A9B0002.title: {
+			new: "Outils et équipement"
+			old: "Outils et Équipements"
+		}
+		chapter_group.22FB35B0FEF1343D.title: {
+			new: "Outils et armes"
+			old: "Outils et Armes"
+		}
+		chapter_group.2084F3F6FB861C5B.title: {
+			new: "Quêtes principales"
+			old: "Quête Principale"
+		}
+	}
+	"chapters/mainquestline_part_1.snbt": {
+		quest.282CE3A088AE5CFB.quest_desc: {
+			new: ["Je vais supposer que vous avez deja fait du craft., Pas vrai? C'est Minecraft après tout.\\n\\nBien sûr, vous pourriez fabriquer dans votre inventaire en utilisant la grille de fabrication 2x2, mais cela ne vous mènera pas loin. Nous devons donc améliorer cela en fabriquant un établi!"]
+			old: ["Je vais supposer que tu as deja fait du craft., Pas vrai? C'est Minecraft après tout.\\n\\nBien sûr, vous pourriez fabriquer dans votre inventaire en utilisant la grille de fabrication 2x2, mais cela ne vous mènera pas loin. Nous devons donc améliorer cela en fabriquant un établi!"]
+		}
+		quest.0F026D5A17CCCF51.quest_desc: {
+			new: ["&dLes objets en Netherite&r sont encore meilleurs dans l'ensemble, et ne brûleront pas dans la lave ! Vous par contre, si, même en portant l'armure. Ne tente pas l'expérience.\\n\\nCes objets peuvent être utilisés pour fabriquer certains des meilleurs outils et armures du jeu."]
+			old: ["&dLes objets en Netherite&r sont encore meilleurs dans l'ensemble, et ne brûleront pas dans la lave ! Toi par contre, si, même en portant l'armure. Ne tente pas l'expérience.\\n\\nCes objets peuvent être utilisés pour fabriquer certains des meilleurs outils et armures du jeu."]
+		}
+		quest.1E1EB7DC19DDCFB7.title: {
+			new: "&6Modèle de netherite&r"
+			old: "&6Netherite Template&r"
+		}
+		quest.051E0C85E7B71CE0.quest_desc: {
+			new: ["Je vais supposer que vous avez été miner, n'est-ce pas ? C'est Minecraft après tout.\\n\\nVous trouverez une tonne de nouveaux minerais qui pourraient vous déconcerter, mais vous pouvez vous contenter des matériaux classiques pour commencer !\\n\\nLe cuivre est abondant et a de nombreuses utilisations pour des choses comme les &aMarteaux à Minerai&r ou les &eDrawer Upgrades&r, alors assurez-vous d'en prendre beaucoup !\\n\\nLe fer est probablement l'un des minerais les plus importants que vous voudrez obtenir chaque fois que vous en rencontrerez. Le monde de Minecraft moddé fonctionne essentiellement avec du fer."]
+			old: ["Je vais supposer que tu as été miner, n'est-ce pas ? C'est Minecraft après tout.\\n\\nTu trouveras une tonne de nouveaux minerais qui pourraient te déconcerter, mais tu peux te contenter des matériaux classiques pour commencer !\\n\\nLe cuivre est abondant et a de nombreuses utilisations pour des choses comme les &aMarteaux à Minerai&r ou les &eDrawer Upgrades&r, alors assure-toi d'en prendre beaucoup !\\n\\nLe fer est probablement l'un des minerais les plus importants que tu voudras obtenir chaque fois que tu en rencontreras. Le monde de Minecraft moddé fonctionne essentiellement avec du fer."]
+		}
+	}
+	chapter.snbt: {
+		chapter.7A5C327771634A7D.title: {
+			new: "Conseils de construction"
+			old: "Conseils pour la construction"
+		}
+		chapter.07210DDF872160BA.title: {
+			new: "Applied Energistics 2"
+			old: "Énergétique appliquée 2"
+		}
+		chapter.26E6ED94168A05C4.title: {
+			new: "Productive Bees"
+			old: "Production des Abeilles"
+		}
+		chapter.0F96DC3563DA78EF.title: {
+			new: "Mystical Agriculture"
+			old: "Agriculture mystique"
+		}
+		chapter.4EAAE0CEB26378A6.title: {
+			new: "Just Dire Things"
+			old: "Juste des choses terribles"
+		}
+		chapter.56B11606F5F4DAB2.title: {
+			new: "L'ère numérique"
+			old: "Ère du Digitale"
+		}
+		chapter.73180B829B960E63.title: {
+			new: "Generators N Furnaces"
+			old: "Generateur Et Four"
+		}
+		chapter.4B9D26E0087CD163.title: {
+			new: "Outils de base"
+			old: "Outils Basiques"
+		}
+		chapter.0A52D0932DA3F809.title: {
+			new: "Hostile Neural Networks"
+			old: "Réseaux neuronaux hostiles"
+		}
+		chapter.100C477F4E63F20A.title: {
+			new: "Create"
+			old: "Créer"
+		}
+		chapter.5C764279146E5E66.title: {
+			new: "Mystical Agriculture"
+			old: "Agriculture Mystique"
+		}
+		chapter.76DF5FAA7961E5E7.title: {
+			new: "Iron's Spells 'n Spellbooks"
+			old: "Les sorts et les grimoires de fer"
+		}
+		chapter.0E81CBCD6B1D1895.chapter_subtitle: {
+			new: ["Et autres générateurs de monstres"]
+			old: ["Et autres générateurs"]
+		}
+		chapter.306DBE1EBB85D02E.title: {
+			new: "L'ère électrique"
+			old: "L'Ère de l'Électrique"
+		}
+		chapter.13B172FA69904D9F.title: {
+			new: "Deeper and Darker"
+			old: "Profond et Sombre"
+		}
+		chapter.5103E2D95685ADFF.title: {
+			new: "&aChapitre 3&r : &6L'étoile ATM"
+			old: "&aChapitre 3&r: &6L'Étoile ATM"
+		}
+		chapter.4791C8461B1B4D5F.title: {
+			new: "Armure de base"
+			old: "Armures Basiques"
+		}
+		chapter.415BA265E2C00859.title: {
+			new: "Premiers pas"
+			old: "Débuter"
+		}
+		chapter.3DEB33F78398EAD6.title: {
+			new: "Logistique de base"
+			old: "Logistique Basique"
+		}
+		chapter.0B826D13BAD43EEB.title: {
+			new: "Draconic Evolution"
+			old: "Évolution draconique"
+		}
+		chapter.1D42B373285DEF81.title: {
+			new: "Silent Gear"
+			old: "Équipements Silencieux"
+		}
+		chapter.732824E03978A934.title: {
+			new: "&aChapitre 1&r : &bLe commencement"
+			old: "&aChapitre 1&r: &bLe Commencement&r"
+		}
+		chapter.1FAAEF0B9FD05CB9.title: {
+			new: "Productive Trees"
+			old: "Production d'Arbres"
+		}
+		chapter.1D42B373285DEF81.chapter_subtitle: {
+			new: ["Et Productive Metalworks"]
+			old: ["Et Métallurgie Productive"]
+		}
+		chapter.22C20C1827FE6805.title: {
+			new: "Immersive Engineering"
+			old: "Ingénierie Immersive"
+		}
+		chapter.12AD9789D962B179.title: {
+			new: "Enchantement Apothic"
+			old: "Enchantements apothiques"
+		}
+		chapter.5C4F10E65D86ED0E.title: {
+			new: "L'ère électrique : fini le débutant"
+			old: "L'ère électrique : fini les débutants"
+		}
+		chapter.5D045EF1AB73DF70.title: {
+			new: "Énergie de base"
+			old: "Puissance Basique"
+		}
+		chapter.7AF827D2D101D343.title: {
+			new: "Artifacts"
+			old: "Artefacts"
+		}
+		chapter.11919EBB416B2BD0.title: {
+			new: "Relics"
+			old: "Reliques"
+		}
+		chapter.25344A9254E02C8E.title: {
+			new: "Fin de partie"
+			old: "Fin du Jeu"
+		}
+		chapter.1BE666F01EFFC00D.title: {
+			new: "Trucs et astuces"
+			old: "Astuces et Conseils"
+		}
+		chapter.4293754F9B2D05F0.title: {
+			new: "&aChapitre 2&r : &eAllthemodium"
+			old: "&aChapitre 2&r: &eAllthemodium"
+		}
+		chapter.5D8E83698AEF1092.title: {
+			new: "Glace et Feu"
+			old: "&bFeu &fEt &cGlace"
+		}
+		chapter.6AEC23C6D526F362.title: {
+			new: "Eternal Starlight"
+			old: "Lumière stellaire éternelle"
+		}
+		chapter.792AD692F1468B1F.chapter_subtitle: {
+			new: ["Et en plus, l'automatisation de l'étoile !"]
+			old: ["Et Star Automation!"]
+		}
+		chapter.18A429E7F56AF5A9.title: {
+			new: "Le Tableau des Primes"
+			old: "Tableau des primes"
+		}
+		chapter.3C78926E5D301BA0.title: {
+			new: "Extreme Reactors"
+			old: "Réacteurs Extrêmes"
+		}
+		chapter.69299302373C4CBC.title: {
+			new: "Integrated Dynamics"
+			old: "Dynamique intégrée"
+		}
+		chapter.48DB721214AA88E0.title: {
+			new: "Énergie d'implosion"
+			old: "Puissance d'implosion"
+		}
+		chapter.7A72E12C3839D165.title: {
+			new: "Nature's Aura"
+			old: "Aura de la Nature"
+		}
+		chapter.193F91842D2ED7D9.title: {
+			new: "Industrial Foregoing"
+			old: "Préambule industriel"
+		}
+		chapter.0A093D8C4429B627.title: {
+			new: "Mekanism : réacteurs"
+			old: "Mekanism: &dAvancé&r"
+		}
+		chapter.59395B6806F2A98A.title: {
+			new: "Cataclysm"
+			old: "Cataclysme"
+		}
+		chapter.5712300EF4E5E846.title: {
+			new: "Pylons"
+			old: "Pylones"
+		}
+		chapter.792AD692F1468B1F.title: {
+			new: "&aChapitre 4&r : &dCréatif"
+			old: "&aChapitre 4&r: &dCreativité"
+		}
+		chapter.0AB4F9AED808DE48.title: {
+			new: "Modular Routers"
+			old: "Routeurs modulaires"
+		}
+		chapter.15AAF17B6665223D.title: {
+			new: "Refined Storage"
+			old: "Stockage raffiné"
+		}
+		chapter.29EFE8220836C79A.title: {
+			new: "&aChapitre 2&r : &6L'étoile ATM"
+			old: "&aChapitre 2&r: &6L'Étoile ATM"
+		}
+		chapter.0E81CBCD6B1D1895.title: {
+			new: "Apothique Spawners"
+			old: "Générateurs apothiques"
+		}
+		chapter.7732CF7AAA63DB3A.title: {
+			new: "The Twilight Forest"
+			old: "La Forêt Crépusculaire"
+		}
+		chapter.0D990A1D1E088701.title: {
+			new: "L'ère de la vapeur : un nouveau départ"
+			old: "Ère de la vapeur: Nouveaux départs"
+		}
+		chapter.4C507C004144BFEE.title: {
+			new: "Occultism"
+			old: "Occultisme"
+		}
+		chapter.007B547630FF0478.title: {
+			new: "Theurgy"
+			old: "Théurgie"
+		}
+	}
+	reward_table.snbt: {
+		reward_table.047C4C58EC06DBF3.title: {
+			new: "Powah : durci"
+			old: "Powah: Hardened"
+		}
+		reward_table.1DB1EEDA7B79672B.title: {
+			new: "Railcraft : rails"
+			old: "RailCraft: Rails"
+		}
+		reward_table.4D37FFAF33DF678A.title: {
+			new: "Récompense : rare"
+			old: "Reward: Rare"
+		}
+		reward_table.13DF975BE0A23373.title: {
+			new: "Powah : nitro"
+			old: "Powah: Nitro"
+		}
+	}
+	"chapters/apotheosis_2.snbt": {
+		quest.72AE56D34834D28E.quest_subtitle: {
+			new: "Le générateur de monstres de PneumaticCraft"
+			old: "PneumaticCraft's Spawner"
+		}
+		quest.6D68D9941049E806.quest_subtitle: {
+			new: "Le générateur de monstres d'Ars Nouveau"
+			old: "Ars Nouveau's Spawner"
+		}
+		quest.3F55F3CC8519D783.quest_subtitle: {
+			new: "Le générateur de monstres de Mystical Agriculture"
+			old: "Mystical Agriculture's Spawner"
+		}
+		quest.21C2458FED19363C.quest_subtitle: {
+			new: "Le générateur de monstres d'Industrial Foregoing"
+			old: "Industrial Foregoing's Spawner"
+		}
+		quest.263860CADB3D76C6.quest_subtitle: {
+			new: "Le générateur de monstres d'EnderIO"
+			old: "EnderIO's Spawner"
+		}
+		quest.39E822440E7D2E04.quest_subtitle: {
+			new: "Le générateur de monstres de Mob Grinding Utils"
+			old: "Mob Grinding Utils' Spawner"
+		}
+		quest.18E0F5A78F696FA3.title: {
+			new: "En écho"
+			old: "Echoing"
+		}
+	}
+}

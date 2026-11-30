@@ -54,8 +54,8 @@ GTCEuServerEvents.oreVeins(event => {
     // scroll past and leaves a vein made of nothing. fluorite and dolomite are ATM9's own, created
     // by startup_scripts/gtceu/material_modification.js; sulfur and gypsum are GregTech's.
     const materialOrThrow = id => {
-        const material = GTMaterials.get(id)
-        if (material === null || material.isNull()) {
+        const material = GTRegistries.MATERIALS.get($ResourceLocation.parse(id))
+        if (material === null) {
             throw new Error(`[mining-dim] material ${id} does not exist - cannot build kubejs:fluorite_vein`)
         }
         return material

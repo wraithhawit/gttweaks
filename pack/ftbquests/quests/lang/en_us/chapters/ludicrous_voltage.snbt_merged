@@ -1,0 +1,286 @@
+{
+	quest.0012EC5DDAEB7D5B.quest_desc: ["This multiblock may not be used in as much QTY as the other multiblock structures, but it will prove its value, I promise!"]
+	quest.0012EC5DDAEB7D5B.quest_subtitle: "Can this make Beer?"
+	quest.033BF8D12E32A5E5.quest_desc: ["Take that Ruthenium Dust and get to mixing! "]
+	quest.033BF8D12E32A5E5.quest_subtitle: "All Mixed Up"
+	quest.04291652780AEE72.quest_desc: [
+		"Large Maceration Towers will be very important, as ore processing will continue to be very important as we get into new resources through the tiers. "
+		""
+		"As such having a Maceration tower that can parallelize the processes will optimize the Ore processing that still needs to happen."
+	]
+	quest.04291652780AEE72.quest_subtitle: "Maceration Tower!"
+	quest.04636DE704AD7B0B.quest_desc: ["Ever feel like the Autoclave just wasnt enough for you? Well than this multiblock will fill that void! This large structure is a direct replacement for the single block Autoclave!"]
+	quest.04636DE704AD7B0B.quest_subtitle: "Lets make some Crystals! LCC"
+	quest.060233F903FAE63B.quest_desc: ["These plates will be important in creating more &dLuV&r tier machines."]
+	quest.060233F903FAE63B.quest_subtitle: "This is my &dLuV&r language!"
+	quest.060233F903FAE63B.title: "LuV Machine Casing"
+	quest.08F7825DA7DC2185.quest_desc: [
+		"Maraging steels are steels that are known for possessing superior strength and toughness without losing ductility. Aging refers to the extended heat-treatment process. "
+		""
+		"These steels are a special class of very-low-carbon ultra-high-strength steels that derive their strength not from carbon, but from precipitation of intermetallic compounds."
+	]
+	quest.08F7825DA7DC2185.quest_subtitle: "Stronks!"
+	quest.0C47BAAF366EB5B1.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks."
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by the &6AllTheMods Team&r, without explicit permission."
+		""
+		""
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
+	quest.0E4C711E77497984.quest_desc: [
+		"More Gears are good gears! "
+		""
+		"Keep up the processing, were going to need quite a few of these Assembly lines as we move forward through the tiers!"
+	]
+	quest.0E4C711E77497984.quest_subtitle: "Of course its Gears."
+	quest.0E76B7095F12EF62.quest_desc: ["Complete an Alloy Blast Smelter and assemble the Multiblock Structure."]
+	quest.0E76B7095F12EF62.quest_subtitle: "ABS Time"
+	quest.1090A47B70EBF704.quest_desc: [
+		"While yes, its a bit cheaper in cost, in terms of the lower tier processors, its still a bit expensive. "
+		""
+		"Still 2:1 for this tier, but next tier will change that, and the LuV processor will become that much more affordable!"
+	]
+	quest.1090A47B70EBF704.quest_subtitle: "&dLuV"
+	quest.139EEACD64B1D85E.quest_desc: ["These &9Watertight Steel&r ingots will allow you to make the blocks necessary to complete the following Multiblocks."]
+	quest.139EEACD64B1D85E.quest_subtitle: "Isnt steel already watertight?"
+	quest.1569CD190336F5F6.quest_desc: [
+		"We cant leave the ever important Circuit Assembler out, could we?? Of course this multiblock will help to make sure you can keep making all those important circuits."
+		""
+		"Thus letting you to continue to expand your Factory and make it to the end!"
+	]
+	quest.1569CD190336F5F6.quest_subtitle: "Assembler but with Circuits!"
+	quest.17671346C7940CA8.quest_desc: ["The next evolution of our CPU wafers. These futuristic Wafers usher in the Quantum Age!"]
+	quest.17671346C7940CA8.quest_subtitle: "How many Qubits do you have?"
+	quest.17773F43631748A9.quest_desc: [
+		"Were going to need some Molybdenum Disilicide to make the casings for the ABS. "
+		""
+		"This dust can easily be made in an EV Mixer and then EBF'd with EV and Kanthal Coils."
+	]
+	quest.17773F43631748A9.quest_subtitle: "Molybdenum Disilicide"
+	quest.187281092C0BC9CE.quest_desc: ["Wafers and Silicon Boules need to be cut. This cutter, paired with the Engraving Laser will make sure we keep our stock of Chips up!"]
+	quest.187281092C0BC9CE.quest_subtitle: "Waffles and Boules"
+	quest.1B691393463D3E0E.quest_desc: ["Samarium Rods, magnetized. Add in some fine wires,  and you got yourself some Progress!"]
+	quest.1B691393463D3E0E.quest_subtitle: "Long Rods. Nice."
+	quest.1D0B60026346A844.quest_desc: ["Mixing Iridium and Osmium together will get you this Ingot! We have quite a few uses for this new resource. Having a bunch on standby may prove useful!"]
+	quest.1D0B60026346A844.quest_subtitle: "Making Osmium OP"
+	quest.1DBF5A76DCDF5E49.quest_desc: ["Youll need quite a bit of Ruridit. Passive your lines to keep a steady supply."]
+	quest.1DBF5A76DCDF5E49.quest_subtitle: "I have a bad feeling about this."
+	quest.1DDA5ADA11DF868F.quest_desc: ["Now we can upgrade our Multiblock structures Tiers! EBF's, VF's, Crackers, LFD, and more! They can process faster, and they can process &dLuV&r tier materials! Lets Go!"]
+	quest.1DDA5ADA11DF868F.quest_subtitle: "LuV Energy Hatch at Last!"
+	quest.1F0A68DFAA19D5C7.quest_desc: ["A few of the Large Multiblock Structures do &nnot&r dont rely on the Alloy Blast Smelter to create resources for their blocks. The blocks for the Large Multiblock structures above are a couple of those machines that do not rely on the Alloy Blast Smelter. "]
+	quest.1F0A68DFAA19D5C7.quest_subtitle: "Skidding without ABS"
+	quest.1FFAF26888F6EF00.quest_desc: [
+		"These Casings will be used to form the Large Arc Furnace multiblock structure."
+		""
+		"Luckily these casings are made of material that does not require the Alloy Blast Smelter to create them. Smooth Sailing!"
+	]
+	quest.1FFAF26888F6EF00.quest_subtitle: "High Temp Casings... Will it Sausage?"
+	quest.204EDA5F8B1C7580.quest_desc: [
+		"The Assembly line is necessary for crafting certain parts for the higher tiers. You will likely make quite a few Assembly lines, and maybe even run them in parallel."
+		""
+		"Your Factory is really going to start filling out moving forward!"
+	]
+	quest.204EDA5F8B1C7580.quest_subtitle: "GregTech'ers... Assemble!!"
+	quest.22DB72BE40115A95.quest_desc: [
+		"The Large Arc Furnace multiblock structure. This structure is the Large version of the Arc Furnace that we have been using for items such as Annealed Copper and Tempered Glass, as well as recovery of resources from machines we dont need anymore. "
+		""
+		"We can add a parallelizing block now, and run many recipies in parallel, speeding up the process times!"
+	]
+	quest.22DB72BE40115A95.quest_subtitle: "Make sure to LAF often!"
+	quest.277464BE6F96C082.quest_desc: [
+		"Parallelizing Hatches are going to be incredibly Important, especially moving forward with Large multiblock Structures!"
+		""
+		"The First tier of this hatch will allow 4 processes to run at the same time. But as we move up through the tiers, you can eventually run 256 processes at the same time!!"
+		""
+		"This is far more than the Processing Array, and as such, gives more value to these multiblocks over single blocks machines!"
+		""
+		"&l&eNote:&r&r This hatch is not actually required to build any of those multiblock machines"
+	]
+	quest.277464BE6F96C082.quest_subtitle: "Parallel Processes FTW"
+	quest.28B1787B61BB214B.quest_desc: ["Lets take the Epoxy from the IV tier and make some reinforcements for our next tier Processors!"]
+	quest.28B1787B61BB214B.quest_subtitle: "So many uses for Epoxy!"
+	quest.29417616D8F673D5.quest_desc: ["Moving forward a lot of mixed metals and alloys will need to be made in the ABS. As Fluids they are then pushed through a Vacuum Freezer with an Ingot Mold to make the ingots. The Multiblock Structures referenced in the following quests all have support blocks which utilize metals which need the ABS to be made. Making at least 1 Alloy Blast Smelter now will be beneficial."]
+	quest.29417616D8F673D5.quest_subtitle: "Anti-Lock Braking System is a Go!"
+	quest.29BDF6CA8FAAC390.quest_desc: ["Oh come on, you saw that coming. Of course Im going to add a blurb saying \"You spin me Right Round...\" for the centrifuge! Who wouldnt?!?!"]
+	quest.29BDF6CA8FAAC390.quest_subtitle: "You Spin me Right Round Baby...."
+	quest.29CD5C0A253425D5.quest_desc: ["We just made it so our Multiblock Structures can use &dLuV&r Tier energy. But how about going one step further, and giving them &4ZPM&r tier power?"]
+	quest.29CD5C0A253425D5.quest_subtitle: "How about &dLuV&r Energy Hatch, But 4x?"
+	quest.2E7E1278D9796141.quest_desc: ["Fiber Reinforced Circuit Boards, strong enough to support Quantum processors and the heat those qubits produce!"]
+	quest.2E7E1278D9796141.quest_subtitle: "Now thats a strong Circuit Board!"
+	quest.308D5AC7562E09BA.quest_desc: [
+		"Zeron 100 is a super duplex stainless steel developed by Rolled Alloys (formerly Weir Materials). The alloy has excellent corrosion resistance combined with high strength. "
+		""
+		"It typically contains 25%% chromium and 7%% nickel and 3.6%% molybdenum along with copper and tungsten additions. Zeron 100 has a 50–50 austenitic–ferritic structure. "
+		""
+		"It also has greater resistance to chloride pitting, crevice corrosion and stress corrosion cracking than exhibited by the standard 300 series stainless steels."
+	]
+	quest.308D5AC7562E09BA.quest_subtitle: "Resistant Steel"
+	quest.318B71954A49DC27.quest_desc: [
+		"The &l&1IV Tier&r&r has brought us into a new age. Moving forward our processes increase in depth and mutliplicity, as such there exists a multiblock version of all the major machines youve used from Previous tiers. "
+		""
+		"&e&lNote:&r&r While not immediately necessary, it would behoove you to consider utilizing some of these Multiblocks moving forward, as it will enhance your current processing speeds."
+	]
+	quest.318B71954A49DC27.quest_subtitle: "Scaling Up"
+	quest.318B71954A49DC27.title: "Large Multiblocks"
+	quest.319D3A14D62225BC.quest_desc: [
+		"HASTELLOY C276 is a Nickel-chromium-molybdenum wrought alloy that is considered the most versatile corrosion resistant alloy available. "
+		""
+		"This alloy is resistant to the formation of grain boundary precipitates in the weld heat-affected zone, thus making it suitable for most chemical process applications in an as welded condition. "
+		""
+		"Alloy C-276 also has excellent resistance to pitting, stress-corrosion cracking and oxidizing atmospheres up to 1900°F, and has exceptional resistance to a wide variety of chemical environments."
+	]
+	quest.319D3A14D62225BC.quest_subtitle: "Crazy Corrosion Resistance!"
+	quest.320A70BC50ED456F.quest_desc: [
+		"You should have a lot of Rare Earth from your processing line for your Neodymium. This will ensure that we can obtain Samarium. "
+		""
+		"If you have not passived your Neodymium production, you really ought to get on that. Once you see the amount of Samarium we get per Rare Earth will reinforce that statement."
+	]
+	quest.320A70BC50ED456F.quest_subtitle: "The Earth is Quite Rare"
+	quest.322FD8BB46FB653C.quest_desc: [
+		"Of course we need a large format way to make all those magnetic rods that we use for all of our recipies!"
+		""
+		"Let this machine handle all of that!"
+	]
+	quest.322FD8BB46FB653C.quest_subtitle: "Zap Brannigan!"
+	quest.32E356FC9E63F63B.quest_desc: ["Processe the Rare earth for Small Piles of Samarium, then compress the pieces together for a full Dust piece."]
+	quest.32E356FC9E63F63B.quest_subtitle: "Samarai went to school at the Samarium"
+	quest.32FE0C0475BB45C6.quest_desc: ["Lets take the Osmiridium  you made and process it into some Fine Wires. This plus the Magnetized Samarium Long Rods will net us some important progress!"]
+	quest.32FE0C0475BB45C6.quest_subtitle: "Dang, Osmiridium lookin' Fine"
+	quest.34C931DFFBF608DB.quest_desc: [
+		"Stellite alloys are a range of cobalt-chromium alloys designed for wear resistance."
+		""
+		"Stellite alloys include a range of cobalt-based alloys, with significant proportions of chromium (up to 33%%) and tungsten (up to 18%%). Some of the alloys also contain nickel or molybdenum. Most of them are fairly high carbon content when compared to carbon steels."
+	]
+	quest.34C931DFFBF608DB.quest_subtitle: "Carbonated Steel. LUL"
+	quest.34EE220F1C2AC5EF.quest_desc: ["Our next tier of processors have as heavy reliance on Chip. As such, the Engraving Laser multiblock wil be working overtime to make sure that SOC's, CPU's and RAM stay in abundant supply. This machine is here to help and ensure we stay ahead of the curve!"]
+	quest.34EE220F1C2AC5EF.quest_subtitle: "Vital Components!"
+	quest.3639A936B5930517.quest_desc: ["Insert one Data Stick and one IV Energy Hatch to make the necessary instruction set for the LuV Energy Hatch.\\n\\nDon't worry, the programmed Data Stick does not get consumed when making an LuV Energy Hatch."]
+	quest.3639A936B5930517.quest_subtitle: "The other machine"
+	quest.3863B33438AB5BBD.quest_desc: ["We need to mix up some HSLA to make Plates for the Alloy Blast Smelter's walls."]
+	quest.3863B33438AB5BBD.quest_subtitle: "HSLA Dust"
+	quest.3B1268D75B34A0F6.quest_desc: [
+		"Now were talking! Our machines have some Horsepower behind them. However, even if it seems ridiculous, we are going to need more!"
+		""
+		"But this will do for now."
+	]
+	quest.3B1268D75B34A0F6.quest_subtitle: "Hydrogen said it’s feeling positive today, probably because it lost an electron."
+	quest.3B4091BCFCEFDFF3.quest_desc: ["As you may know, most computers are not intelligent. They can only perform tasks based on very specific instructions. The assembly line is like that too and must be given precise instructions to create any of the new and exciting items.\\n\\nHow do we generate these precise instructions? Well, that's easy! With another machine of course!"]
+	quest.3B4091BCFCEFDFF3.quest_subtitle: "How do I make a sandwich?"
+	quest.3B4091BCFCEFDFF3.title: "Research"
+	quest.3DA1449117521889.quest_desc: ["You should be able to make these easily at this point, which is good because you'll use be using many soon!"]
+	quest.41F04EF882EF31E1.quest_desc: [
+		"We meet again. The Circuit Assembler. "
+		""
+		"Yes, this can be made before this chapter is complete. But everything in this chapter is necessary to ensure a smooth ZPM Tier run. "
+		""
+		"Its highly suggested you complete this tier, and get the resources and components listed, as it will make your journey in the next tier, that much smoother."
+	]
+	quest.41F04EF882EF31E1.quest_subtitle: "Finally!"
+	quest.485117517649336C.quest_desc: ["The Large Solidifying Array is a direct replacement for the smaller single block Fluid Solidifiers you have become familiar with."]
+	quest.485117517649336C.quest_subtitle: "Sometimes you just gotta solidify it. LSA"
+	quest.492D28D6B81CAEE0.quest_desc: ["The Large Extraction Module functions just like the Extractor single block that we have used time and time again. Now you can run a lot through this Large Multiblock, and even parallelize the machine. (Parallelization of machines is the theme after all)"]
+	quest.492D28D6B81CAEE0.quest_subtitle: "Now that we have a LEM, lets go to the Moon!"
+	quest.4B985901F63570C3.quest_desc: [
+		"One of my Favorite blocks early on in Gregtech is the Wiremill. It reduces the cost of wire production and really helps you in early game batch crafting. "
+		""
+		"Being so valuable, why cant it also be super helpful later on? Well This Multiblock is here to do just that!"
+	]
+	quest.4B985901F63570C3.quest_subtitle: "Making All the Wires!"
+	quest.53B44E24BB111D24.quest_desc: ["Cheaper IV tier as well?! This just keeps getting better!"]
+	quest.53B44E24BB111D24.quest_subtitle: "IV"
+	quest.546100C879F45BB1.quest_desc: ["No one wants to get dirty by manually sifting everything. Let this multiblock do all your sifting needs, and get those gems that we need as we move towards the end!"]
+	quest.546100C879F45BB1.quest_subtitle: "Who wants to get Dusty with manual Sifting??"
+	quest.54EB576C8EAF2C28.quest_desc: ["Hastelloy X is a wrought nickel base alloy with excellent high temperature strength and oxidation resistance. All of the product forms are excellent in terms of forming and welding."]
+	quest.54EB576C8EAF2C28.quest_subtitle: "Wrought Iron? No. Wrought Nickel."
+	quest.559DB570A9152259.quest_desc: ["I have a feeling we are going to need a LOT of this..."]
+	quest.559DB570A9152259.quest_subtitle: "Got Rhodium?"
+	quest.5A658F239928850E.quest_desc: ["Breaking into LuV! Lets continue progression and find out what &cZPM&r is all about!"]
+	quest.5A658F239928850E.quest_subtitle: "Make &dLuV&r, not War!"
+	quest.5A658F239928850E.title: "I &dLuV&r Progression"
+	quest.5DFE866011AB92DD.quest_desc: ["Now you are One step closer to being able to make &dLuV&r tier machines!"]
+	quest.5DFE866011AB92DD.quest_subtitle: "Getting tired of &dLuV &7puns?"
+	quest.5DFE866011AB92DD.title: "LuV Machine Hull"
+	quest.5F18FC7AE321677D.quest_desc: ["We wont need a ton of these, but it will be a vital component of other parts, and vital to constructing some multiblock structures."]
+	quest.5F18FC7AE321677D.quest_subtitle: "Next Tier Nether Star?"
+	quest.60175A8E3A67F51C.quest_desc: ["The Emitters and Sensors for each tier always seem to be the hardest components to make. But they always end up helping us in the end with the machines they construct. So its worth it in the end."]
+	quest.60175A8E3A67F51C.quest_subtitle: "Im sensing that you are emitting."
+	quest.639B1F99D7271C07.quest_desc: ["Now that we have Rhodium, we can mix it with Palladium to get Rhodium plated Palladium, and process those into ingots, then plates, and then we can make &dLuV&r tier Hulls, meaning &dLuV&r Tier machines!!"]
+	quest.639B1F99D7271C07.quest_subtitle: "When the Dust settled, I saw... Rhodium??"
+	quest.63AEFB3C1395BBBA.quest_desc: [
+		"We've all come to this issue before, and we all hate it. But its a necessary evil."
+		""
+		"There comes a time with everyones GT setup (for me its many times), in which we have to tear down what we have built, to re-organize our machines to optimize processes, or create new processes we do not have set up yet. Dont fret doing this. I know it can seem like a pain, but you will be glad youve done so in the future. Especially when moving towards using Large Multiblocks over single machines for your processes."
+		""
+		"The Main thing to remember, your Greg Tech Factory will look amazing as you reconfigure it with these multiblocks!"
+	]
+	quest.63AEFB3C1395BBBA.quest_subtitle: "I swear, I'm not a hoarder! I just like collecting things!"
+	quest.63BFEE8B17688712.quest_desc: ["The &6Large Chemical Bath&r can make large batch processing of resources a breeze! Im certain you will have a few of these setup in your base for the resources to come."]
+	quest.63BFEE8B17688712.quest_subtitle: "You down with LCB? Yeah you know me!"
+	quest.643E6B22C8B376BA.quest_desc: ["Now that we have combined the previous materials, we have a Ludicrous Voltage Coil! Our multiblock structures will thank us with what we are going to make!"]
+	quest.643E6B22C8B376BA.quest_subtitle: "This Voltage is Ludicrous!"
+	quest.64E271AA238B131F.quest_desc: ["Tantalum Carbide Plates are required to make the Alloy Blast Smelter Controller. "]
+	quest.64E271AA238B131F.quest_subtitle: "High Strength Tantalum"
+	quest.663DA87FDB10E2B8.quest_desc: ["Welcome to the Quantum Age! ZPM Processors, and new Multiblocks await us!"]
+	quest.663DA87FDB10E2B8.quest_subtitle: "QuantumMan!"
+	quest.663DA87FDB10E2B8.title: "&7Stargate gave us &cZPM"
+	quest.6BE928FE24539D4B.quest_desc: [
+		"Cheaper EV Processors? Sure Ill take that!"
+		""
+		"Progress is a good thing!"
+	]
+	quest.6BE928FE24539D4B.quest_subtitle: "EV"
+	quest.6CB002C2D8DC34EA.quest_desc: ["Higher tier energy hatches require higher tier components require higher tier Assemblers."]
+	quest.6EF5C5FFF6BC26B7.quest_desc: [
+		"The Large Fractioning Distillery is just like the Distillation Tower, but on steroids. Instead of having to add multiple LFD's to process a fluid out, you can utilize the Parallelization hatches. "
+		""
+		"This effectively makes the Large Fractioning Distillery Multiple multiblock structures, though thats the same case with any Multiblock with a Parallelizing hatch."
+	]
+	quest.6EF5C5FFF6BC26B7.quest_subtitle: "LFD"
+	quest.6EF6D11ABBA34AE3.quest_desc: [
+		"Do not confuse this multiblock with the Assembly line! This multiblock IS an assembler and will do Assembler recipies, but it is NOT the assembler. The assembler does a different process and has different recipies than this machine. "
+		""
+		"That being said this multiblock is still amazing! Yet again, mutliple Programmed Circuits!"
+	]
+	quest.6EF6D11ABBA34AE3.quest_subtitle: "This is NOT the Assembly Line!"
+	quest.7353DB3A9820C92F.quest_desc: ["Titanium Carbide dust for Titanium Carbide plates are the second item needed for the Alloy Blast Furnace walls. "]
+	quest.7353DB3A9820C92F.quest_subtitle: "High Strength Titanium"
+	quest.7382C366A1ABAAE3.quest_desc: ["Quantum CPU's processing all the Qubits!"]
+	quest.7382C366A1ABAAE3.quest_subtitle: "How many Qubits in a Ghz?"
+	quest.743B72CC181776EC.quest_desc: ["Titanium Tungsten Carbide is Ultra high purity mixed carbide additive for Cutting tool and wear part product. This alloy contains a high level of hardness and HT strength making it an incredibly strong and durable alloy."]
+	quest.743B72CC181776EC.quest_subtitle: "Pure High Durability Alloys! Crazy!!"
+	quest.759446116655756C.quest_desc: [
+		"Incoloy products are mostly chromium-based and mostly nickel-based, and designed for corrosion resistance as well as strength at high temperatures."
+		""
+		"Incoloy alloys belong to the category of super austenitic stainless steels. One advantage is that Incoloy alloys do not have to be heat treated after welding to restore the corrosion resistance."
+	]
+	quest.759446116655756C.quest_subtitle: "Its a Bird! Its a Plane! No, its Super Steel!"
+	quest.76ECB0EF7A5E410A.quest_desc: [
+		"Electrolyzers are important, but they are also small, and we use them for quite a few processing lines. "
+		""
+		"Why not let this multiblock handle all of those needs moving forwards, and parallelize it so you can run more processes in 1 machine?!"
+	]
+	quest.76ECB0EF7A5E410A.quest_subtitle: "Using water as a fuel in cars?"
+	quest.770ED8E5FEC6D59A.quest_desc: ["These blocks are Corrosion proof, and its a good thing, as they will be used to make the Large Brewing Vat. "]
+	quest.770ED8E5FEC6D59A.quest_subtitle: "Corrosive Materials? No thanks."
+	quest.7759519157B8C1D8.quest_desc: [
+		"High-strength low-alloy steel (HSLA) is a type of alloy steel that provides better mechanical properties or greater resistance to corrosion than carbon steel. "
+		""
+		"HSLA steels vary from other steels in that they are not made to meet a specific chemical composition but rather specific mechanical properties."
+	]
+	quest.7759519157B8C1D8.quest_subtitle: "Anti-Acidic Steel"
+	quest.785CB375F25F0715.quest_desc: ["Were almost there, to a completed Circuit Board strong enough for our Quantum Processors!"]
+	quest.785CB375F25F0715.quest_subtitle: "Annealed Copper makes a Come back!"
+	quest.78CDA5B4A52FF5D8.quest_desc: ["As is the theme with these multiblocks, Having a machine that can process all of the programmed circuits all in one machine?! These machines really are a true advancement in helping to progress to the end!"]
+	quest.78CDA5B4A52FF5D8.quest_subtitle: "Bender, More Bending!"
+	quest.7DF972754C48E22B.quest_desc: ["Now, having a multiblock, we can set \"Distinct Buses\" and set each one to do a specific mold and or Programmed Circuit! We now have an all in one machine!!"]
+	quest.7DF972754C48E22B.quest_subtitle: "Extruding Saves Materials"
+	quest.7FA79ED5DABCF998.quest_desc: ["The Mixing Vessel is incredibly important especially for all of the alloys that are currently made, but for all of the alloys that are to come!"]
+	quest.7FA79ED5DABCF998.quest_subtitle: "Mix it up!"
+	task.187F7B08BCC7202F.title: "Alloy Blast Smelter"
+	task.1A89CC99F53A629F.title: "Re-Organization"
+	task.1CAC89F6DFC2AB72.title: "Non-ABS Multiblocks"
+	task.356D37D6791EC945.title: "Quests By AllTheMods"
+	task.69B9966C218584A1.title: "Research"
+	task.7FCBEBD1FC163C44.title: "Quests By AllTheMods"
+}

@@ -1,29 +1,21 @@
 package com.wraithhawit.gttweaks.mixin;
 
-import com.google.common.collect.HashBasedTable;
-import com.gregtechceu.gtceu.api.multiblock.MultiPredicate;
-import com.gregtechceu.gtceu.api.multiblock.predicates.BasePredicate;
-import com.gregtechceu.gtceu.api.multiblock.util.AbstractStructureHelper;
-import com.gregtechceu.gtceu.api.multiblock.util.ExpandablePatternHelper;
-
-import com.mojang.logging.LogUtils;
-
-import it.unimi.dsi.fastutil.ints.IntIntPair;
-
-import org.slf4j.Logger;
-import org.spongepowered.asm.mixin.Final;
-import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
-import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import com.wraithhawit.gttweaks.CleanroomPreviewDefaults;
 import com.gregtechceu.gtceu.api.multiblock.pattern.IBlockPattern;
+import com.gregtechceu.gtceu.api.multiblock.util.AbstractStructureHelper;
 import com.gregtechceu.gtceu.api.multiblock.util.BlockInfo;
-import it.unimi.dsi.fastutil.longs.Long2ObjectMap;
+import com.gregtechceu.gtceu.api.multiblock.util.ExpandablePatternHelper;
+import com.gregtechceu.gtceu.api.mui.MultiblockSchemaInfo;
+import com.wraithhawit.gttweaks.CleanroomPreviewDefaults;
+
+import it.unimi.dsi.fastutil.objects.Object2ObjectMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
 import java.util.Map;
 
 /**
@@ -84,60 +76,14 @@ import java.util.Map;
 @Mixin(value = AbstractStructureHelper.class, remap = false)
 public abstract class ExpandablePreviewFillMixin {
 
-    private static final Logger LOGGER = LogUtils.getLogger();
-
-    private static boolean gttweaks$loggedOnce = false;
-
-    @Shadow
-    @Final
-    protected HashBasedTable<MultiPredicate, BasePredicate, IntIntPair> minMaxPreferences;
-
     // Run after generation, before GT adjusts hatch facings for their final positions.
     @Inject(method = "populate", at = @At(value = "INVOKE", target =
             "Lcom/gregtechceu/gtceu/api/multiblock/util/AbstractStructureHelper;fixRotationsAndFacing(Ljava/util/Map;Lnet/minecraft/core/Direction;Lnet/minecraft/core/Direction;Lnet/minecraft/world/level/block/Block;)V"))
-    private void gttweaks$cleanroomDefaults(Map<BlockPos, BlockInfo> blocks, IBlockPattern pattern,
-            Long2ObjectMap<BlockInfo> userBlocks, Direction front, Direction up, boolean flipped, CallbackInfo ci) {
+    private void gttweaks$cleanroomDefaults(MultiblockSchemaInfo info, Map<BlockPos, BlockInfo> blocks,
+            IBlockPattern pattern, Object2ObjectMap<BlockPos, BlockInfo> userBlocks, Direction front, Direction up,
+            boolean flipped, CallbackInfo ci) {
         if (!(((Object) this) instanceof ExpandablePatternHelper)
                 || (userBlocks != null && !userBlocks.isEmpty())) return;
-        CleanroomPreviewDefaults.apply((AbstractStructureHelper) (Object) this, blocks, pattern, front, up, flipped);
-    }
-
-    @Inject(method = "getMaxCount", at = @At("RETURN"), cancellable = true)
-    private void gttweaks$capPreviewFill(MultiPredicate predicate, BasePredicate basePredicate,
-                                         CallbackInfoReturnable<Integer> cir) {
-        // Fixed-aisle patterns are not affected by this and must not be disturbed.
-        if (!(((Object) this) instanceof ExpandablePatternHelper)) {
-            return;
-        }
-
-        final int max = cir.getReturnValue();
-
-        // -1 is "unlimited" — the structural wall/floor/filter predicate. That is exactly what we
-        // want the preview to fall through to, so never touch it.
-        if (max == -1) {
-            return;
-        }
-
-        // The player picked a count for this predicate in the preview's own dropdown. Their choice
-        // outranks ours.
-        if (this.minMaxPreferences.contains(predicate, basePredicate)) {
-            return;
-        }
-
-        final int preview = basePredicate.getPreviewCount();
-        final int capped = preview >= 0 ? preview : Math.max(basePredicate.getMinCount(), 0);
-
-        if (capped == max) {
-            return;
-        }
-
-        if (!gttweaks$loggedOnce) {
-            gttweaks$loggedOnce = true;
-            LOGGER.info("[gttweaks] capping expandable preview fill: max {} -> {} "
-                            + "(previewCount {}, minCount {}) for {}",
-                    max, capped, preview, basePredicate.getMinCount(), basePredicate);
-        }
-
-        cir.setReturnValue(capped);
+        CleanroomPreviewDefaults.apply(info, (AbstractStructureHelper) (Object) this, blocks, pattern, front, up, flipped);
     }
 }

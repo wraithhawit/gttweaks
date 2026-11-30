@@ -1,0 +1,188 @@
+{
+	quest.054D2D3C20C2D32F.quest_desc: [
+		"You did it!"
+		""
+		"This is it! The Highest tier Processor you can make!"
+		""
+		"But you're not done yet... This may be the last processor, but theres still more to come. Its going to get even more fun from this point on!"
+	]
+	quest.054D2D3C20C2D32F.quest_subtitle: "Great Success!!!"
+	quest.097735604CB11E83.quest_desc: ["You could just use an extractor on your ingots, or you could use the Fusion Reactor Mk3!\\n\\nWhy would you use the Fusion Reactor for it? Well, it is a 6 to 1 ratio of Naquadah dusts to Naquadria ingots normally, but with Fusion it is a 4 to 1 ratio of Enriched Naq to Naquadria."]
+	quest.097735604CB11E83.quest_subtitle: "Liquid Naquadria"
+	quest.0A1BACA070EB5264.quest_desc: [
+		"Now we are talking!"
+		""
+		"Yes, we are not direclty utilizing this immediately. But setting it up now to craft and collect will be very beneficial, and save you a ton of time!"
+	]
+	quest.0A1BACA070EB5264.quest_subtitle: "Star Matter"
+	quest.0CBF5A49066468DD.quest_desc: ["No, we don't actually need this. At this point the Large Circuit Assembling Facility can be built and powered at UV and above!"]
+	quest.0CBF5A49066468DD.quest_subtitle: "Do we Need this?"
+	quest.0CF6D11016BAF3D0.quest_desc: ["Now we are producing some complex Naquadah. Just like all the other complex resources we are working on, this one will provide a significant benefit.\\n\\nIt can only be made in the Alloy Blast Smelter."]
+	quest.0CF6D11016BAF3D0.quest_subtitle: "Complex Naquadah"
+	quest.0D59094D0C23C44F.quest_desc: [
+		"Well if 64 Parallel processes werent enough, how about 256? Because thats exactly what this block does. It allows you to run 256 Parallel tasks!"
+		""
+		"This is the highest tier Parallel Control Hatch there is!"
+	]
+	quest.0D59094D0C23C44F.quest_subtitle: "64 Wasnt enough?"
+	quest.0DB21D996607BD8D.quest_desc: ["You read that right. This is a 16A UHV Energy Hatch. 4x the potencey of the 4A Energy Hatch."]
+	quest.0DB21D996607BD8D.quest_subtitle: "16A UHV Energy Hatch?!"
+	quest.0DB92C70D04725BE.quest_desc: [
+		"Those other Battery companies have nothing on this!"
+		""
+		"This is the Ultimate Battery, and its UHV Tier! For all your power hungry devices (at UHV tier of course)"
+	]
+	quest.0DB92C70D04725BE.quest_subtitle: "Duracell Eat your heart out"
+	quest.0F3DF502872A308E.quest_desc: ["Neutronium Doped wafers. The highest grade and quality silicon!"]
+	quest.0F3DF502872A308E.quest_subtitle: "Slices"
+	quest.142D12B41C36D68A.quest_desc: [
+		"Sorry for the Pun, but I couldnt resist. "
+		""
+		"Anyways, the silicon doped with Neutronium is highly efficient and fine grade, which gives us a massive return on 1 singular Boule!"
+	]
+	quest.142D12B41C36D68A.quest_subtitle: "This is a load of Boule"
+	quest.1FEB1ECDDDD8AD0E.quest_desc: ["Liquid Iron Plasma may seem like an odd resource, but its necessary for what you are going to make."]
+	quest.1FEB1ECDDDD8AD0E.quest_subtitle: "All"
+	quest.2555BA914C466B5C.quest_desc: ["I am sure that  you now see why these plates will be vital. But as you already know, they will provide a great benefit."]
+	quest.2555BA914C466B5C.quest_subtitle: "The Best Casing"
+	quest.28F49121DEB0000A.quest_desc: ["This is an odd element. It is extremely resistant to corrosion in dry climates, but it's not resistant in moist climates. "]
+	quest.28F49121DEB0000A.quest_subtitle: "Liquid Lutetium"
+	quest.2B8E66760514BE77.quest_desc: [
+		"Now we have the UV Superconductor Wire! Used to craft many different components, some of which are necessary for us to proceed."
+		""
+		"More Wires.... Yay."
+	]
+	quest.2B8E66760514BE77.quest_subtitle: "UV Superconductor"
+	quest.2C9DDB3AAA30E02A.quest_desc: [
+		"In the next section we are going to need to make a bunch of Micro Universe Catalysts."
+		""
+		"This component uses Star Matter Plasma to make the Catalysts."
+		""
+		"Although you dont need to make it now, it certainly would be very helpful, since we are going to need a bunch of Star Matter Plasma to make the 16x Catalysts."
+	]
+	quest.2C9DDB3AAA30E02A.quest_subtitle: "Start Now"
+	quest.2EA74A823D55D472.quest_desc: [
+		"I know it seems odd that we Finished off the last section and started this section with just the Supercomputer. But there is a reason for that."
+		""
+		"There were components that are needed for the Wetware Processor Mainframe, which will be covered in this section. "
+	]
+	quest.2EA74A823D55D472.quest_subtitle: "Wheres the Main Frame?"
+	quest.30954ADF34DB05A7.quest_desc: [
+		"Again we visit yet another very complex Alloy."
+		""
+		"But as we've seen with other complex alloys, they are always extremeley beneficial to us, though complicated. This one is no different."
+	]
+	quest.30954ADF34DB05A7.quest_subtitle: "Complex Alloy"
+	quest.337B492F974628A4.quest_desc: [
+		"Great! Now we can craft the UHV Hull."
+		""
+		"But there doesnt seem to be UHV Machines. Why do we need this hull? Well for the Hatches and Buses of course!"
+	]
+	quest.337B492F974628A4.quest_subtitle: "Wheres the Machines?"
+	quest.39CD35C91F07258C.quest_desc: [
+		"Yes. We have Fusion Reactors Mk.I Mk.II and Mk.III. Now there is the Mega Fusion Reactor. "
+		""
+		"All play their own parts, and all are vital to us moving forwards. So again, get at it, and Make yourself the Mega Fusion Reactor. "
+	]
+	quest.39CD35C91F07258C.quest_subtitle: "Mega Fusion Reactor"
+	quest.3D40D91D7D948714.quest_desc: ["There is going to be a high demand for these plates. Figuring out how to supply yourself with a bunch of these plates may be a challenge, but well worth it."]
+	quest.3D40D91D7D948714.quest_subtitle: "The dishes Plating matters"
+	quest.3D89F65537D7CA1E.quest_desc: [
+		"The UV Field Generator is the last Field Generator you will be building."
+		""
+		"Plan accordingly to craft a fair amount of these."
+	]
+	quest.3D89F65537D7CA1E.quest_subtitle: "Last Field Generator"
+	quest.3F3F70FEEE8AFEEA.quest_desc: ["We can start crafting 4 LuV Wetware Processors at a time now!"]
+	quest.418E02FFE241A734.quest_desc: ["Liquid Helium Plasma. Ensure your processing lines are making enough Helium"]
+	quest.418E02FFE241A734.quest_subtitle: "The"
+	quest.44EE336BC265D21C.quest_desc: [
+		"These monster Coils are the end of the line for coils."
+		""
+		"With these Coils we can now processes the UHV Superconductors, and finally make them into ingots!"
+	]
+	quest.44EE336BC265D21C.quest_subtitle: "Tritanium Coils"
+	quest.454F2BF7F2E25D83.quest_desc: [
+		"While this may be one of the more complex crafts, having a crafting life spanning numerous Tiers, it is a required item."
+		""
+		"Yes, Theres a lot that goes into making 1 of these, but try optimizing the Crafting path. Trust, youll give thanks afterwards."
+	]
+	quest.454F2BF7F2E25D83.quest_subtitle: "Complex Energy"
+	quest.5074BBBCE86D058E.quest_desc: [""]
+	quest.5561EB1E3DD77EC5.quest_desc: [
+		"UHV Energy Hatch. We have finally reached the Pinnacle of Energy Hatches!"
+		""
+		"Now we can set our Multiblocks up to be able to processes any tier of power requirements!"
+	]
+	quest.5561EB1E3DD77EC5.quest_subtitle: "Finally at the Top"
+	quest.5AD33290313151D6.quest_desc: [
+		"Americium is typically used as a particle detector in Smoke Detectors."
+		""
+		"The amount is incredibly tiny and harmless to people, but is very effective at detecting smoke, which is why it is used."
+	]
+	quest.5AD33290313151D6.quest_subtitle: "Liquid Americium"
+	quest.5F3BF06A1DA8AB8D.quest_desc: ["Take that Neutronium Wafer, and put it in the Laser Engraver with a black lens, and we get the HASOC, which will help use immensely as we continue forwards."]
+	quest.5F3BF06A1DA8AB8D.quest_subtitle: "Lasering it Up"
+	quest.6023F9AF1606940A.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks."
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by the &6AllTheMods Team&r, without explicit permission."
+		""
+		""
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
+	quest.625B5E3CDDAECFFD.quest_desc: [
+		"Im sure you have made a whole lot of EBF's during your journey to get here."
+		""
+		"There is a whole lot more to go. But now,  you can make yourself a Rotary Hearth Furnace, and get some Parallel tasks running! Lets speed that processing up!"
+	]
+	quest.625B5E3CDDAECFFD.quest_subtitle: "Massive EBF!"
+	quest.6786C701B7C4980B.quest_desc: ["The Gravistar is another very important component for our high tier machines were going to be making."]
+	quest.6786C701B7C4980B.quest_subtitle: "Stars have Lots of Gravity"
+	quest.67AA17BCDE37DFAB.quest_desc: [
+		"Now, with all those processing tasks being done by your new Rotary Hearth Furnace, you are going to need a multiblock that can keep up in cooling down your ingots."
+		""
+		"Thats where the Bulk Blast Chiller comes into play!"
+	]
+	quest.67AA17BCDE37DFAB.quest_subtitle: "Pairs well with the RHF"
+	quest.695E846B663EC185.quest_desc: ["Neutronium, a hypothetical substance made up of solely neutrons.\\n\\nWe are going to need many buckets of this stuff, so it is recommended you make it passively!"]
+	quest.695E846B663EC185.quest_subtitle: "Neutronium!!!"
+	quest.6E18951E41103391.quest_desc: [
+		"The Fusion Reactor Mk. III. Im sure you have already seen what is to come. So you understand that parts of this is necessary. "
+		""
+		"While that is true of whats to come, that doesnt mean the Mk.III isnt of value to us in its intended use. "
+		""
+		"Make at least 1 Mk.III Reactor. It will serve you well."
+	]
+	quest.6E18951E41103391.quest_subtitle: "Mk. III"
+	quest.6F8E58FF4D96C4BC.quest_desc: ["While the UHV Energy Hatch is the Pinnacle of Energy Delivery, we still have the 4A UHV Energy Hatch."]
+	quest.6F8E58FF4D96C4BC.quest_subtitle: "Wait... I thought we were at the top?"
+	quest.702CE73E39E4D4BD.quest_desc: [
+		"This is one complex ingot. We have many different metals mixed into this alloy. But for good reason."
+		""
+		"With this ingot, now we can make some high tier components!"
+	]
+	quest.702CE73E39E4D4BD.quest_subtitle: "Things are complicated..."
+	quest.79E29CFE2399AE96.quest_desc: ["Liquid Oxygen Plasma. We have used a ton of Oxygen by now, but we still have more to use!"]
+	quest.79E29CFE2399AE96.quest_subtitle: "Plasma"
+	quest.7AE6AF0B5D3390E7.quest_desc: ["So much of the work that has been done was directly to support being able to construct the &n&l&5Star Forge!&r"]
+	quest.7AE6AF0B5D3390E7.quest_subtitle: "Crafting the Cosmos"
+	quest.7CF668319F4B5E11.quest_desc: [
+		"I'm sure you have made many an ABS in your playthrough.  And now.... &oIt is time&r."
+		""
+		"Time for an &lupgrade,&r one capable of extreme amounts of paralleled strength!"
+		""
+		"Time for an &lupgrade,&r one capable of extreme amounts of paralleled strength!"
+	]
+	quest.7CF668319F4B5E11.quest_subtitle: "Even Faster ABS!"
+	quest.7F5DAB3EDB6E9592.quest_desc: [
+		"There is going to be a lot of Trinaquah being made."
+		""
+		"Figuring out how to optimize the process for speed and efficiency will probably be necessary."
+	]
+	quest.7F5DAB3EDB6E9592.quest_subtitle: "Cooling Alloys"
+	task.06C01CB26C01E667.title: "96x Coil Blocks"
+	task.2A53921BBB7FC08F.title: "Quests By AllTheMods"
+	task.466E86A305EA10CC.title: "Quests By AllTheMods"
+	task.6F07606E3F7BE160.title: "Jump Start"
+}

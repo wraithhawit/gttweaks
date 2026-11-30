@@ -4,6 +4,7 @@ import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.data.RotationState;
 import com.gregtechceu.gtceu.api.machine.MachineDefinition;
 import com.gregtechceu.gtceu.api.machine.multiblock.PartAbility;
+import com.gregtechceu.gtceu.api.registry.registrate.entry.MachineEntry;
 
 import com.wraithhawit.gttweaks.GTTweaks;
 import com.wraithhawit.gttweaks.rs.machine.RSInputBusPartMachine;
@@ -37,7 +38,7 @@ import java.util.Objects;
  */
 public final class RSMachines {
 
-    public static final MachineDefinition RS_INPUT_BUS = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_INPUT_BUS = GTTweaksRegistrate.REGISTRATE
             .machine("rs_input_bus", RSInputBusPartMachine::new)
             .langValue("RS Input Bus")
             .tier(GTValues.EV)
@@ -50,7 +51,7 @@ public final class RSMachines {
                     Component.translatable("gtceu.part_sharing.enabled"))
             .register();
 
-    public static final MachineDefinition RS_OUTPUT_BUS = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_OUTPUT_BUS = GTTweaksRegistrate.REGISTRATE
             .machine("rs_output_bus", RSOutputBusPartMachine::new)
             .langValue("RS Output Bus")
             .tier(GTValues.EV)
@@ -63,7 +64,7 @@ public final class RSMachines {
                     Component.translatable("gtceu.part_sharing.enabled"))
             .register();
 
-    public static final MachineDefinition RS_INPUT_HATCH = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_INPUT_HATCH = GTTweaksRegistrate.REGISTRATE
             .machine("rs_input_hatch", RSInputHatchPartMachine::new)
             .langValue("RS Input Hatch")
             .tier(GTValues.EV)
@@ -76,7 +77,7 @@ public final class RSMachines {
                     Component.translatable("gtceu.part_sharing.enabled"))
             .register();
 
-    public static final MachineDefinition RS_OUTPUT_HATCH = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_OUTPUT_HATCH = GTTweaksRegistrate.REGISTRATE
             .machine("rs_output_hatch", RSOutputHatchPartMachine::new)
             .langValue("RS Output Hatch")
             .tier(GTValues.EV)
@@ -89,7 +90,7 @@ public final class RSMachines {
                     Component.translatable("gtceu.part_sharing.enabled"))
             .register();
 
-    public static final MachineDefinition RS_STOCKING_BUS = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_STOCKING_BUS = GTTweaksRegistrate.REGISTRATE
             .machine("rs_stocking_bus", RSStockingBusPartMachine::new)
             .langValue("RS Stocking Bus")
             .tier(GTValues.EV)
@@ -102,7 +103,7 @@ public final class RSMachines {
                     Component.translatable("gtceu.part_sharing.enabled"))
             .register();
 
-    public static final MachineDefinition RS_STOCKING_HATCH = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_STOCKING_HATCH = GTTweaksRegistrate.REGISTRATE
             .machine("rs_stocking_hatch", RSStockingHatchPartMachine::new)
             .langValue("RS Stocking Hatch")
             .tier(GTValues.EV)
@@ -115,7 +116,7 @@ public final class RSMachines {
                     Component.translatable("gtceu.part_sharing.enabled"))
             .register();
 
-    public static final MachineDefinition RS_PATTERN_BUFFER = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_PATTERN_BUFFER = GTTweaksRegistrate.REGISTRATE
             .machine("rs_pattern_buffer", RSPatternBufferPartMachine::new)
             .langValue("RS Pattern Buffer")
             .tier(GTValues.EV)
@@ -128,7 +129,7 @@ public final class RSMachines {
                     Component.translatable("gtceu.part_sharing.enabled"))
             .register();
 
-    public static final MachineDefinition RS_PATTERN_BUFFER_PROXY = GTTweaksRegistrate.REGISTRATE
+    public static final MachineEntry<MachineDefinition> RS_PATTERN_BUFFER_PROXY = GTTweaksRegistrate.REGISTRATE
             .machine("rs_pattern_buffer_proxy", RSPatternBufferProxyPartMachine::new)
             .langValue("RS Pattern Buffer Proxy")
             .tier(GTValues.EV)

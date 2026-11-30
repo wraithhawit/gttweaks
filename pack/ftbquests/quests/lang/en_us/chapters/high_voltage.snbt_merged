@@ -1,0 +1,224 @@
+{
+	quest.0115271C840CD387.quest_desc: ["Time to upgrade that boiler perhaps?"]
+	quest.0115271C840CD387.quest_subtitle: "So much steam"
+	quest.012366E4E4095FC4.quest_desc: [
+		"Filter Casings are necessary to actually filter out bad particulates from the air and make the room &eclean"
+		""
+		"When building your cleanroom, use a &awrench&r to break these otherwise they will not drop when broken"
+		""
+		"All of the ceiling needs to be Filter Casings, minus 1 for where the Cleanroom controller block goes"
+	]
+	quest.0AC6B223857CAE94.quest_desc: [
+		"The only MV machine that requires HV circuits to craft"
+		""
+		"This machine allows you to start working towards crafting the next tier of circuits, the &6microprocessors!"
+	]
+	quest.0B54990168F9B136.quest_desc: [
+		"This little guy will allow us to make the ULV circuit as cheap as possible"
+		""
+		"That's right, there is a ULV circuit, the predecessor is the vacuum tube"
+		""
+		"&eExtra info&r: SoC or System on Chip is basically a mini computer on a chip, it handles all the computing work"
+	]
+	quest.0BAD21557994331D.quest_desc: [
+		"Hydrochloric acid and iron dust will &echemical react&r to give you Iron III Chloride"
+		""
+		"Plus you get some hydrogen back!"
+		""
+		"Don't forget your &aprogram setting&r, it should be 1 for this"
+		""
+		"It's recommended you set a &bRequester&r up for this"
+	]
+	quest.0DB4226BA23A5C09.quest_desc: ["Move that &bAdvanced Circuit Assembler&r into your &eCleanroom&r and welcome yourself to the &5EV&r Age!"]
+	quest.0DB4226BA23A5C09.quest_subtitle: "Can this supercomputer win at chess?"
+	quest.0DF9014435C8F4D2.quest_desc: [
+		"You might be wondering why I forced Nickel Zinc Ferrite ingots on you, and this recipe is exactly why! "
+		""
+		"You get the most bang for your buck when using Nickel Zinc Ferrite and Annealed Copper, both of which you can make!"
+		""
+		"You've got some options when it comes to making the NZF rings and the fine wire, an &eExtruder&r will get you the most rings for one ingot and a &eWiremill&r will turn ingots into wire and wire into fine wire"
+	]
+	quest.124C2A904BF84254.quest_desc: [
+		"Use your polyvinyl chloride in a &efluid solidifier&r to get a sheet of it"
+		""
+		"Throw that plus some copper foil and sulfuric acid together in your &echemical reactor&r and you'll get 2 plastic circuit boards! "
+		""
+		"Keep your eyes peeled, we'll eventually upgrade this recipe to get the coveted 8 plastic circuit boards at once"
+	]
+	quest.12F24C9C6D2AF887.quest_desc: ["Two buckets of &boxygen&r plus the &bferrite mixture dust&r in your &eElectric Blast Furnace&r gets you the ingot - no cooling necessary!"]
+	quest.16154B77454631F4.quest_desc: ["Another day, another lens for the &eLaser Engraver"]
+	quest.1957A39483E15508.quest_desc: [
+		"Skipping how to make ethylene because we covered that previously"
+		""
+		"Let's combine ethylene with chlorine in the &echemical reactor&r and get some Vinyl Chloride"
+	]
+	quest.19DB4970B3D11C1B.quest_desc: [
+		"The &bMV&r circuit, in its final form!"
+		""
+		"&eNote:&r You won't be able to make the cheapest recipe for these quite yet, that comes at IV"
+	]
+	quest.1AE7E363AFDC976B.quest_desc: ["At some point you will probably want to switch off of steam to producing Benzene or High Octane Gasoline and gas or combustion generators"]
+	quest.1AF005E292E409D1.quest_desc: ["Back to the &eLathe&r to turn that plate into a lens"]
+	quest.1DF42E30A24A9DEC.quest_desc: [
+		"Cover a steel frame with plastic sheets then smother it in concrete and let it set into &bPlascrete"
+		""
+		"The edges and floor of the Cleanroom needs to be Plascrete"
+	]
+	quest.237142F17C67D5C4.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks."
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by the &6AllTheMods Team&r, without explicit permission."
+		""
+		""
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
+	quest.39ACF4D6503067F3.quest_desc: ["&eCut&r that wafer into a proper chip"]
+	quest.3FDC2A2BBAC0EF1B.quest_desc: [
+		"Yep, another lens added to the collection for the &eLaser Engraver&r... If you haven't yet, maybe make a few of those"
+		""
+		"As a reminder, the &eengraver&r makes the wafer, the &ecutter&r makes the chip"
+	]
+	quest.3FDC2A2BBAC0EF1B.title: "CPU Chip"
+	quest.464110726B823072.quest_desc: [
+		"Tired of hunting around for ores and hoping you'll strike it rich? Are you looking for the oil that lies beneath? You need the &6HV&r &bProspector&r! "
+		""
+		"This tool will scan the area around you in a 4 chunk radius and tell you where to find the ore you are looking for"
+		""
+		"Additionally, you can sneak + right-click to change to Fluid Detection mode and find oil pools that lie beneath bedrock, all you'll need is a &eFluid Drilling Rig&r to access all that oil!"
+	]
+	quest.46F5DC6A7FF02DF2.quest_desc: [
+		"Silver and 4 electrotine dust in a &eMixer&r on &aProgram 2&r will create &bBlue Alloy Dust"
+		""
+		"You can just smelt this dust in a furnace to get the ingot"
+	]
+	quest.4AAF27F0C27FBDB3.quest_desc: [
+		"Hydrogen, like chlorine, can come from many sources"
+		""
+		"For example, you could try &ecentrifuging&r goethite or yellow limonite dust, or perhaps &eelectrolyzing&r is more your speed. "
+		""
+		"Both water and salt water are good sources of hydrogen, and salt water comes with the added benefit of giving you chlorine too!"
+	]
+	quest.4DA2B92417DD41F8.quest_desc: [
+		"You may be wondering, why bother making an LV chip? Isn't this &6HV&r?"
+		""
+		"Well, yes, but what if you wanted a new LV machine? Wouldn't you rather get it for less resources than you were previously?"
+		""
+		"Operating 40 LV machines is 4 times more energy efficient than operating 10 HV machines, so long as the recipe runs at LV"
+	]
+	quest.4FD6092D9C2A485C.quest_desc: [
+		"You can make this with a combination of iron, nickel or invar, manganese, and chromium dusts in an &bAdvanced Mixer&r with a &aProgram Circuit&r setting"
+		""
+		"&eManganese dust&r is a byproduct of ore processing tungstate, spessartine, olivine, tantalite, pyrolusite, wulfenite, or scheelite"
+		""
+		"&cLooking ahead&r, I'd recommend processing tantalite and tungstate"
+		""
+		"&dChromium dust&r can be gained by ore processing chromite or ruby, both of which can also be further processed in an electrolyzer to get more chromium!"
+	]
+	quest.503E5B82A6C89278.quest_desc: [
+		"A little oxygen with your vinyl chloride will get you Polyvinyl Chloride"
+		""
+		"&e&lTip:&r&r This is worth setting up a &bRequester&r for!"
+	]
+	quest.54BEC01D84237DBC.quest_desc: ["A little hydrogen and chlorine together in a &echemical reactor&r will result in some HCl"]
+	quest.54EDFCD65E088296.quest_desc: [
+		"Recipes that used the vacuum tube can now use this instead!"
+		""
+		"&eTip:&r You can search through all the different circuits in JEI by typing &b$circuits&r or even specific tiers of circuits with &b$circuits/ulv"
+	]
+	quest.54EDFCD65E088296.quest_subtitle: "ULV on the cheap"
+	quest.5B1C5C9F9CCC51EB.quest_desc: [
+		"A little sulfuric acid with cyan dye and 2 salt dust will make the liquid cyan dye"
+		""
+		"Don't worry, I won't make you grab a bucket of the stuff"
+	]
+	quest.5FAA73C52082DC48.quest_desc: [
+		"In your handy-dandy &eChemical Reactor&r insert the Plastic Circuit Board, some Copper Foil, and the Iron III Chloride you made to get the Plastic Printed Circuit Board"
+		""
+		"This serves as the base for all the microprocessor circuits"
+	]
+	quest.61262BC1C525E6F1.quest_desc: ["Finally, with stainless steel we can begin crafting &6HV&r machines!"]
+	quest.62161044F3F3AB87.quest_desc: ["That liquid &bcyan dye&r plus the Glass Lens in this machine will dye it into a &bGlass Lens (Cyan)"]
+	quest.62BBF61C9849CA26.quest_desc: [
+		"The minimum size is 5x5x5 and the maximum size is 15x15x15, and anywhere in between is valid!"
+		""
+		"The &aCleanroom&r multiblock is hollow because you put machines in it to run any recipe that requires a Cleanroom - for example, the &5EV Circuit&r requires the &bCircuit Assembler&r &ninside&r the Cleanroom"
+		""
+		"Don't forget the &eEnergy Hatch&r, &eMaintenance Hatch&r, and &eIron Door&r!"
+		""
+		"You &ndon't need&r &6Passthrough Hatches&r if you can figure out wireless transfer"
+		""
+		"&3Diodes&r are necessary if you are using &9Generators&r for your EU needs because a Generator is too dirty to go into a Cleanroom"
+		""
+		"You &ndon't need&r Diodes if you use &cEnergy Converters&r because an Energy Converter is... clean?"
+	]
+	quest.62BBF61C9849CA26.quest_subtitle: "Squeaky Clean"
+	quest.63E4149FF75592C8.quest_desc: [
+		"Finally, at &6HV&r you get access to the &dByproducts&r from the &eMacerator"
+		""
+		"These byproducts are often incredibly useful and will come in handy multiple times as you progress"
+	]
+	quest.63E4149FF75592C8.title: "Ore Processing Upgrade"
+	quest.681110DE6B4E6ED8.quest_desc: [
+		"[ \"\", { \"text\": \"If you made the \" }, { \"text\":\"Clay Processing Line\", \"color\":\"aqua\", \"clickEvent\": { \"action\":\"change_page\", \"value\":\"6275C90E5890C1E4\" }, \"underlined\":\"true\", \"hoverEvent\": { \"action\":\"show_text\", \"contents\": { \"text\":\"Click here for a reminder\" } } }, { \"text\":\" earlier, you can simply pause the \" }, { \"text\":\"Electrolyzer\", \"color\":\"yellow\" }, { \"text\":\" briefly to acquire clay dust to mix with your stone dust\" } ]"
+		""
+		"At least making this stuff doesn't ruin the bucket or mixer"
+	]
+	quest.68526BA198AADD8E.quest_desc: ["If you cannot find &belectrotine&r in the Nether, you can create it by mixing electrum and redstone in a &eMixer&r on &aProgram 1"]
+	quest.6A243EDB2A99C76D.quest_desc: [
+		"Back to that &bAdvanced Mixer&r but on a different &aProgram Circuit&r setting. As a reminder, you could make a new one just for &dProgram 2&r recipes"
+		""
+		"This time you'll need iron, nickel, and zinc dusts"
+	]
+	quest.6A2D7380E340B77D.quest_desc: [
+		"Chlorine comes from many sources! To name a few, you could &eelectrolyze&r sodalite, rock salt, salt dust, apatite dust, or regular old salt water"
+		""
+		"If you go the salt water route, you may wonder how to get salt water - look no further! If you have a steady supply of &dghast tears&r, you can &echemical react&r them with water"
+		""
+		"Alternatively, a &emixer&r with salt dust and water will also produce salt water, but at that point you might as well &eelectrolyze&r the salt dust"
+	]
+	quest.6F49C691CF79D4B8.quest_desc: ["Cleanroom Glass can be used for the walls in place of the Plascrete, just not the edges or floor"]
+	quest.70C952B8FF3418F6.quest_desc: [
+		"Welcome to HV! Things are starting to get exciting around here!"
+		""
+		"First things first, let's work towards making stainless steel so we can make HV machines"
+	]
+	quest.70C952B8FF3418F6.quest_subtitle: "Buckle up for &6HV"
+	quest.732D201794C228DD.quest_desc: [
+		"Upgrading our &6HV&r circuit recipe!"
+		""
+		"Is it actually cheaper than before? Yes! You can compare recipes if you don't believe me"
+	]
+	quest.78DC12C2EB504E56.quest_desc: [
+		"There are a few ways to make this, pick the one that works best for you!"
+		""
+		"&eExtracting&r glass into a liquid and then &efluid solidifying&r that into a plate"
+		""
+		"&aMacerating&r glass into glass dust and then &aalloy smelting&r that into a plate"
+		""
+		"Using a &bcutter&r to turn glass directly into a glass plate"
+	]
+	quest.791E5CB36B5C1E73.quest_desc: [
+		"You'll need thin sheets and foil to make this, both of which can be made in a &eBender"
+		""
+		"You could &eFluid Solidify&r your polyethylene into sheets directly, or perhaps you solidify it into ingots to make blocks to then &eCutter&r into 9 sheets at once"
+		""
+		"By now you've seen that there are many roads we can take to achieve the same end result, so feel free to experiment and make things in different ways!"
+	]
+	quest.7985FD6195CF45FD.quest_desc: [
+		"&cEnergium Dust&r inside an &6HV Autoclave&r will make an &bEnergium Battery"
+		""
+		"Energium Batteries hold up to &a10 minutes&r of HV power"
+	]
+	quest.7D2033E579767AF8.quest_desc: [""]
+	quest.7F64202F2C0BAD2A.quest_desc: [
+		"Keep in mind that &e4 RF : 1 EU&r conversion factor! We're at 512 EU at HV, so 2048 RF"
+		""
+		"Some recipes will use all of that per tick to process, so make sure your energy production can keep up!"
+	]
+	quest.7F64202F2C0BAD2A.quest_subtitle: "Got power?"
+	task.226FD985DD96A40B.title: "Quests By AllTheMods"
+	task.30ECDAAF21DA2EA9.title: "Any HV Energy Converter"
+	task.341403FEFBFC92C0.title: "Cyan Dye"
+	task.4BF92CAB53EAFC26.title: "Salt Dust"
+	task.5852963393AB8B26.title: "Quests By AllTheMods"
+}

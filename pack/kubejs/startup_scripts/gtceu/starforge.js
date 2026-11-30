@@ -33,7 +33,7 @@ GTCEuStartupEvents.registry('gtceu:machine', allthemods => {
             .slice("               ", "               ", "      GCG      ", "     GGCGG     ", "    GG   GG    ", "   CC WCW CC   ", "  CPPCWCWCPPC  ", "   CC WCW CC   ", "    GG   GG    ", "     GGCGG     ", "      GCG      ", "               ", "               ")
             .slice("               ", "               ", "               ", "               ", "      GCG      ", "     CWCWC     ", "   CCPPPPPCC   ", "     CWCWC     ", "      GCG      ", "               ", "               ", "               ", "               ")
             .slice("               ", "               ", "               ", "               ", "               ", "      W W      ", "     AWMWA     ", "      W W      ", "               ", "               ", "               ", "               ", "               ")
-            .where('M', Predicates.controller(Predicates.blocks(definition.get())))
+            .where('M', Predicates.controller(Predicates.blocks(definition.getBlock())))
             .where('W', Predicates.blocks(GTBlocks.COIL_TRINIUM.get()))
             .where("P", Predicates.blocks(GTBlocks.SUPERCONDUCTING_COIL.get()))
             .where('G', Predicates.blocks("connectedglass:clear_glass_black"))

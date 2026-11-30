@@ -1,0 +1,34 @@
+{
+	"chapters/ice__fire.snbt": {
+		quest.2D71532A99C167AA.quest_desc: {
+			new: [
+				"Gli &3Amphitheres&r sono giganteschi mostri neutrali metà uccello e metà serpente trovati all'interno di &abioma della giungla dell’Overworld&r, molto probabilmente elogiati come dei dalle tribù mesoamericane. \\n\\nHanno il corpo di un serpente con le ali e la testa di un uccello. Queste ali permettono loro di volare sopra il &abioma della giungla dell’Overworld&r. \\n\\nSono disponibili anche in questi colori: magenta, rosso, arancione, ciano e blu. \\n\\nHanno tutti 50 &4Hearts&r senza armatura. Non hanno bisogno dell'Armatura quando hanno la Velocità! \\n\\nQuando volano non ti attaccheranno, anche se li hai provocati. Invece proveranno a scappare. Se li colpisci con un proiettile, però, si schianteranno e saranno costretti a rimanere a terra. \\n\\nA terra ti morderanno, ti sferzeranno la coda e useranno persino le loro potenti ali per lanciarti raffiche di vento!"
+				"{image:atm:textures/questpics/iceandfire/iaf_amphithere.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Gli &3Amphitheres&r sono giganteschi mostri neutrali metà uccello e metà serpente trovati all'interno di &eThe Other Desert&r, molto probabilmente elogiati come dei dalle tribù mesoamericane. \\n\\nHanno il corpo di un serpente con le ali e la testa di un uccello. Queste ali permettono loro di volare sopra il &eThe Other Desert&r. \\n\\nSono disponibili anche in questi colori: magenta, rosso, arancione, ciano e blu. \\n\\nHanno tutti 50 &4Hearts&r senza armatura. Non hanno bisogno dell'Armatura quando hanno la Velocità! \\n\\nQuando volano non ti attaccheranno, anche se li hai provocati. Invece proveranno a scappare. Se li colpisci con un proiettile, però, si schianteranno e saranno costretti a rimanere a terra. \\n\\nA terra ti morderanno, ti sferzeranno la coda e useranno persino le loro potenti ali per lanciarti raffiche di vento!"
+				"{image:atm:textures/questpics/iceandfire/iaf_amphithere.png width:200 height:100 align:center}"
+			]
+		}
+	}
+	"chapters/elmystical_agriculturerr.snbt": {
+		quest.224CE21E56703F6E.quest_desc: {
+			new: ["The Wand può essere utilizzato per attivare Infusion Altar, basta cliccare con il tasto destro del mouse sull'altare per attivare il processo di infusione."]
+			old: ["The Wand può essere utilizzato per attivare Infusion Alter, basta cliccare con il tasto destro del mouse sull'altare per attivare il processo di infusione."]
+		}
+		quest.0B37355262121DD5.quest_desc: {
+			new: ["&aInfusion Altar&r è il modo in cui realizzi tutti i semi. Posiziona prima l'altare e poi ti mostrerà dove posizionare i piedistalli.\\n\\nAffinché il Infusing possa iniziare, l'Altar richiede un segnale &4Redstone&r."]
+			old: ["&aInfusion Altar&r è il modo in cui realizzi tutti i semi. Posiziona prima l'altare e poi ti mostrerà dove posizionare i piedistalli.\\n\\nAffinché il Infusing possa iniziare, l'Alter richiede un segnale &4Redstone&r."]
+		}
+		quest.37B297640F537383.quest_desc: {
+			new: ["The Unattuned Augment viene utilizzato in un Infusion Altar per creare vari potenziamenti. Ottieni &eHaste&r, &1Night Vision&r, &bFall Damage Resistance&r, &6Fire Resistance&r e molto altro con questi fantastici potenziamenti!"]
+			old: ["The Unattuned Augment viene utilizzato in un Infusion Alter per creare vari potenziamenti. Ottieni &eHaste&r, &1Night Vision&r, &bFall Damage Resistance&r, &6Fire Resistance&r e molto altro con questi fantastici potenziamenti!"]
+		}
+	}
+	chapter.snbt: {
+		chapter.5D8E83698AEF1092.title: {
+			new: "Ice and Fire"
+			old: "&bIce &fand &cFire"
+		}
+	}
+}

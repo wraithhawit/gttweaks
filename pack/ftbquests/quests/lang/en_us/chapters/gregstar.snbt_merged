@@ -1,0 +1,193 @@
+{
+	quest.008DBEF8893F1B63.quest_desc: ["Of all the elements, Helium is the most stable; it will not burn or react with other elements. Helium has the lowst melting point and boiling points. It exists as a gas, except under extreme conditions where it can be transitioned into the 4th State of Matter, Plasma."]
+	quest.008DBEF8893F1B63.quest_subtitle: "Helium Plasma"
+	quest.0373198D54FA6B93.quest_desc: [
+		"The Base Star, the Patrick Star, that was used to make a Star, and now is the base for another Star that will be made into a Star. "
+		""
+		"Got it? K. Lets move on."
+	]
+	quest.0373198D54FA6B93.quest_subtitle: "The Star that started it all"
+	quest.04362E2A5C541EC5.quest_desc: ["16x Manganese Phosphide wires - Qty 8"]
+	quest.04362E2A5C541EC5.quest_subtitle: "LV Superconductor"
+	quest.05D6CE1B501F59B5.quest_desc: [
+		"The Classic ATM Star. You should already be familiar with this, and I am sure you have a process to craft them down pat. "
+		""
+		"This is a breeze for you."
+	]
+	quest.05D6CE1B501F59B5.quest_subtitle: "A Star for the component for a Stars Component"
+	quest.0737D64B0CCAE334.quest_desc: ["Having an optimized method to craft these, that takes minimal time will benefit you as you move forward."]
+	quest.0737D64B0CCAE334.quest_subtitle: "Fusion Casings... Again"
+	quest.078F7CEE4CAC39D6.quest_desc: [
+		"With the strength of Unobtainium, it only makes sense that the GregStar would include some in the build."
+		""
+		"There are no concerns of Structural Integrity at this point."
+	]
+	quest.078F7CEE4CAC39D6.quest_subtitle: "Unobtainium"
+	quest.1060C764347CC243.quest_desc: [
+		"A catalyst is needed for this process. "
+		""
+		"The Catalyst will ensure that each operation is able to properly complete. They will also be used in the creation of the controller for the Multiblock"
+	]
+	quest.1060C764347CC243.quest_subtitle: "We need Cats"
+	quest.12B041E34F58FDD2.quest_desc: [
+		"At Long Last we have reached our Destination. You have crafted the Coveted &l&1GregStar!"
+		""
+		"The culmination of achievements through each tier of GregTech, mastering each processing line and obtaining materials, machines, and items with increased difficulty each Tier."
+		""
+		"But you have done it. You made it. The GregStar!"
+		""
+		"There is still more to do, so get your head back in the game, and get ready for the BIGGEST challenge yet! Literally."
+	]
+	quest.12B041E34F58FDD2.quest_subtitle: "At Long Last"
+	quest.176C06C7593C264E.quest_desc: ["4 Large Naquadria Batteries will wrap up the required items for this component of the GregStar"]
+	quest.176C06C7593C264E.quest_subtitle: "Quad Batteries"
+	quest.1BB1E43FFE3FD451.quest_desc: [
+		"You are going to need quite a bit of this as a catalyst in the Star Forge in order to craft the GregStar."
+		""
+		"Make sure you have 10 buckets available."
+	]
+	quest.1BB1E43FFE3FD451.quest_subtitle: "Precursor"
+	quest.1F733319E9F4DFE5.quest_desc: ["16x Magnesium Diboride Wire - Qty 8"]
+	quest.1F733319E9F4DFE5.quest_subtitle: "MV Superconductor"
+	quest.217FA79B7D4C56CD.quest_desc: ["This is quite the lot of Neutonium. But, look around. There may be other ways to synthesize the resource."]
+	quest.217FA79B7D4C56CD.quest_subtitle: "A Lot of Neutronium"
+	quest.350B4AC4ADF7F84B.quest_desc: [
+		"With the power requirements of the structure, something is needed to ensure the energy can be transmitted properly."
+		""
+		"These Energy Transmitters will do the trick."
+	]
+	quest.350B4AC4ADF7F84B.quest_subtitle: "Utilizing the Power"
+	quest.38C0D3A240E43A23.quest_desc: [
+		"You are going to need a Qty of 4 to proceed. In function these will transform power from UV to UHV power, but we dont need these for power conversion. "
+		""
+		"Its going to be used as a crafting component."
+	]
+	quest.38C0D3A240E43A23.quest_subtitle: "Transformers Robots in Disguise"
+	quest.3BF90C250AC1ADF3.quest_desc: [
+		"Lets add in some Modern Industrialization Quantum Barrels, just for good measure."
+		""
+		"This way, we know that the resulting Star can be contained, and its immense power wont run rampantly out of control."
+	]
+	quest.3BF90C250AC1ADF3.quest_subtitle: "Quantum Barrel"
+	quest.3E7EE5FC7863B0B2.quest_desc: ["16x Samarium Iron Arsenic Oxide wire - Qty 8"]
+	quest.3E7EE5FC7863B0B2.quest_subtitle: "IV Superconductor"
+	quest.43D3E61FA314E3C3.quest_desc: ["Exchanging heat in any case is usually very expensive in Energy cost. In this case, some Tritainium coils, Ultimate Voltage Coils, and Large Naquadria Batteries will do the trick."]
+	quest.43D3E61FA314E3C3.quest_subtitle: "Thermal Exchange"
+	quest.44BE268EC7D2689D.quest_desc: [
+		"Well technically its more. We've already used these previously. "
+		""
+		"At least they arent that hard to craft."
+	]
+	quest.44BE268EC7D2689D.quest_subtitle: "MORE Coil?!"
+	quest.452B3207B6C3A5D7.quest_desc: ["Liquid Uranium 235. Lets use this liquid to bind together the other components and craft the Absolute Reaction Plate"]
+	quest.452B3207B6C3A5D7.quest_subtitle: "U235"
+	quest.476B99789CA7BD96.quest_desc: [
+		"These are complex components to make. Making 1 of them is quite the task, involving many materials and many process lines. "
+		""
+		"Now we need 16 of them to proceed. But I'm sure you are up to the task."
+	]
+	quest.476B99789CA7BD96.quest_subtitle: "Not A Small Order"
+	quest.47D201ED115F6D6D.quest_desc: ["16x Enriched Naquadah Trinium Europium Duranide wire - Qty 8"]
+	quest.47D201ED115F6D6D.quest_subtitle: "UV Superconductor"
+	quest.48576E17428906E7.quest_desc: ["Making Antimatter is always a challenge. Process lines, the time to process, and the power. This will check off one of those items that will no longer be a concern."]
+	quest.48576E17428906E7.quest_subtitle: "Creative Chemicals"
+	quest.4C33366BAD0256CF.quest_desc: [
+		"Saying that this is a massive multiblock structure is an understatement. "
+		""
+		"It requires 3213 Atomic Casings, too many to fit in your inventory, so that part was left at 1 in the quest. "
+		""
+		"But the benefits are astounding. So give it a shot. It dual functions as a resource generator, and a power generator. The power gen numbers are insane."
+	]
+	quest.4C33366BAD0256CF.quest_subtitle: "Massive Multiblock"
+	quest.4DC518B76C47B5CC.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks."
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by the &6AllTheMods Team&r, without explicit permission."
+		""
+		""
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
+	quest.502FF1A93E06073C.quest_desc: [
+		"Before we can piece together the GregStar with all the components from this page, you need to craft the base the star will be build upon."
+		""
+		"The Robust Star Housing is strong enough to withstand the forces exerted in the star forge, and support the components that make up the GregStar"
+	]
+	quest.502FF1A93E06073C.quest_subtitle: "Huh?"
+	quest.52F81AFDE2DC39EF.quest_desc: ["16x Indium Tin Barium Titanium Cuprate Wire - Qty 8"]
+	quest.52F81AFDE2DC39EF.quest_subtitle: "LuV Superconductor"
+	quest.5357A140DD05654A.quest_desc: ["16x Uranium Triplatinum Wire - Qty 8"]
+	quest.5357A140DD05654A.quest_subtitle: "EV Superconductor"
+	quest.539D5084283C6219.quest_desc: ["Argon is a chemical element; it has symbol Ar and atomic number 18. It is in group 18 of the periodic table and is a noble gas. Argon is the third most abundant gas in Earth's atmosphere, at 0.934%% (9340 ppmv)"]
+	quest.539D5084283C6219.quest_subtitle: "Argon Plasma"
+	quest.5520FCC832251168.quest_desc: [
+		"The Fusion Reactors require some strong materials to contain the immense heat and reactions happening inside of them."
+		""
+		"Thats why they make an incredibly suitable material for us to use in crafting the GregStar to ensure Strength and Durability of the star!"
+	]
+	quest.5520FCC832251168.quest_subtitle: "Star Plating"
+	quest.55ACA94C7837FF5E.quest_desc: [
+		"At this point, you have learned so much through the Tiers, you should be rewarded with something to display your knowledge!"
+		""
+		"In this case, this certificate shall suffice. You are officially, Not a Noob anymore!"
+	]
+	quest.55ACA94C7837FF5E.quest_subtitle: "Certifications!"
+	quest.583F0F3C00D211BE.quest_desc: ["Did you know that plasma is considered the 4th state of Matter next to Solid, Liquid, and Gaseous?"]
+	quest.583F0F3C00D211BE.quest_subtitle: "Nitrogen Plasma"
+	quest.59908911C4FFF223.quest_desc: [
+		"This may have a lot of Amperage, but we are not interested in the power delivery."
+		""
+		"We need this to craft a component. Im sure you got this one as well."
+	]
+	quest.59908911C4FFF223.quest_subtitle: "16 Amps"
+	quest.59A7880359BB5698.quest_desc: ["Gotta have some screws to secure the Double Tungstensteel Plating. Im sure these will make things very secure."]
+	quest.59A7880359BB5698.quest_subtitle: "Screws for Plates"
+	quest.5C6F8FE4BA28807E.quest_desc: ["Some Advanced Computers."]
+	quest.5C6F8FE4BA28807E.quest_subtitle: "Advanced Computers"
+	quest.5FE8521046CA1C8D.quest_desc: ["Double Tungstensteel plating will make for a very durable Star. Maybe this is where it gets its Robustness from."]
+	quest.5FE8521046CA1C8D.quest_subtitle: "Double it Up"
+	quest.61428FAD831DC213.quest_desc: ["Making 16 coils may be a tall order. But a necessary one for the GregStar!"]
+	quest.61428FAD831DC213.quest_subtitle: "16 Coils"
+	quest.61D9E67FFA14A8F8.quest_desc: ["We have seen many liquids that are the result of processing by the Fusion Reactor."]
+	quest.61D9E67FFA14A8F8.quest_subtitle: "Oxygen Plasma"
+	quest.64FD043694770843.quest_desc: [
+		"By this point, we are no stranger to Antimatter pellets."
+		""
+		"We just need more of them for the GregStar. A LOT more of them."
+	]
+	quest.64FD043694770843.quest_subtitle: "More Antimatter?"
+	quest.65A966D22EC7F9AA.quest_desc: [
+		"The Micro Universe Orb requires a lot of power to operate. This power needs to be concentrated to best utilize it for the operations."
+		""
+		"To achieve this, the structure needs Focus Lenses."
+	]
+	quest.65A966D22EC7F9AA.quest_subtitle: "Focused Energy"
+	quest.65B40CBB9C6AD5DF.quest_desc: ["16x Uranium Rhodium Dinaquadide wire - Qty 8"]
+	quest.65B40CBB9C6AD5DF.quest_subtitle: "ZPM Superconductor"
+	quest.70B518EC050678AE.quest_desc: ["A Tier 3 Pocket Storage Unit, one step below the Tier 4 units the GregStar needs."]
+	quest.70B518EC050678AE.quest_subtitle: "Tier 3 Storage Unit"
+	quest.73E639487E878948.quest_desc: ["The GregStar can be broken into Shards. We can then utilize those shards to make one of the most OP items!"]
+	quest.73E639487E878948.quest_subtitle: "GregStar Shard"
+	quest.754229E1F1D2DA8A.quest_desc: [
+		"More fusion glass. Just this time we need it to craft a component, not for a multiblock. "
+		""
+		"You may want to figure a way to passively produce these..."
+	]
+	quest.754229E1F1D2DA8A.quest_subtitle: "I prefer the window seat"
+	quest.762BD49C9589EB3F.quest_desc: ["The need for Coils is never ending. While we may not be utilizing these in a multiblock, you can be assured they are going to a good source."]
+	quest.762BD49C9589EB3F.quest_subtitle: "More Coils?"
+	quest.768951FBE8A5C934.quest_desc: [
+		"If we needed something that could ensure the transmission of every tier, with the highest level of efficiency, what would we get?"
+		""
+		"Maybe combining every Superconductor available into a single cable will do the trick!"
+	]
+	quest.768951FBE8A5C934.quest_subtitle: "Hyperconductivity"
+	quest.7AD22973EDC05877.quest_desc: ["Add in UV power delivery blocks, and an ATM star, and BAM! You now have the Star Compression Module."]
+	quest.7AD22973EDC05877.quest_subtitle: "Star Compression"
+	quest.7C8DE42ADB6E1AA4.quest_desc: ["Craft a Tier 4 Pocket Storage Unit to be used in the production of the GregStar. ATM10 has no Exchangers mod, so the GregStar takes these in place of End Steel Exchangers."]
+	quest.7C8DE42ADB6E1AA4.quest_subtitle: "Pocket Storage Units"
+	quest.7DDF87A5856F9FE3.quest_desc: ["16x Mercury Barium Calcium Cuprate wire - Qty 8"]
+	quest.7DDF87A5856F9FE3.quest_subtitle: "HV Superconductor"
+	task.00F5851F749A3003.title: "Infinite Polonium Cell (not in ATM10, check off by hand)"
+	task.02C9A777F63A916D.title: "Quests By AllTheMods"
+	task.2E38366DD0F60D4F.title: "Quests By AllTheMods"
+}

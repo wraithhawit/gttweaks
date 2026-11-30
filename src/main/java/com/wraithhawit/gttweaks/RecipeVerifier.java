@@ -108,7 +108,7 @@ public class RecipeVerifier {
 
     private static String name(GTRecipeType type) {
         try {
-            return String.valueOf(type.getRegistryName());
+            return type.getId().toString();
         } catch (Throwable t) {
             return "unnamed(" + type.getClass().getSimpleName() + ")";
         }
