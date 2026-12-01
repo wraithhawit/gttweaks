@@ -184,5 +184,45 @@ public final class PatternCircuit {
     public static void registerSinkFactory() {
         RefinedStorageApi.INSTANCE.addPatternProviderExternalPatternSinkFactory(SINK_FACTORY);
         LOGGER.info("[gttweaks] RS pattern circuits: sink factory registered");
+        registerWirelessCardListener();
+    }
+
+    /**
+     * rsmbac's Wireless Autocrafting Card sends a push to linked blocks instead of the block the
+     * autocrafter faces (which is air), so {@link #SINK_FACTORY} never sees the GregTech machines it
+     * feeds. rsmbac 0.12.6+ reports each linked block a push gave items to, inside that push; those
+     * become targets like a faced machine. Reflective, so rsmbac stays optional.
+     */
+    private static void registerWirelessCardListener() {
+        if (!net.neoforged.fml.ModList.get().isLoaded("rsmbac")) {
+            return;
+        }
+        try {
+            java.lang.reflect.Method add = Class.forName("com.wraithhawit.rsmbac.wireless.WirelessCardApi")
+                    .getMethod("addDeliveryListener", java.util.function.BiConsumer.class);
+            java.util.function.BiConsumer<ServerLevel, BlockPos> listener = PatternCircuit::onCardDelivery;
+            add.invoke(null, listener);
+            LOGGER.info("[gttweaks] RS pattern circuits: rsmbac Wireless Autocrafting Card deliveries hooked");
+        } catch (NoSuchMethodException | ClassNotFoundException e) {
+            LOGGER.info("[gttweaks] RS pattern circuits: this rsmbac has no delivery listener (needs 0.12.6+);"
+                    + " circuits are not set through Wireless Autocrafting Cards");
+        } catch (ReflectiveOperationException | LinkageError | RuntimeException e) {
+            LOGGER.warn("[gttweaks] RS pattern circuits: could not hook rsmbac's Wireless Autocrafting Card", e);
+        }
+    }
+
+    /** A carded autocrafter's push delivered to {@code pos}: a GregTech machine there gets the circuit. */
+    static void onCardDelivery(ServerLevel level, BlockPos pos) {
+        Push push = CURRENT.get();
+        if (push == null) {
+            return;
+        }
+        MetaMachine machine = MetaMachine.getMachine(level, pos);
+        if (machine != null && machine.getTraitOptional(ProgrammableCircuitSlotTrait.class).isPresent()) {
+            Target target = new Target(level, pos.immutable());
+            if (!push.targets.contains(target)) {
+                push.targets.add(target);
+            }
+        }
     }
 }
