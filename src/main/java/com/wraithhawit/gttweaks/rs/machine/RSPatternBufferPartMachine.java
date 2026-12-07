@@ -547,9 +547,15 @@ public class RSPatternBufferPartMachine extends ItemBusPartMachine implements RS
      * amount is a {@code long} and dropping it as entities would be a far worse problem than the
      * loss. What an offline or full network refuses is still lost with the block, which is the same
      * open gap the buses have.
+     *
+     * <p>The encoded patterns are dropped in the world first, whether or not a network is there, as
+     * GregTech's ME Pattern Buffer does with its own pattern inventory. They are a plain handler, not
+     * a machine trait, so nothing else drops them, and before 0.30.5 breaking a buffer deleted them.
+     * {@code dropInventoryInWorld} pops each stack (server only) and then clears the handler.
      */
     @Override
     public void onMachineDestroyed() {
+        patternInventory.dropInventoryInWorld(getLevel(), getBlockPos());
         super.onMachineDestroyed();
         StorageNetworkComponent storage = nodeHolder.storage();
         if (storage == null) {
