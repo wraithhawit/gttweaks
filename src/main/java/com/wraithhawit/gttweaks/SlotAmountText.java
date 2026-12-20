@@ -12,21 +12,28 @@ import java.util.function.ToIntFunction;
  */
 public final class SlotAmountText {
 
-    /** Room for the glyphs: the 16 px item plus the 1 px vanilla counts hang over its right edge. */
+    /** Full size: the 16 px item plus the 1 px vanilla counts hang over its right edge. */
     static final int MAX_INK = 17;
+    /**
+     * Small text ends here, right and bottom, so that it and its shadow stay off the slot's border;
+     * white digits on the light theme's white border cannot be read. GregTech's fluid amounts end at
+     * the same place.
+     */
+    static final float SMALL_RIGHT = 15.5F;
+    static final float SMALL_BOTTOM = 14.5F;
     static final float SMALL = 0.5F;
     private static final String[] SUFFIXES = {"", "k", "M", "G", "T", "P", "E"};
 
     /** @param ink width of the glyphs at full size, without the font's trailing 1 px gap */
     public record Fit(String text, float scale, int ink) {
-        /** Offset of the text from the item's left edge, so that it ends where vanilla counts end. */
+        /** Offset of the text from the item's left edge. */
         public float x() {
-            return MAX_INK - ink * scale;
+            return (scale == 1.0F ? MAX_INK : SMALL_RIGHT) - ink * scale;
         }
 
-        /** Offset from the item's top edge; 9 at full size, as EMI draws it. */
+        /** Offset from the item's top edge; 9 at full size, as EMI draws it. Glyphs are 7 px high. */
         public float y() {
-            return 17 - 8 * scale;
+            return scale == 1.0F ? 9 : SMALL_BOTTOM - 7 * scale;
         }
     }
 
@@ -47,13 +54,13 @@ public final class SlotAmountText {
         if (ink <= MAX_INK) {
             return new Fit(text, 1.0F, ink);
         }
-        if (ink * SMALL <= MAX_INK) {
+        if (ink * SMALL <= SMALL_RIGHT) {
             return new Fit(text, SMALL, ink);
         }
         final String shortened = shorten(amount);
         final int shortInk = fontWidth.applyAsInt(shortened) - 1;
         // Only a resource pack with a wide font gets past half size here.
-        return new Fit(shortened, Math.min(SMALL, (float) MAX_INK / shortInk), shortInk);
+        return new Fit(shortened, Math.min(SMALL, SMALL_RIGHT / shortInk), shortInk);
     }
 
     /** Four significant digits, rounded down so a slot never claims more than the recipe has. */

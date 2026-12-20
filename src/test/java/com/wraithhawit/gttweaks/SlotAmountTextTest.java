@@ -39,7 +39,8 @@ class SlotAmountTextTest {
         for (long n = 1; n > 0 && n < Long.MAX_VALUE / 7; n = n * 7 + 3) {
             final SlotAmountText.Fit fit = SlotAmountText.fit(Long.toString(n), SlotAmountTextTest::width);
             assertTrue(fit.x() >= 0, () -> fit.toString());
-            assertEquals(17.0F, fit.x() + fit.ink() * fit.scale(), 1e-4F);
+            assertEquals(fit.scale() == 1.0F ? 17.0F : 15.5F, fit.x() + fit.ink() * fit.scale(), 1e-4F);
+            assertEquals(fit.scale() == 1.0F ? 9.0F : 11.0F, fit.y());
         }
         final SlotAmountText.Fit wide = SlotAmountText.fit("103840", s -> width(s) * 2);
         assertTrue(wide.x() >= -1e-4F);
